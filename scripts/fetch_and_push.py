@@ -366,6 +366,8 @@ def translate_to_zh(text: str, timeout: int = 12) -> str:
     clean = (text or "").strip()
     if not clean or has_mostly_chinese(clean):
         return clean
+
+    # 1. Google Translate public endpoint
     url = (
         "https://translate.googleapis.com/translate_a/single"
         "?client=gtx&sl=auto&tl=zh-CN&dt=t&q="
@@ -376,10 +378,27 @@ def translate_to_zh(text: str, timeout: int = 12) -> str:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             data = json.loads(resp.read().decode("utf-8", errors="replace"))
         translated = "".join(seg[0] for seg in data[0] if seg and seg[0]).strip()
-        return translated or clean
+        if translated and translated != clean:
+            return translated
     except Exception as exc:
-        print(f"[warn] Chinese translation failed: {exc}", file=sys.stderr)
-        return clean
+        print(f"[warn] Google translate failed: {exc}", file=sys.stderr)
+
+    # 2. Fallback: MyMemory free translation API (works reliably from cloud/CI IPs)
+    try:
+        mm_url = (
+            "https://api.mymemory.translated.net/get?langpair=autodetect|zh-CN&q="
+            + urllib.parse.quote(clean[:450])
+        )
+        req = urllib.request.Request(mm_url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            mm = json.loads(resp.read().decode("utf-8", errors="replace"))
+        translated = (mm.get("responseData") or {}).get("translatedText", "").strip()
+        if translated and "MYMEMORY WARNING" not in translated.upper():
+            return translated
+    except Exception as exc:
+        print(f"[warn] MyMemory translate failed: {exc}", file=sys.stderr)
+
+    return clean
 
 
 def ensure_chinese_descriptions(items: List[Dict[str, Any]]) -> None:
@@ -387,36 +406,50 @@ def ensure_chinese_descriptions(items: List[Dict[str, Any]]) -> None:
     from concurrent.futures import ThreadPoolExecutor
 
     def _translate_item(item: Dict[str, Any]) -> None:
-        if item.get("ai_summary"):
+        if item.get("ai_summary") and item.get("zh_title"):
             if not item.get("zh_description"):
                 item["zh_description"] = item["ai_summary"]
-            if not item.get("zh_title"):
-                item["zh_title"] = translate_to_zh(item.get("title", ""))
             return
+
+        if item.get("ai_summary") and not item.get("zh_description"):
+            item["zh_description"] = item["ai_summary"]
 
         title = item.get("title", "")
         desc = item.get("description", "")
-        if desc:
+        if not item.get("zh_description") and desc:
             item["zh_description"] = translate_to_zh(desc)
-        if title and not has_mostly_chinese(title):
-            item["zh_title"] = translate_to_zh(title)
-        elif title:
-            item["zh_title"] = title
+        if not item.get("zh_title") and title:
+            item["zh_title"] = title if has_mostly_chinese(title) else translate_to_zh(title)
 
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         list(pool.map(_translate_item, items))
 
 
 def enrich_with_llm(candidates: List[Dict[str, Any]], cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
     llm_cfg = cfg.get("llm") or {}
-    api_key = os.environ.get("LLM_API_KEY", "").strip()
-    if not llm_cfg.get("enabled") or not api_key or not candidates:
+    if not llm_cfg.get("enabled") or not candidates:
         return candidates
 
-    base_url = os.environ.get("LLM_BASE_URL", "https://api.openai.com/v1").rstrip("/")
-    model = os.environ.get("LLM_MODEL", "gpt-4o-mini")
+    api_key = os.environ.get("LLM_API_KEY", "").strip()
+    gh_token = os.environ.get("GITHUB_TOKEN", "").strip()
+
+    if api_key:
+        base_url = os.environ.get("LLM_BASE_URL", "https://api.openai.com/v1").rstrip("/")
+        model = os.environ.get("LLM_MODEL", "gpt-4o-mini").strip() or "gpt-4o-mini"
+        provider_label = f"custom({model})"
+    elif gh_token:
+        # Built-in free GitHub Models inference in GitHub Actions (requires `models: read`)
+        api_key = gh_token
+        base_url = os.environ.get("LLM_BASE_URL", "").strip().rstrip("/") or "https://models.github.ai/inference"
+        model = os.environ.get("LLM_MODEL", "").strip() or "openai/gpt-4o-mini"
+        provider_label = f"github-models({model})"
+    else:
+        print("[info] No LLM_API_KEY or GITHUB_TOKEN set; skipping LLM scoring.")
+        return candidates
+
+    endpoint = base_url if base_url.endswith("/chat/completions") else f"{base_url}/chat/completions"
     max_cand = int(llm_cfg.get("max_candidates", 20))
-    min_ai_score = float(llm_cfg.get("min_ai_score", 6.5))
+    min_ai_score = float(llm_cfg.get("min_ai_score", 6.0))
     user_focus = llm_cfg.get("user_focus", "")
 
     batch = candidates[:max_cand]
@@ -424,7 +457,7 @@ def enrich_with_llm(candidates: List[Dict[str, Any]], cfg: Dict[str, Any]) -> Li
         {
             "domain": c["domain"],
             "title": c["title"],
-            "description": c["description"][:260],
+            "description": c["description"][:280],
             "category": c["category_label"],
             "audience": c["audience_label"],
             "monetization": c["monetization_label"],
@@ -436,12 +469,14 @@ def enrich_with_llm(candidates: List[Dict[str, Any]], cfg: Dict[str, Any]) -> Li
     ]
 
     prompt = (
-        f"你是一名资深独立开发者与产品情报分析师。用户关注方向：{user_focus}\n"
-        "请对下面这批刚上线的新网站逐个打分（1-10分，保留1位小数），并给出极简中文解读：\n"
-        "- score: 1-10分。解决具体刚需、已商业化、非泛泛AI聊天套壳的给高分；垃圾/空壳/无差异化套壳给低分。\n"
-        "- summary: 一句话中文说明它做什么、卖给谁（<=36字）。\n"
-        "- angle: 一句话点出它值得看或可借鉴的切入点/商业亮点（<=36字）。\n"
-        "严格只返回 JSON 对象，格式为：{\"items\": [{\"domain\": \"...\", \"score\": 8.2, \"summary\": \"...\", \"angle\": \"...\"}]}\n\n"
+        f"你是一名资深独立开发者与产品分析师。用户关注方向：{user_focus}\n"
+        "请阅读下面这批刚上线的新网站（可能是英文/西语/法语等），全部用**自然流畅的简体中文**逐个输出：\n"
+        "- domain: 原样返回域名\n"
+        "- score: 1-10分（保留1位小数）。解决具体痛点、产品形态清晰的给高分；空壳/同质化套壳给低分。\n"
+        "- zh_title: 简洁的中文标题，格式如「产品名：一句话定位」（<=26字，保留英文品牌名）。\n"
+        "- summary: 清晰的中文项目简介，说清楚它是做什么的、怎么用、给谁用（30~65字）。\n"
+        "- angle: 一句话犀利产品点评，指出它的亮点、切入角度或潜在不足（20~45字）。\n"
+        "严格只返回 JSON 对象：{\"items\": [{\"domain\": \"...\", \"score\": 8.2, \"zh_title\": \"...\", \"summary\": \"...\", \"angle\": \"...\"}]}\n\n"
         f"候选网站：\n{json.dumps(compact, ensure_ascii=False)}"
     )
 
@@ -450,44 +485,62 @@ def enrich_with_llm(candidates: List[Dict[str, Any]], cfg: Dict[str, Any]) -> Li
         "temperature": 0.2,
         "response_format": {"type": "json_object"},
         "messages": [
-            {"role": "system", "content": "Output valid JSON only."},
+            {"role": "system", "content": "You are a Chinese product analyst. Output strict valid JSON only."},
             {"role": "user", "content": prompt},
         ],
     }
 
     try:
+        print(f"[llm] Requesting {provider_label} for {len(batch)} candidates...")
         resp = http_post_json(
-            f"{base_url}/chat/completions",
+            endpoint,
             payload,
             headers={"Authorization": f"Bearer {api_key}"},
             timeout=60,
         )
         content = resp["choices"][0]["message"]["content"]
-        # Strip markdown fences if any
         content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content.strip())
         parsed = json.loads(content)
-        ai_map = {item["domain"]: item for item in parsed.get("items", []) if "domain" in item}
+        ai_map = {normalize_domain(item["domain"]): item for item in parsed.get("items", []) if "domain" in item}
+        print(f"[llm] Successfully scored {len(ai_map)}/{len(batch)} sites via {provider_label}")
+    except urllib.error.HTTPError as exc:
+        err_body = ""
+        try:
+            err_body = exc.read().decode("utf-8", errors="replace")[:300]
+        except Exception:
+            pass
+        print(f"[warn] LLM scoring failed ({provider_label}): HTTP {exc.code} | {err_body}", file=sys.stderr)
+        return candidates
     except Exception as exc:
-        print(f"[warn] LLM scoring failed, falling back to rule score: {exc}", file=sys.stderr)
+        print(f"[warn] LLM scoring failed ({provider_label}): {exc}", file=sys.stderr)
         return candidates
 
     enriched = []
+    fallback_all = []
     for c in batch:
         ai = ai_map.get(c["domain"])
         if ai:
             s = float(ai.get("score") or 0)
             c["ai_score"] = round(s, 1)
+            if ai.get("zh_title"):
+                c["zh_title"] = str(ai["zh_title"]).strip()
             c["ai_summary"] = str(ai.get("summary") or "").strip()
+            if c["ai_summary"]:
+                c["zh_description"] = c["ai_summary"]
             c["ai_angle"] = str(ai.get("angle") or "").strip()
+            fallback_all.append(c)
             if s < min_ai_score:
                 continue
+        else:
+            fallback_all.append(c)
         enriched.append(c)
 
-    enriched.sort(
+    result = enriched if len(enriched) >= 5 else fallback_all
+    result.sort(
         key=lambda x: (x["ai_score"] if x["ai_score"] is not None else x["rule_score"] / 10.0, x["rule_score"]),
         reverse=True,
     )
-    return enriched or batch[:5]
+    return result
 
 
 def parse_bark_target(bark_key: str) -> tuple:

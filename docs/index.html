@@ -108,7 +108,7 @@
     main {
       max-width: 640px;
       margin: 0 auto;
-      padding: 14px 16px calc(44px + env(safe-area-inset-bottom));
+      padding: 14px 16px calc(76px + env(safe-area-inset-bottom));
     }
 
     .summary-line {
@@ -595,7 +595,7 @@
         );
 
         const angleHtml = item.ai_angle
-          ? `<div class="ai-angle"><strong>切入点：</strong>${esc(item.ai_angle)}</div>`
+          ? `<div class="ai-angle"><strong>💡 AI 点评：</strong>${esc(item.ai_angle)}</div>`
           : '';
 
         const origHtml = (hasDiffOrig && isOrigOpen)
