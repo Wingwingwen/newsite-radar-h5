@@ -1,25 +1,30 @@
 {
   "site_title": "新站雷达日报",
-  "max_items_per_day": 12,
-  "bark_top_preview": 3,
+  "max_items_per_day": 10,
+  "bark_top_preview": 4,
   "history_keep_days": 14,
   "seen_keep_days": 30,
   "sources": [
     {
       "name": "newest_quality",
       "url": "https://newsiteradar.app/en/?min_quality=2.0",
-      "pages": 2
+      "pages": 1
     },
     {
-      "name": "top_quality",
-      "url": "https://newsiteradar.app/en/?min_quality=2.5",
+      "name": "one_time_digital",
+      "url": "https://newsiteradar.app/en/?monetization=one_time_digital&min_quality=1.5",
+      "pages": 1
+    },
+    {
+      "name": "utility_tool",
+      "url": "https://newsiteradar.app/en/?category=utility_tool&min_quality=1.5",
       "pages": 1
     }
   ],
   "rising_niches_url": "https://newsiteradar.app/en/niches?period=rising",
   "rising_niches_limit": 12,
   "filters": {
-    "min_quality": 2.0,
+    "min_quality": 1.6,
     "require_payment_or_pricing_below_quality": 0,
     "allowed_categories": [
       "ai_tool",
@@ -44,10 +49,10 @@
     "preferred_languages": ["en", "zh", "ja"],
     "preferred_tlds": [".ai", ".com", ".io", ".app", ".dev", ".co", ".so"],
     "boost_keywords": [
-      "ai", "agent", "saas", "workflow", "automation", "api",
+      "ai", "tool", "calculator", "converter", "generator", "planner",
+      "tracker", "sheet", "template", "workflow", "automation", "api",
       "analytics", "video", "voice", "pdf", "chrome", "extension",
-      "ios", "mac", "shopify", "stripe", "creator", "seo", "design",
-      "invoice", "crm", "notion", "slack", "mcp"
+      "ios", "mac", "shopify", "creator", "seo", "design", "invoice", "crm"
     ],
     "exclude_keywords": [
       "casino", "betting", "gambling", "escort", "porn", "adult",
@@ -55,10 +60,15 @@
     ],
     "title_similarity_threshold": 0.72
   },
+  "pricing_probe": {
+    "enabled": true,
+    "max_sites": 18,
+    "timeout_seconds": 8
+  },
   "llm": {
     "enabled": true,
-    "max_candidates": 20,
-    "min_ai_score": 6.5,
-    "user_focus": "我关注适合独立开发者或小团队参考的新上线 SaaS / AI 工具 / 细分实用产品：不限制是否已接入支付，重点看切口具体、产品形态有趣、非泛泛套壳的项目。"
+    "max_candidates": 18,
+    "min_ai_score": 5.5,
+    "user_focus": "重点寻找适合独立开发者或小团队参考的「垂直老需求 / 细分实用工具 / 一次性买断或轻订阅 SaaS」：偏好切口极具体（如木工板材切割、十字绣图纸、宠物店管理、小企业表格、手写识别等）、非泛泛 AI 聊天套壳、有清晰产品形态与变现思路的项目。"
   }
 }
