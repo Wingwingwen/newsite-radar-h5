@@ -1,0 +1,16 @@
+{
+  "name": "新站雷达日报",
+  "short_name": "新站雷达",
+  "description": "每日自动筛选高价值新上线网站与 SaaS 产品",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

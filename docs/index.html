@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="新站雷达" />
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0d0f12" media="(prefers-color-scheme: dark)" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <title>新站雷达日报</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --surface-soft: #f3f4f6;
+      --ink: #111827;
+      --ink-2: #374151;
+      --muted: #8b929e;
+      --border: rgba(17, 24, 39, 0.07);
+      --accent: #0f766e;
+      --accent-soft: rgba(15, 118, 110, 0.08);
+      --green: #059669;
+      --amber: #d97706;
+      --amber-soft: rgba(217, 119, 6, 0.10);
+      --radius: 16px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d0f12;
+        --surface: #15181e;
+        --surface-soft: #1e222b;
+        --ink: #f3f4f6;
+        --ink-2: #cbd5e1;
+        --muted: #8490a3;
+        --border: rgba(255, 255, 255, 0.07);
+        --accent: #2dd4bf;
+        --accent-soft: rgba(45, 212, 191, 0.12);
+        --green: #34d399;
+        --amber: #fbbf24;
+        --amber-soft: rgba(251, 191, 36, 0.14);
+      }
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: color-mix(in srgb, var(--bg) 86%, transparent);
+      border-bottom: 1px solid var(--border);
+      padding: calc(12px + env(safe-area-inset-top)) 18px 12px;
+    }
+    .topbar-inner {
+      max-width: 640px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .brand img {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      flex: none;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .date-select {
+      appearance: none;
+      -webkit-appearance: none;
+      background: var(--surface-soft);
+      color: var(--ink-2);
+      border: none;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      cursor: pointer;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 14px 16px calc(44px + env(safe-area-inset-bottom));
+    }
+
+    .summary-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin: 2px 2px 14px;
+      font-variant-numeric: tabular-nums;
+    }
+    .summary-line strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .niches-wrap {
+      margin-bottom: 16px;
+    }
+    .niches-label {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0 2px 8px;
+      font-weight: 600;
+    }
+    .niches-scroll {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .niches-scroll::-webkit-scrollbar { display: none; }
+    .niche-chip {
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 12.5px;
+      color: var(--ink-2);
+    }
+    .niche-delta {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--amber);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .search-input {
+      width: 100%;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 14px;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+    .search-input::placeholder { color: var(--muted); }
+    .search-input:focus { border-color: var(--accent); }
+
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      flex: none;
+      border: none;
+      background: var(--surface-soft);
+      color: var(--ink-2);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: var(--ink);
+      color: var(--bg);
+      font-weight: 600;
+    }
+
+    .bookmark-bar {
+      display: none;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding: 0 2px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .bookmark-bar.show { display: flex; }
+    .text-btn {
+      border: none;
+      background: none;
+      color: var(--accent);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 4px 6px;
+      cursor: pointer;
+    }
+
+    .feed {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 18px 14px;
+    }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+    .domain-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .fav {
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      flex: none;
+      background: var(--surface-soft);
+    }
+    .domain-link {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      letter-spacing: -0.01em;
+    }
+    .domain-link:hover { color: var(--accent); }
+
+    .badge {
+      flex: none;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+    .badge.high {
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+
+    .meta-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .meta-sep { opacity: 0.45; }
+    .meta-pay {
+      color: var(--green);
+      font-weight: 600;
+    }
+
+    .zh-title {
+      margin: 0 0 6px;
+      font-size: 15.5px;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+    .zh-desc {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--ink-2);
+    }
+
+    .ai-angle {
+      margin-top: 10px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--ink-2);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .ai-angle strong { color: var(--accent); font-weight: 600; }
+
+    .orig-box {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-soft);
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .orig-box .orig-title {
+      font-weight: 600;
+      color: var(--ink-2);
+      margin-bottom: 4px;
+    }
+
+    .card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 14px;
+      padding-top: 11px;
+      border-top: 1px solid var(--border);
+    }
+    .foot-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .foot-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .foot-link.secondary {
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .foot-link.secondary:hover { color: var(--ink-2); }
+
+    .foot-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .icon-action {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 4px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .icon-action:hover { background: var(--surface-soft); color: var(--ink); }
+    .icon-action.saved { color: var(--amber); font-weight: 600; }
+
+    .empty {
+      text-align: center;
+      padding: 56px 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(24px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(16px);
+      background: var(--ink);
+      color: var(--bg);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.18s ease;
+      z-index: 50;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    .footer-note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+    .footer-note a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="icon.svg" alt="icon" />
+        <h1 id="page-title">新站雷达日报</h1>
+      </div>
+      <select id="date-select" class="date-select" aria-label="选择日期">
+        <option value="latest">最新一期</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <div class="summary-line" id="summary-line">正在加载...</div>
+
+    <section id="niches-wrap" class="niches-wrap" hidden>
+      <div class="niches-label">近 7 天上升热词</div>
+      <div class="niches-scroll" id="niches-list"></div>
+    </section>
+
+    <section class="toolbar">
+      <input id="search-input" class="search-input" type="search" placeholder="搜索域名、中文简介或品类..." />
+      <div class="tabs" id="filter-tabs">
+        <button class="tab-btn active" data-filter="all">全部</button>
+        <button class="tab-btn" data-filter="top">高质量 2.5+</button>
+        <button class="tab-btn" data-filter="pricing">含定价页</button>
+        <button class="tab-btn" data-filter="paid">已接支付</button>
+        <button class="tab-btn" data-filter="saved">收藏 (<span id="saved-count">0</span>)</button>
+      </div>
+    </section>
+
+    <div id="bookmark-bar" class="bookmark-bar">
+      <span>收藏仅保存在本机浏览器</span>
+      <button id="copy-saved-btn" class="text-btn">复制 Markdown</button>
+    </div>
+
+    <section class="feed" id="feed">
+      <div class="empty">正在加载最新雷达数据...</div>
+    </section>
+
+    <div class="footer-note">
+      数据来自 <a href="https://newsiteradar.app/" target="_blank" rel="noopener">New Site Radar</a> · 可在 Safari 添加到主屏幕
+    </div>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const SAVED_KEY = 'nsr_saved_v1';
+    const HIDDEN_KEY = 'nsr_hidden_v1';
+
+    let currentDoc = null;
+    let activeFilter = 'all';
+    let searchTerm = '';
+    const expandedOrig = new Set();
+
+    const loadMap = (key) => {
+      try { return JSON.parse(localStorage.getItem(key) || '{}'); }
+      catch { return {}; }
+    };
+    const saveMap = (key, obj) => {
+      try { localStorage.setItem(key, JSON.stringify(obj)); } catch {}
+    };
+
+    let savedMap = loadMap(SAVED_KEY);
+    let hiddenMap = loadMap(HIDDEN_KEY);
+
+    const $ = (id) => document.getElementById(id);
+
+    let toastTimer;
+    function showToast(msg) {
+      const el = $('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 1800);
+    }
+
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, (c) => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[c]));
+    }
+
+    function updateSavedCount() {
+      $('saved-count').textContent = Object.keys(savedMap).length;
+    }
+
+    function renderNiches(niches) {
+      const wrap = $('niches-wrap');
+      const list = $('niches-list');
+      if (!niches || !niches.length) {
+        wrap.hidden = true;
+        return;
+      }
+      wrap.hidden = false;
+      list.innerHTML = niches.map((n) => `
+        <a class="niche-chip" href="${esc(n.url)}" target="_blank" rel="noopener" title="${esc(n.detail)}">
+          <span>${esc(n.keyword)}</span>
+          <span class="niche-delta">${esc(n.delta)}</span>
+        </a>
+      `).join('');
+    }
+
+    function getDisplayItems() {
+      if (activeFilter === 'saved') {
+        const list = Object.values(savedMap).sort((a, b) => (b.saved_at || '').localeCompare(a.saved_at || ''));
+        return filterBySearch(list);
+      }
+      const items = (currentDoc && currentDoc.items) ? currentDoc.items : [];
+      const filtered = items.filter((item) => {
+        if (hiddenMap[item.domain]) return false;
+        if (activeFilter === 'paid' && !(item.payments && item.payments.length)) return false;
+        if (activeFilter === 'pricing' && !item.has_pricing) return false;
+        if (activeFilter === 'top' && Number(item.quality_score || 0) < 2.5) return false;
+        return true;
+      });
+      return filterBySearch(filtered);
+    }
+
+    function filterBySearch(items) {
+      const q = searchTerm.trim().toLowerCase();
+      if (!q) return items;
+      return items.filter((item) => {
+        const hay = [
+          item.domain, item.title, item.description,
+          item.zh_title, item.zh_description,
+          item.category_label, item.audience_label,
+          item.ai_summary, item.ai_angle,
+          ...(item.payments || [])
+        ].join(' ').toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    function renderFeed() {
+      $('bookmark-bar').classList.toggle('show', activeFilter === 'saved');
+      const items = getDisplayItems();
+      const feed = $('feed');
+
+      if (!items.length) {
+        feed.innerHTML = `<div class="empty">${
+          activeFilter === 'saved'
+            ? '还没有收藏的项目，看到喜欢的点一下 ☆ 即可收藏。'
+            : '当前条件下没有匹配的新站。'
+        }</div>`;
+        return;
+      }
+
+      feed.innerHTML = items.map((item) => {
+        const isSaved = Boolean(savedMap[item.domain]);
+        const isOrigOpen = expandedOrig.has(item.domain);
+
+        const badgeText = item.ai_score != null ? `AI ${item.ai_score}` : `Q ${item.quality_score}`;
+        const badgeHigh = item.ai_score != null ? item.ai_score >= 8.0 : Number(item.quality_score) >= 2.5;
+
+        const metaParts = [];
+        if (item.category_label) metaParts.push(`<span>${esc(item.category_label)}</span>`);
+        if (item.audience_label) metaParts.push(`<span>${esc(item.audience_label)}</span>`);
+        if (item.monetization_label) metaParts.push(`<span>${esc(item.monetization_label)}</span>`);
+        if (item.payments && item.payments.length) {
+          metaParts.push(`<span class="meta-pay">${esc(item.payments.join(' / '))}</span>`);
+        }
+
+        const displayTitle = item.zh_title || item.title;
+        const displayDesc = item.ai_summary || item.zh_description || item.description;
+        const hasDiffOrig = Boolean(
+          (item.title && item.title !== displayTitle) ||
+          (item.description && item.description !== displayDesc)
+        );
+
+        const angleHtml = item.ai_angle
+          ? `<div class="ai-angle"><strong>切入点：</strong>${esc(item.ai_angle)}</div>`
+          : '';
+
+        const origHtml = (hasDiffOrig && isOrigOpen)
+          ? `<div class="orig-box">
+               <div class="orig-title">${esc(item.title)}</div>
+               <div>${esc(item.description)}</div>
+             </div>`
+          : '';
+
+        const pricingLink = item.pricing_url
+          ? `<a class="foot-link secondary" href="${esc(item.pricing_url)}" target="_blank" rel="noopener">定价页</a>`
+          : '';
+
+        const origToggle = hasDiffOrig
+          ? `<button class="icon-action" data-action="orig" data-domain="${esc(item.domain)}">${isOrigOpen ? '收起原文' : '原文'}</button>`
+          : '';
+
+        const hideBtn = activeFilter === 'saved'
+          ? ''
+          : `<button class="icon-action" data-action="hide" data-domain="${esc(item.domain)}" title="隐藏">×</button>`;
+
+        return `
+          <article class="card">
+            <div class="card-head">
+              <div class="domain-row">
+                ${item.favicon ? `<img class="fav" src="${esc(item.favicon)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ''}
+                <a class="domain-link" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.domain)}</a>
+              </div>
+              <span class="badge ${badgeHigh ? 'high' : ''}">${esc(badgeText)}</span>
+            </div>
+
+            <div class="meta-line">${metaParts.join('<span class="meta-sep">·</span>')}</div>
+
+            <h2 class="zh-title">${esc(displayTitle)}</h2>
+            ${displayDesc ? `<p class="zh-desc">${esc(displayDesc)}</p>` : ''}
+            ${angleHtml}
+            ${origHtml}
+
+            <div class="card-foot">
+              <div class="foot-left">
+                <a class="foot-link" href="${esc(item.url)}" target="_blank" rel="noopener">访问官网 ↗</a>
+                ${pricingLink}
+              </div>
+              <div class="foot-right">
+                ${origToggle}
+                <button class="icon-action ${isSaved ? 'saved' : ''}" data-action="save" data-domain="${esc(item.domain)}" title="收藏">${isSaved ? '★ 已藏' : '☆ 收藏'}</button>
+                ${hideBtn}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    async function loadDigest(target = 'latest') {
+      const path = target === 'latest' ? 'data/latest.json' : `data/history/${target}.json`;
+      try {
+        const res = await fetch(`${path}?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        currentDoc = await res.json();
+        $('page-title').textContent = currentDoc.site_title || '新站雷达日报';
+
+        const sel = currentDoc.stats?.selected ?? (currentDoc.items?.length || 0);
+        const scanned = currentDoc.stats?.scanned ?? 0;
+        const updated = currentDoc.updated_at ? currentDoc.updated_at.slice(5, 16).replace('T', ' ') : '';
+        $('summary-line').innerHTML = `
+          <span>精选 <strong>${sel}</strong> 个新站 · 初筛 ${scanned} 个</span>
+          <span>${esc(updated)} 更新</span>
+        `;
+
+        renderNiches(currentDoc.rising_niches || []);
+        renderFeed();
+      } catch (err) {
+        $('summary-line').textContent = '';
+        $('feed').innerHTML = `<div class="empty">加载失败（${esc(err.message)}），请先运行抓取脚本。</div>`;
+      }
+    }
+
+    async function loadIndex() {
+      try {
+        const res = await fetch(`data/index.json?t=${Date.now()}`);
+        if (!res.ok) return;
+        const idx = await res.json();
+        const sel = $('date-select');
+        const dates = idx.dates || [];
+        if (dates.length) {
+          sel.innerHTML = dates.map((d, i) => `<option value="${i === 0 ? 'latest' : esc(d)}">${esc(d)}${i === 0 ? ' · 最新' : ''}</option>`).join('');
+        }
+      } catch {}
+    }
+
+    $('filter-tabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.tab-btn');
+      if (!btn) return;
+      activeFilter = btn.dataset.filter;
+      document.querySelectorAll('#filter-tabs .tab-btn').forEach((b) => b.classList.toggle('active', b === btn));
+      renderFeed();
+    });
+
+    $('search-input').addEventListener('input', (e) => {
+      searchTerm = e.target.value;
+      renderFeed();
+    });
+
+    $('date-select').addEventListener('change', (e) => {
+      loadDigest(e.target.value);
+    });
+
+    $('feed').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-action]');
+      if (!btn) return;
+      const domain = btn.dataset.domain;
+      const action = btn.dataset.action;
+
+      if (action === 'orig') {
+        if (expandedOrig.has(domain)) expandedOrig.delete(domain);
+        else expandedOrig.add(domain);
+        renderFeed();
+      } else if (action === 'save') {
+        if (savedMap[domain]) {
+          delete savedMap[domain];
+          showToast('已取消收藏');
+        } else {
+          const item = (currentDoc?.items || []).find((x) => x.domain === domain);
+          if (item) {
+            savedMap[domain] = { ...item, saved_at: new Date().toISOString() };
+            showToast('已收藏');
+          }
+        }
+        saveMap(SAVED_KEY, savedMap);
+        updateSavedCount();
+        renderFeed();
+      } else if (action === 'hide') {
+        hiddenMap[domain] = true;
+        saveMap(HIDDEN_KEY, hiddenMap);
+        showToast(`已隐藏 ${domain}`);
+        renderFeed();
+      }
+    });
+
+    $('copy-saved-btn').addEventListener('click', async () => {
+      const list = Object.values(savedMap);
+      if (!list.length) return showToast('收藏夹为空');
+      const md = list.map((x) => `- [${x.domain}](${x.url}) - ${x.ai_summary || x.zh_description || x.title}`).join('\n');
+      try {
+        await navigator.clipboard.writeText(md);
+        showToast(`已复制 ${list.length} 条 Markdown`);
+      } catch {
+        showToast('复制失败');
+      }
+    });
+
+    updateSavedCount();
+    loadIndex();
+    loadDigest('latest');
+  </script>
+</body>
+</html>
