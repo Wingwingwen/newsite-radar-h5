@@ -43,7 +43,7 @@ jobs:
           fi
 
       - name: Wait briefly for Pages refresh & send iOS Bark push
-        if: steps.commit.outputs.changed == 'true'
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         env:
           BARK_KEY: ${{ secrets.BARK_KEY }}
           SITE_URL: ${{ secrets.SITE_URL }}

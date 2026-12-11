@@ -490,19 +490,28 @@ def enrich_with_llm(candidates: List[Dict[str, Any]], cfg: Dict[str, Any]) -> Li
     return enriched or batch[:5]
 
 
-def build_bark_endpoint(bark_key: str) -> str:
-    k = bark_key.strip().rstrip("/")
-    if k.startswith("http://") or k.startswith("https://"):
-        # Support passing full https://api.day.app/<key>
-        parts = urllib.parse.urlparse(k)
-        # If path has device key, convert to POST /push with device_key or direct endpoint
-        return k
-    return f"https://api.day.app/{k}"
+def parse_bark_target(bark_key: str) -> tuple:
+    """Parse raw device key or full Bark URL (even with trailing demo path) into (push_endpoint, device_key)."""
+    raw = bark_key.strip()
+    if raw.startswith("http://") or raw.startswith("https://"):
+        parsed = urllib.parse.urlparse(raw)
+        origin = f"{parsed.scheme}://{parsed.netloc}"
+        segments = [seg for seg in parsed.path.split("/") if seg]
+        # Strip trailing '/push' if user pasted /push, otherwise first path segment is the device key
+        if not segments:
+            return f"{origin}/push", ""
+        device_key = segments[0]
+        return f"{origin}/push", device_key
+    # Handle if user accidentally pasted key/some-text without scheme
+    device_key = raw.strip("/").split("/")[0]
+    return "https://api.day.app/push", device_key
 
 
 def send_bark_notification(items: List[Dict[str, Any]], niches: List[Dict[str, Any]], cfg: Dict[str, Any], dry_run: bool = False) -> None:
     bark_key = os.environ.get("BARK_KEY", "").strip()
     site_url = os.environ.get("SITE_URL", "").strip()
+    if site_url and not site_url.startswith(("http://", "https://")):
+        site_url = f"https://{site_url}"
     top_n = int(cfg.get("bark_top_preview", 3))
 
     if not items:
@@ -542,10 +551,25 @@ def send_bark_notification(items: List[Dict[str, Any]], niches: List[Dict[str, A
             print("[info] Set BARK_KEY env var to send real iOS push via Bark.")
         return
 
-    endpoint = build_bark_endpoint(bark_key)
+    endpoint, device_key = parse_bark_target(bark_key)
+    if not device_key:
+        print("[error] BARK_KEY appears empty or malformed.", file=sys.stderr)
+        sys.exit(1)
+    payload["device_key"] = device_key
+
     try:
         res = http_post_json(endpoint, payload, timeout=15)
         print(f"[ok] Bark push sent: {res}")
+    except urllib.error.HTTPError as exc:
+        err_body = ""
+        try:
+            err_body = exc.read().decode("utf-8", errors="replace")
+            if device_key:
+                err_body = err_body.replace(device_key, "***")
+        except Exception:
+            pass
+        print(f"[error] Bark push failed: HTTP {exc.code} {exc.reason} | {err_body}", file=sys.stderr)
+        sys.exit(1)
     except Exception as exc:
         print(f"[error] Bark push failed: {exc}", file=sys.stderr)
         sys.exit(1)
