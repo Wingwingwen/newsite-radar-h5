@@ -393,12 +393,14 @@ def filter_and_rank(raw_items: List[Dict[str, Any]], cfg: Dict[str, Any], seen: 
                 "core_need": "",
                 "pricing_text": "",
                 "grade": rule_grade(scored["rule_score"], q),
+                "seo_keywords": [],
                 "zh_title": "",
                 "zh_description": "",
                 "ai_score": None,
                 "ai_summary": "",
                 "ai_angle": "",
                 "_pricing_snippet": "",
+                "_seo_hints": "",
             }
         )
 
@@ -472,6 +474,58 @@ def guess_pricing_fallback(item: Dict[str, Any], snippet: str) -> str:
     return "未公开"
 
 
+def extract_seo_hints_from_html(page_html: str) -> str:
+    hints: List[str] = []
+    # <meta name="keywords" content="...">
+    m_kw = re.search(r'<meta[^>]+name=["\']keywords["\'][^>]+content=["\']([^"\']+)["\']', page_html, re.I)
+    if not m_kw:
+        m_kw = re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']keywords["\']', page_html, re.I)
+    if m_kw:
+        kw_raw = html_lib.unescape(m_kw.group(1)).strip()
+        if kw_raw:
+            hints.append(f"meta_keywords: {kw_raw[:180]}")
+
+    # Extract H1 and top H2 headings
+    h1s = [re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+           for x in re.findall(r"<h1[^>]*>(.*?)</h1>", page_html, re.S | re.I)[:2]]
+    h1s = [x for x in h1s if 3 <= len(x) <= 100]
+    if h1s:
+        hints.append("h1: " + " | ".join(h1s))
+
+    h2s = [re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]+>", " ", x))).strip()
+           for x in re.findall(r"<h2[^>]*>(.*?)</h2>", page_html, re.S | re.I)[:4]]
+    h2s = [x for x in h2s if 3 <= len(x) <= 80]
+    if h2s:
+        hints.append("h2: " + " | ".join(h2s[:3]))
+
+    return " ; ".join(hints)[:320]
+
+
+def fallback_seo_keywords(item: Dict[str, Any]) -> List[str]:
+    # Extract from meta_keywords if present in _seo_hints
+    hints = item.get("_seo_hints") or ""
+    m = re.search(r"meta_keywords:\s*([^;]+)", hints)
+    if m:
+        kws = [k.strip().lower() for k in m.group(1).split(",") if 2 <= len(k.strip()) <= 36]
+        if kws:
+            return kws[:5]
+
+    # Fallback: build concise phrases from title/matched_keywords
+    stop = {"the", "and", "for", "with", "your", "from", "that", "this", "into", "free", "best", "online", "app", "website", "platform", "software"}
+    title = (item.get("title") or "").lower()
+    words = [w for w in re.findall(r"[a-z0-9][a-z0-9\-]{2,}", title) if w not in stop]
+    out: List[str] = []
+    for kw in (item.get("matched_keywords") or []):
+        if kw not in out:
+            out.append(kw)
+    for w in words:
+        if w not in out:
+            out.append(w)
+        if len(out) >= 4:
+            break
+    return out[:4]
+
+
 def probe_pricing_snippets(candidates: List[Dict[str, Any]], cfg: Dict[str, Any]) -> None:
     probe_cfg = cfg.get("pricing_probe") or {}
     if not probe_cfg.get("enabled", True) or not candidates:
@@ -496,17 +550,17 @@ def probe_pricing_snippets(candidates: List[Dict[str, Any]], cfg: Dict[str, Any]
                 },
             )
             with urllib.request.urlopen(req, timeout=timeout_s, context=ssl_ctx) as resp:
-                # Only read first 180KB to keep fast
                 raw = resp.read(180_000).decode("utf-8", errors="replace")
             snippet = extract_price_snippet_from_html(raw)
             item["_pricing_snippet"] = snippet
+            item["_seo_hints"] = extract_seo_hints_from_html(raw)
             if not item.get("pricing_text"):
                 item["pricing_text"] = guess_pricing_fallback(item, snippet)
         except Exception:
             if not item.get("pricing_text"):
                 item["pricing_text"] = guess_pricing_fallback(item, "")
 
-    print(f"[probe] Checking public pricing pages for {len(targets)} candidates...")
+    print(f"[probe] Checking public pages (pricing + SEO hints) for {len(targets)} candidates...")
     with ThreadPoolExecutor(max_workers=6) as pool:
         list(pool.map(_probe_one, targets))
     found = sum(1 for x in targets if x.get("_pricing_snippet"))
@@ -583,6 +637,9 @@ def ensure_chinese_descriptions(items: List[Dict[str, Any]]) -> None:
         if not item.get("pricing_text"):
             item["pricing_text"] = guess_pricing_fallback(item, item.get("_pricing_snippet", ""))
 
+        if not item.get("seo_keywords"):
+            item["seo_keywords"] = fallback_seo_keywords(item)
+
     with ThreadPoolExecutor(max_workers=2) as pool:
         list(pool.map(_fill_one, items))
 
@@ -632,13 +689,14 @@ def enrich_with_llm(candidates: List[Dict[str, Any]], cfg: Dict[str, Any]) -> Tu
             "sources": c["sources"],
             "quality_score": c["quality_score"],
             "pricing_snippet": c.get("_pricing_snippet", "")[:320],
+            "seo_hints": c.get("_seo_hints", "")[:260],
         }
         for c in batch
     ]
 
     prompt = (
         f"你是一名专注独立开发与细分 SaaS 机会的产品研究员。用户关注方向：{user_focus}\n"
-        "请阅读下面这批刚上线的新网站（含抓取到的官网公开收费片段 `pricing_snippet`），输出一份高信息密度的**中文日报 Brief**。\n\n"
+        "请阅读下面这批刚上线的新网站（含抓取到的官网公开收费片段 `pricing_snippet` 与页面标题/SEO线索 `seo_hints`），输出一份高信息密度的**中文日报 Brief**。\n\n"
         "输出要求（严格 JSON）：\n"
         "1. `brief_intro`: 2 句自然精炼的中文导语（总计 45~90 字），总结今天这批站点里最值得留意的方向（例如在一次性付款、实用工具或某细分赛道冒出了什么垂直老需求），并说明下方按研究优先级排列。\n"
         "2. `items`: 对每个候选网站逐一输出：\n"
@@ -652,10 +710,11 @@ def enrich_with_llm(candidates: List[Dict[str, Any]], cfg: Dict[str, Any]) -> Tu
         "       * `B`：有一定参考价值，但切口一般或偏红海\n"
         "       * `C`：同质化泛套壳、空壳或研究价值低\n"
         "   - `score`: 1.0~10.0 分（保留 1 位小数，用于同等级内排序）\n"
+        "   - `seo_keywords`: 数组，提炼 3~5 个该网站核心承接的 **Google 真实搜索长尾 SEO 关键词**（英文站用英文小写短语如 `[\"plywood cut list optimizer\", \"sheet goods calculator\"]`，中文站用中文词；要具体、有搜索意图，不要写 `saas`、`website`、`tool` 这类宽泛词）。\n"
         "   - `zh_title`: 简洁中文标题「产品名：一句话定位」（<=26字）\n"
         "   - `summary`: 通顺的中文项目简介，说清做什么、怎么用、给谁用（30~65字）\n"
         "   - `angle`: 一句话犀利产品点评，点出机会切入点、可复刻性或风险点（20~45字）\n\n"
-        '严格只返回 JSON 对象：{"brief_intro": "...", "items": [{"domain": "...", "product_name": "...", "core_need": "...", "pricing_text": "...", "grade": "A", "score": 8.2, "zh_title": "...", "summary": "...", "angle": "..."}]}\n\n'
+        '严格只返回 JSON 对象：{"brief_intro": "...", "items": [{"domain": "...", "product_name": "...", "core_need": "...", "pricing_text": "...", "grade": "A", "score": 8.2, "seo_keywords": ["keyword 1", "keyword 2"], "zh_title": "...", "summary": "...", "angle": "..."}]}\n\n'
         f"候选网站：\n{json.dumps(compact, ensure_ascii=False)}"
     )
 
@@ -731,6 +790,8 @@ def enrich_with_llm(candidates: List[Dict[str, Any]], cfg: Dict[str, Any]) -> Tu
                 c["core_need"] = str(ai["core_need"]).strip()[:24]
             if ai.get("pricing_text"):
                 c["pricing_text"] = str(ai["pricing_text"]).strip()[:22]
+            if isinstance(ai.get("seo_keywords"), list):
+                c["seo_keywords"] = [str(k).strip() for k in ai["seo_keywords"] if str(k).strip()][:5]
             if ai.get("zh_title"):
                 c["zh_title"] = str(ai["zh_title"]).strip()
             c["ai_summary"] = str(ai.get("summary") or "").strip()

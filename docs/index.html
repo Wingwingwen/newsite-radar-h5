@@ -479,6 +479,44 @@
     }
     .ai-angle strong { color: var(--accent); font-weight: 600; }
 
+    .seo-box {
+      margin-top: 10px;
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .seo-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+      padding: 3px 0;
+      flex: none;
+    }
+    .seo-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      flex: 1;
+      min-width: 0;
+    }
+    .seo-tag {
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--ink-2);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 11.5px;
+      line-height: 1.5;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .seo-tag:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
     .orig-box {
       margin-top: 10px;
       padding: 10px 12px;
@@ -752,7 +790,8 @@
         const hay = [
           item.domain, item.product_name, item.core_need, item.pricing_text,
           item.title, item.description, item.zh_title, item.zh_description,
-          item.category_label, item.audience_label, item.ai_summary, item.ai_angle
+          item.category_label, item.audience_label, item.ai_summary, item.ai_angle,
+          ...(item.seo_keywords || [])
         ].join(' ').toLowerCase();
         return hay.includes(q);
       });
@@ -801,6 +840,15 @@
           ? `<div class="ai-angle"><strong>💡 AI 点评：</strong>${esc(item.ai_angle)}</div>`
           : '';
 
+        const seoHtml = (item.seo_keywords && item.seo_keywords.length)
+          ? `<div class="seo-box">
+               <span class="seo-label">SEO 词</span>
+               <div class="seo-tags">
+                 ${item.seo_keywords.map((kw) => `<button type="button" class="seo-tag" data-action="copy-kw" data-kw="${esc(kw)}" title="点击复制关键词">${esc(kw)}</button>`).join('')}
+               </div>
+             </div>`
+          : '';
+
         const origHtml = (hasDiffOrig && isOrigOpen)
           ? `<div class="orig-box">
                <div class="orig-title">${esc(item.title)}</div>
@@ -839,6 +887,7 @@
             <h3 class="zh-title">${esc(displayTitle)}</h3>
             ${displayDesc ? `<p class="zh-desc">${esc(displayDesc)}</p>` : ''}
             ${angleHtml}
+            ${seoHtml}
             ${origHtml}
 
             <div class="card-foot">
@@ -940,7 +989,13 @@
       const domain = btn.dataset.domain;
       const action = btn.dataset.action;
 
-      if (action === 'orig') {
+      if (action === 'copy-kw') {
+        const kw = btn.dataset.kw || '';
+        if (!kw) return;
+        navigator.clipboard?.writeText(kw)
+          .then(() => showToast(`已复制：${kw}`))
+          .catch(() => showToast(kw));
+      } else if (action === 'orig') {
         if (expandedOrig.has(domain)) expandedOrig.delete(domain);
         else expandedOrig.add(domain);
         renderFeed();
