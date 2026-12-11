@@ -434,8 +434,8 @@ def enrich_with_llm(candidates: List[Dict[str, Any]], cfg: Dict[str, Any]) -> Li
     gh_token = os.environ.get("GITHUB_TOKEN", "").strip()
 
     if api_key:
-        base_url = os.environ.get("LLM_BASE_URL", "https://api.openai.com/v1").rstrip("/")
-        model = os.environ.get("LLM_MODEL", "gpt-4o-mini").strip() or "gpt-4o-mini"
+        base_url = os.environ.get("LLM_BASE_URL", "").strip().rstrip("/") or "https://api.openai.com/v1"
+        model = os.environ.get("LLM_MODEL", "").strip() or "gpt-4o-mini"
         provider_label = f"custom({model})"
     elif gh_token:
         # Built-in free GitHub Models inference in GitHub Actions (requires `models: read`)
