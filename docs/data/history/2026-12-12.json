@@ -1,0 +1,582 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T18:18:14+08:00",
+  "site_title": "新站雷达日报",
+  "brief": {
+    "title": "这批新网站中，最值得看的机会",
+    "intro": "今日最值得留意的是菜单栏AI花费追踪与域名检测API等极窄开发者工具，买断与积分包变现清晰。下方按研究优先级S到C排列，优先看可复刻的垂直老需求与轻订阅产品。",
+    "footnote": "以上收费信息来自各产品公开官网，尚未核实这些新站的实际订单和收入。"
+  },
+  "stats": {
+    "scanned": 90,
+    "selected": 10,
+    "grade_s": 2,
+    "grade_a": 5,
+    "with_payment": 1,
+    "with_pricing": 10,
+    "ai_enabled": true
+  },
+  "rising_niches": [
+    {
+      "rank": 1,
+      "keyword": "happywan",
+      "count": "81",
+      "delta": "+680%",
+      "detail": "7 → 81 (7d)",
+      "url": "https://newsiteradar.app/en/niche/happywan"
+    },
+    {
+      "rank": 2,
+      "keyword": "banana",
+      "count": "67",
+      "delta": "+1405%",
+      "detail": "3 → 67 (7d)",
+      "url": "https://newsiteradar.app/en/niche/banana"
+    },
+    {
+      "rank": 3,
+      "keyword": "nano",
+      "count": "67",
+      "delta": "+1405%",
+      "detail": "3 → 67 (7d)",
+      "url": "https://newsiteradar.app/en/niche/nano"
+    },
+    {
+      "rank": 4,
+      "keyword": "wan",
+      "count": "50",
+      "delta": "+742%",
+      "detail": "4 → 50 (7d)",
+      "url": "https://newsiteradar.app/en/niche/wan"
+    },
+    {
+      "rank": 5,
+      "keyword": "45s",
+      "count": "47",
+      "delta": "+692%",
+      "detail": "4 → 47 (7d)",
+      "url": "https://newsiteradar.app/en/niche/45s"
+    },
+    {
+      "rank": 6,
+      "keyword": "spec",
+      "count": "72",
+      "delta": "+223%",
+      "detail": "15 → 72 (7d)",
+      "url": "https://newsiteradar.app/en/niche/spec"
+    },
+    {
+      "rank": 7,
+      "keyword": "loan",
+      "count": "66",
+      "delta": "+218%",
+      "detail": "14 → 66 (7d)",
+      "url": "https://newsiteradar.app/en/niche/loan"
+    },
+    {
+      "rank": 8,
+      "keyword": "happy",
+      "count": "60",
+      "delta": "+237%",
+      "detail": "12 → 60 (7d)",
+      "url": "https://newsiteradar.app/en/niche/happy"
+    },
+    {
+      "rank": 9,
+      "keyword": "calculator",
+      "count": "558",
+      "delta": "+34%",
+      "detail": "280 → 558 (7d)",
+      "url": "https://newsiteradar.app/en/niche/calculator"
+    },
+    {
+      "rank": 10,
+      "keyword": "year",
+      "count": "119",
+      "delta": "+91%",
+      "detail": "42 → 119 (7d)",
+      "url": "https://newsiteradar.app/en/niche/year"
+    },
+    {
+      "rank": 11,
+      "keyword": "quantum",
+      "count": "83",
+      "delta": "+107%",
+      "detail": "27 → 83 (7d)",
+      "url": "https://newsiteradar.app/en/niche/quantum"
+    },
+    {
+      "rank": 12,
+      "keyword": "gift",
+      "count": "286",
+      "delta": "+40%",
+      "detail": "138 → 286 (7d)",
+      "url": "https://newsiteradar.app/en/niche/gift"
+    }
+  ],
+  "items": [
+    {
+      "domain": "microrouter.app",
+      "product_name": "MicroRouter",
+      "url": "https://microrouter.app/",
+      "pricing_url": "https://microrouter.app/#pricing",
+      "has_pricing": true,
+      "title": "MicroRouter — macOS Menu Bar AI Usage & Spend Tracker",
+      "description": "Track OpenRouter, Claude, Codex, Gemini & DeepSeek balances, rate limits, and spend from your Mac menu bar. Apple notarized. 7-day free trial, £9.99 once.",
+      "favicon": "https://microrouter.app/logo/microrouter-icon.webp",
+      "og_image": "https://microrouter.app/og-card.png",
+      "list_date": "2026-12-12",
+      "found_at": "2026-12-12T07:45:24Z",
+      "lang": "EN",
+      "quality_score": 2.5,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "developer",
+      "audience_label": "开发者",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 82.8,
+      "reasons": [
+        "含定价页",
+        "命中词: ai, tracker, mac"
+      ],
+      "matched_keywords": [
+        "ai",
+        "tracker",
+        "mac"
+      ],
+      "core_need": "多模型用量花费追踪",
+      "pricing_text": "£9.99买断",
+      "grade": "S",
+      "seo_keywords": [
+        "macos ai usage tracker",
+        "openrouter balance monitor mac",
+        "claude codex rate limit tracker",
+        "ai spend tracker menu bar"
+      ],
+      "zh_title": "MicroRouter：菜单栏多AI花费追踪",
+      "zh_description": "在Mac菜单栏实时查看OpenRouter、Claude、Codex等余额、限额与花费曲线并预测月末支出，面向重度AI开发者。",
+      "ai_score": 9.2,
+      "ai_summary": "在Mac菜单栏实时查看OpenRouter、Claude、Codex等余额、限额与花费曲线并预测月末支出，面向重度AI开发者。",
+      "ai_angle": "切口极窄但付费意愿强，买断价清晰，小团队可复刻多供应商聚合。"
+    },
+    {
+      "domain": "sitefactsapi.com",
+      "product_name": "SiteFacts",
+      "url": "https://sitefactsapi.com/",
+      "pricing_url": "https://sitefactsapi.com/pricing",
+      "has_pricing": true,
+      "title": "Free domain checker: SPF, DKIM, DMARC, tech stack and DNS | SiteFacts",
+      "description": "Free domain checker: email security (SPF, DKIM, DMARC), tech stack and DNS in one lookup. API and MCP for developers and AI agents.",
+      "favicon": "https://sitefactsapi.com/favicon.svg",
+      "og_image": "",
+      "list_date": "2026-12-12",
+      "found_at": "2026-12-12T07:09:58Z",
+      "lang": "EN",
+      "quality_score": 2.01,
+      "category": "devtool",
+      "category_label": "开发工具",
+      "audience": "developer",
+      "audience_label": "开发者",
+      "monetization": "free_ad_none",
+      "monetization_label": "免费",
+      "payments": [
+        "Polar"
+      ],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 70.8,
+      "reasons": [
+        "已接 Polar",
+        "命中词: ai, api"
+      ],
+      "matched_keywords": [
+        "ai",
+        "api"
+      ],
+      "core_need": "域名邮件安全检测API",
+      "pricing_text": "免费起·$15积分包",
+      "grade": "S",
+      "seo_keywords": [
+        "spf dkim dmarc checker api",
+        "domain dns lookup api",
+        "email security checker spf dmarc",
+        "website tech stack detector api"
+      ],
+      "zh_title": "SiteFacts：域名安全一键检测API",
+      "zh_description": "一次查询返回SPF、DKIM、DMARC、DNS与技术栈，并提供API与MCP接口，面向开发者与AI Agent集成。",
+      "ai_score": 8.8,
+      "ai_summary": "一次查询返回SPF、DKIM、DMARC、DNS与技术栈，并提供API与MCP接口，面向开发者与AI Agent集成。",
+      "ai_angle": "开发者工具切口准、按次积分包好变现，API+MCP适合小团队复刻。"
+    },
+    {
+      "domain": "filmaholic.app",
+      "product_name": "Filmaholic",
+      "url": "https://filmaholic.app/",
+      "pricing_url": "https://filmaholic.app/",
+      "has_pricing": true,
+      "title": "Filmaholic",
+      "description": "The Filmaholic Filmlab PowerGrade for DaVinci Resolve, Filmaholic plugins for Premiere Pro and Resolve, and the Filmaholic film camera for iPhone, Mac and Android.",
+      "favicon": "https://filmaholic.app/a/icon.png",
+      "og_image": "https://filmaholic.app/a/og.jpg",
+      "list_date": "2026-12-12",
+      "found_at": "2026-12-12T07:33:17Z",
+      "lang": "EN",
+      "quality_score": 2.06,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "one_time_digital",
+      "monetization_label": "买断制",
+      "payments": [],
+      "sources": [
+        "一次性付款"
+      ],
+      "rule_score": 72.9,
+      "reasons": [
+        "一次性买断",
+        "含定价页",
+        "命中词: mac"
+      ],
+      "matched_keywords": [
+        "mac"
+      ],
+      "core_need": "胶片调色LUT与插件",
+      "pricing_text": "US$20买断起",
+      "grade": "A",
+      "seo_keywords": [
+        "davinci resolve film lut pack",
+        "filmlab powergrade davinci resolve",
+        "premiere pro film emulation plugin",
+        "35mm film lut pack for editors"
+      ],
+      "zh_title": "Filmaholic：胶片调色LUT与插件",
+      "zh_description": "为DaVinci与Premiere提供胶片模拟调色包、LUT插件，面向视频创作者与调色师按次买断使用。",
+      "ai_score": 8.1,
+      "ai_summary": "为DaVinci与Premiere提供胶片模拟调色包、LUT插件，面向视频创作者与调色师按次买断使用。",
+      "ai_angle": "创作者付费意愿高、买断清晰，靠视觉样片获客，小团队可做资产包切入。"
+    },
+    {
+      "domain": "onceboard.app",
+      "product_name": "Onceboard",
+      "url": "https://onceboard.app/",
+      "pricing_url": "https://onceboard.app/#pricing",
+      "has_pricing": true,
+      "title": "Onceboard — Quick Reply Keyboard & Text Expander for iPhone",
+      "description": "Save replies, emails, card details and links once — paste them into any app in one tap. A private quick reply keyboard and text expander for iPhone. Try it free for 7 days.",
+      "favicon": "https://onceboard.app/icon-64.png",
+      "og_image": "https://onceboard.app/og.png",
+      "list_date": "2026-12-12",
+      "found_at": "2026-12-12T07:02:01Z",
+      "lang": "EN",
+      "quality_score": 2.4,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 71.9,
+      "reasons": [
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "iPhone快捷回复键盘",
+      "pricing_text": "$4.99/年",
+      "grade": "A",
+      "seo_keywords": [
+        "iphone text expander keyboard",
+        "quick reply keyboard iphone",
+        "paste saved replies ios keyboard",
+        "ios clipboard templates app"
+      ],
+      "zh_title": "Onceboard：iPhone快捷回复键盘",
+      "zh_description": "在iPhone自定义键盘中一键粘贴常用回复、邮件与链接模板，数据不离设备，面向自由职业者与高频沟通者。",
+      "ai_score": 8.0,
+      "ai_summary": "在iPhone自定义键盘中一键粘贴常用回复、邮件与链接模板，数据不离设备，面向自由职业者与高频沟通者。",
+      "ai_angle": "老需求在iOS键盘形态重做，隐私本地是卖点，但年费极低需走量。"
+    },
+    {
+      "domain": "renovai.tech",
+      "product_name": "RenovAI",
+      "url": "https://renovai.tech/",
+      "pricing_url": "https://renovai.tech/",
+      "has_pricing": true,
+      "title": "RenovAI – Your home’s source of truth",
+      "description": "Capture your home once, compare quotes you can actually read, and decide DIY vs pro with the risk made plain.",
+      "favicon": "https://renovai.tech/favicon.svg",
+      "og_image": "https://renovai.tech/og-image.png",
+      "list_date": "2026-12-12",
+      "found_at": "2026-12-12T07:07:23Z",
+      "lang": "EN",
+      "quality_score": 2.47,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 70.4,
+      "reasons": [
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "装修报价对比决策",
+      "pricing_text": "未公开",
+      "grade": "A",
+      "seo_keywords": [
+        "home renovation quote comparison",
+        "compare contractor quotes tool",
+        "renovation cost estimator compare quotes",
+        "diy vs contractor cost calculator"
+      ],
+      "zh_title": "RenovAI：装修报价对比决策",
+      "zh_description": "拍一次房屋现状即可生成结构化清单，对比多家装修报价的漏项与差价，帮业主判断自装还是找承包商。",
+      "ai_score": 7.9,
+      "ai_summary": "拍一次房屋现状即可生成结构化清单，对比多家装修报价的漏项与差价，帮业主判断自装还是找承包商。",
+      "ai_angle": "装修报价不透明是真痛点，切口垂直，但获客与报价标准化难度高。"
+    },
+    {
+      "domain": "signthedoc.app",
+      "product_name": "SignTheDoc",
+      "url": "https://signthedoc.app/",
+      "pricing_url": "https://signthedoc.app/#pricing",
+      "has_pricing": true,
+      "title": "Secure e-signatures with your own branded portal · SignTheDoc",
+      "description": "Run several businesses from one e-signature account. Each gets its own branded signing portal, team, folders and encrypted storage. Free 14-day trial, no card needed.",
+      "favicon": "https://signthedoc.app/assets/favicon.svg",
+      "og_image": "https://signthedoc.app/assets/og-image.png",
+      "list_date": "2026-12-12",
+      "found_at": "2026-12-12T07:09:54Z",
+      "lang": "EN",
+      "quality_score": 2.59,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 75.4,
+      "reasons": [
+        "高质量 Q2.6",
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "多品牌电子签约门户",
+      "pricing_text": "免费试用·A$49/月起",
+      "grade": "A",
+      "seo_keywords": [
+        "branded e signature portal",
+        "multi business esign software",
+        "white label signing portal agency",
+        "client document signature portal"
+      ],
+      "zh_title": "SignTheDoc：多品牌电子签约门户",
+      "zh_description": "一个账户为多个业务创建独立品牌签约门户、团队与加密文档库，面向有多个客户品牌的小企业与代理商。",
+      "ai_score": 7.8,
+      "ai_summary": "一个账户为多个业务创建独立品牌签约门户、团队与加密文档库，面向有多个客户品牌的小企业与代理商。",
+      "ai_angle": "在红海电子签中用多品牌门户切代理商，定位巧但需验证获客。"
+    },
+    {
+      "domain": "examtimemachine.com",
+      "product_name": "Exam Time Machine",
+      "url": "https://examtimemachine.com/welcome",
+      "pricing_url": "https://examtimemachine.com/welcome#pricing",
+      "has_pricing": true,
+      "title": "Welcome | Exam Time Machine",
+      "description": "Welcome on Exam Time Machine. Exam Time Machine helps students stop wasting time revising what they already.",
+      "favicon": "https://media.base44.com/images/public/6b17c1715ccd2b7d4f7c1f63/9e19dd8653c349cd53b1abdf03acd8d7_logo.png/v1/fit/w_180,h_180/9e19dd8653c349cd53b1abdf03acd8d7_logo.png",
+      "og_image": "https://media.base44.com/images/public/6b17c1715ccd2b7d4f7c1f63/904d81ce69366d1f10380586ebeb1ee5_35bf0ef3-e78c-458d-8f15-a71aaf576be2.png/v1/fill/w_1200,h_630/904d81ce69366d1f10380586ebeb1ee5_35bf0ef3-e78c-458d-8f15-a71aaf576be2.png",
+      "list_date": "2026-12-12",
+      "found_at": "2026-12-12T07:32:25Z",
+      "lang": "EN",
+      "quality_score": 2.47,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "",
+      "audience_label": "",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 73.2,
+      "reasons": [
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "考试复习避开已掌握",
+      "pricing_text": "£6/月起",
+      "grade": "A",
+      "seo_keywords": [
+        "exam revision planner app",
+        "ai flashcards exam prediction",
+        "study topic tracker revision plan",
+        "personalized exam study plan app"
+      ],
+      "zh_title": "Exam Time Machine：避重复习规划",
+      "zh_description": "追踪各考试主题掌握度，预测重点并生成复习计划，避免重复复习已会内容，面向学生备考。",
+      "ai_score": 7.5,
+      "ai_summary": "追踪各考试主题掌握度，预测重点并生成复习计划，避免重复复习已会内容，面向学生备考。",
+      "ai_angle": "用避开已掌握切入复习痛点明确，轻订阅易转化但留存待验。"
+    },
+    {
+      "domain": "uhelpdesks.app",
+      "product_name": "uhelpdesks",
+      "url": "https://uhelpdesks.app/",
+      "pricing_url": "https://uhelpdesks.app/pricing",
+      "has_pricing": true,
+      "title": "uhelpdesks: help desk software for small business",
+      "description": "A simple helpdesk for small teams: one inbox for support email, forms and chat, plus a help centre, SLAs and AI replies. Free for 2 agents, then $9/agent.",
+      "favicon": "https://uhelpdesks.app/favicon.svg",
+      "og_image": "https://uhelpdesks.app/og/home.jpg",
+      "list_date": "2026-12-12",
+      "found_at": "2026-12-12T07:14:16Z",
+      "lang": "EN",
+      "quality_score": 2.57,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 78.2,
+      "reasons": [
+        "高质量 Q2.6",
+        "含定价页",
+        "命中词: ai"
+      ],
+      "matched_keywords": [
+        "ai"
+      ],
+      "core_need": "小团队客服工单管理",
+      "pricing_text": "$9/代理/月起",
+      "grade": "B",
+      "seo_keywords": [
+        "help desk software for small business",
+        "free helpdesk for 2 agents",
+        "simple support ticket system",
+        "email inbox helpdesk small team"
+      ],
+      "zh_title": "uhelpdesks：小团队简易客服工单",
+      "zh_description": "统一收邮件、表单与聊天工单，带帮助中心、SLA与AI回复，免费2代理起，面向小团队客服。",
+      "ai_score": 6.9,
+      "ai_summary": "统一收邮件、表单与聊天工单，带帮助中心、SLA与AI回复，免费2代理起，面向小团队客服。",
+      "ai_angle": "老需求但红海巨头林立，靠极简与低价切小团队，需差异化获客。"
+    },
+    {
+      "domain": "captainpdf.app",
+      "product_name": "CaptainPDF",
+      "url": "https://captainpdf.app/en/",
+      "pricing_url": "https://captainpdf.app/en/",
+      "has_pricing": true,
+      "title": "Edit PDF online — Free local PDF editor | CaptainPDF",
+      "description": "Edit, compress, merge, split and organise PDFs directly in your browser. Your documents stay on your device. Free, no account, no uploads.",
+      "favicon": "https://captainpdf.app/icons/icon-192.png",
+      "og_image": "https://captainpdf.app/icons/icon-512.png",
+      "list_date": "2026-12-12",
+      "found_at": "2026-12-12T07:26:14Z",
+      "lang": "EN",
+      "quality_score": 2.1,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 69.4,
+      "reasons": [
+        "含定价页",
+        "命中词: pdf"
+      ],
+      "matched_keywords": [
+        "pdf"
+      ],
+      "core_need": "本地PDF编辑处理",
+      "pricing_text": "免费",
+      "grade": "B",
+      "seo_keywords": [
+        "edit pdf online free no upload",
+        "local pdf editor browser",
+        "compress merge split pdf online",
+        "fill pdf forms automatically online"
+      ],
+      "zh_title": "CaptainPDF：本地PDF编辑处理",
+      "zh_description": "在浏览器本地编辑、压缩、合并与拆分PDF，文件不上传服务器，面向注重隐私的轻量办公用户。",
+      "ai_score": 6.7,
+      "ai_summary": "在浏览器本地编辑、压缩、合并与拆分PDF，文件不上传服务器，面向注重隐私的轻量办公用户。",
+      "ai_angle": "PDF工具红海，但本地不上传是清晰差异，靠SEO长尾与工具矩阵获客。"
+    },
+    {
+      "domain": "northpointhub.co.za",
+      "product_name": "Northpoint Hub",
+      "url": "https://northpointhub.co.za/",
+      "pricing_url": "https://northpointhub.co.za/pricing",
+      "has_pricing": true,
+      "title": "Northpoint Hub | POS system for South African businesses",
+      "description": "Northpoint Hub is the till, stock, website orders and back office for South African small businesses. Pick your trade, open a demo or start a free trial.",
+      "favicon": "https://northpointhub.co.za/app/icon.svg",
+      "og_image": "https://northpointhub.co.za/site/og/home.jpg?v=a3b824059a",
+      "list_date": "2026-12-12",
+      "found_at": "2026-12-12T04:00:11Z",
+      "lang": "EN",
+      "quality_score": 2.37,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 68.5,
+      "reasons": [
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "南非小店POS管理",
+      "pricing_text": "免费试用",
+      "grade": "B",
+      "seo_keywords": [
+        "pos system south african businesses",
+        "small business till stock system south africa",
+        "pos website orders back office",
+        "retail pos software south africa"
+      ],
+      "zh_title": "Northpoint Hub：南非小店POS管理",
+      "zh_description": "为南非小企业提供收银、库存、网站订单与后台管理一体POS，按行业选择方案并可免费试用。",
+      "ai_score": 6.6,
+      "ai_summary": "为南非小企业提供收银、库存、网站订单与后台管理一体POS，按行业选择方案并可免费试用。",
+      "ai_angle": "区域+行业POS是老刚需，但交付与本地支付合规重，小团队慎入。"
+    }
+  ]
+}
