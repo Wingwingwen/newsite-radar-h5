@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12T23:27:27+08:00",
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T22:15:23+08:00",
   "site_title": "新站雷达日报",
   "brief": {
     "title": "这批新网站中，最值得看的机会",
-    "intro": "今天最值得留意的是PBIX转换、木材下料与AB723合规等极窄老需求，买断与积分包变现清晰且易复刻。下方按S到C研究优先级排列，垂直工具优先于泛AI与课程站。",
+    "intro": "今日最亮眼的是垂直老需求回潮，伊斯兰讲座笔记、食品营养标签与家具户型适配均以极窄切口和买断/轻订阅验证付费意愿。下方按研究优先级从高到低排列，S级为可直接复刻的细分刚需工具。",
     "footnote": "以上收费信息来自各产品公开官网，尚未核实这些新站的实际订单和收入。"
   },
   "stats": {
     "scanned": 90,
     "selected": 10,
     "grade_s": 3,
-    "grade_a": 4,
+    "grade_a": 5,
     "with_payment": 1,
     "with_pricing": 10,
     "ai_enabled": true
@@ -20,301 +20,309 @@
     {
       "rank": 1,
       "keyword": "happywan",
-      "count": "90",
-      "delta": "+956%",
-      "detail": "7 → 90 (7d)",
+      "count": "87",
+      "delta": "+610%",
+      "detail": "12 → 87 (7d)",
       "url": "https://newsiteradar.app/en/niche/happywan"
     },
     {
       "rank": 2,
       "keyword": "banana",
-      "count": "75",
-      "delta": "+926%",
-      "detail": "6 → 75 (7d)",
+      "count": "78",
+      "delta": "+855%",
+      "detail": "8 → 78 (7d)",
       "url": "https://newsiteradar.app/en/niche/banana"
     },
     {
       "rank": 3,
       "keyword": "nano",
-      "count": "74",
-      "delta": "+913%",
-      "detail": "6 → 74 (7d)",
+      "count": "77",
+      "delta": "+843%",
+      "detail": "8 → 77 (7d)",
       "url": "https://newsiteradar.app/en/niche/nano"
     },
     {
       "rank": 4,
       "keyword": "45s",
       "count": "53",
-      "delta": "+988%",
-      "detail": "4 → 53 (7d)",
+      "delta": "+938%",
+      "detail": "5 → 53 (7d)",
       "url": "https://newsiteradar.app/en/niche/45s"
     },
     {
       "rank": 5,
-      "keyword": "wan",
-      "count": "49",
-      "delta": "+705%",
-      "detail": "5 → 49 (7d)",
-      "url": "https://newsiteradar.app/en/niche/wan"
-    },
-    {
-      "rank": 6,
-      "keyword": "spec",
-      "count": "74",
-      "delta": "+176%",
-      "detail": "22 → 74 (7d)",
-      "url": "https://newsiteradar.app/en/niche/spec"
-    },
-    {
-      "rank": 7,
-      "keyword": "story",
-      "count": "158",
-      "delta": "+80%",
-      "detail": "72 → 158 (7d)",
-      "url": "https://newsiteradar.app/en/niche/story"
-    },
-    {
-      "rank": 8,
       "keyword": "calculator",
-      "count": "577",
-      "delta": "+32%",
-      "detail": "359 → 577 (7d)",
+      "count": "591",
+      "delta": "+37%",
+      "detail": "423 → 591 (7d)",
       "url": "https://newsiteradar.app/en/niche/calculator"
     },
     {
-      "rank": 9,
+      "rank": 6,
+      "keyword": "generator",
+      "count": "460",
+      "delta": "+35%",
+      "detail": "333 → 460 (7d)",
+      "url": "https://newsiteradar.app/en/niche/generator"
+    },
+    {
+      "rank": 7,
       "keyword": "image",
-      "count": "281",
-      "delta": "+48%",
-      "detail": "156 → 281 (7d)",
+      "count": "270",
+      "delta": "+43%",
+      "detail": "185 → 270 (7d)",
       "url": "https://newsiteradar.app/en/niche/image"
     },
     {
+      "rank": 8,
+      "keyword": "airport",
+      "count": "60",
+      "delta": "+156%",
+      "detail": "23 → 60 (7d)",
+      "url": "https://newsiteradar.app/en/niche/airport"
+    },
+    {
+      "rank": 9,
+      "keyword": "api",
+      "count": "309",
+      "delta": "+38%",
+      "detail": "220 → 309 (7d)",
+      "url": "https://newsiteradar.app/en/niche/api"
+    },
+    {
       "rank": 10,
-      "keyword": "cost",
-      "count": "384",
-      "delta": "+31%",
-      "detail": "241 → 384 (7d)",
-      "url": "https://newsiteradar.app/en/niche/cost"
+      "keyword": "wan",
+      "count": "42",
+      "delta": "+243%",
+      "detail": "12 → 42 (7d)",
+      "url": "https://newsiteradar.app/en/niche/wan"
     },
     {
       "rank": 11,
-      "keyword": "happy",
-      "count": "56",
-      "delta": "+142%",
-      "detail": "19 → 56 (7d)",
-      "url": "https://newsiteradar.app/en/niche/happy"
+      "keyword": "cost",
+      "count": "383",
+      "delta": "+29%",
+      "detail": "290 → 383 (7d)",
+      "url": "https://newsiteradar.app/en/niche/cost"
     },
     {
       "rank": 12,
-      "keyword": "spreadsheet",
-      "count": "87",
-      "delta": "+83%",
-      "detail": "39 → 87 (7d)",
-      "url": "https://newsiteradar.app/en/niche/spreadsheet"
+      "keyword": "story",
+      "count": "152",
+      "delta": "+50%",
+      "detail": "99 → 152 (7d)",
+      "url": "https://newsiteradar.app/en/niche/story"
     }
   ],
   "items": [
     {
-      "domain": "pbixready.com",
-      "product_name": "PBIX Ready",
-      "url": "https://pbixready.com/",
-      "pricing_url": "https://pbixready.com/pricing",
+      "domain": "foodlabelpdf.com",
+      "product_name": "Foodlabelpdf",
+      "url": "https://foodlabelpdf.com/",
+      "pricing_url": "https://foodlabelpdf.com/pricing",
       "has_pricing": true,
-      "title": "Make a Newer .pbix Upload to Power BI Report Server – PBIX Ready",
-      "description": "Report Server says your report was created with a recent version of Power BI Desktop? Check the .pbix and convert it for your server release, in your browser.",
-      "favicon": "https://pbixready.com/favicon.svg",
-      "og_image": "https://pbixready.com/og.png",
-      "list_date": "2026-12-12",
-      "found_at": "2026-12-12T10:40:53Z",
+      "title": "Free Food Nutrition Label Generator — UK, AU/NZ & US",
+      "description": "Create UK, Australia, New Zealand and US nutrition labels in your browser. Calculate a recipe and download a free watermarked PNG preview without signing up.",
+      "favicon": "https://foodlabelpdf.com/icon.svg?3cdc8f91ce06221c",
+      "og_image": "https://foodlabelpdf.com/opengraph-image?e8f8b5cf8b510883",
+      "list_date": "2026-12-13",
+      "found_at": "2026-12-13T09:18:36Z",
       "lang": "EN",
-      "quality_score": 2.24,
+      "quality_score": 2.38,
       "category": "saas",
       "category_label": "SaaS",
-      "audience": "developer",
-      "audience_label": "开发者",
+      "audience": "b2b",
+      "audience_label": "B2B",
       "monetization": "subscription_saas",
       "monetization_label": "订阅制",
       "payments": [],
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 69.0,
+      "rule_score": 74.6,
       "reasons": [
-        "含定价页"
+        "含定价页",
+        "命中词: generator"
       ],
-      "matched_keywords": [],
-      "core_need": "PBIX版本降级转换",
-      "pricing_text": "$29买断",
+      "matched_keywords": [
+        "generator"
+      ],
+      "core_need": "食品营养标签生成",
+      "pricing_text": "$15单次导出",
       "grade": "S",
       "seo_keywords": [
-        "pbix report server version error",
-        "power bi pbix version converter",
-        "pbix created with newer version fix",
-        "convert pbix for report server"
+        "uk nutrition label generator",
+        "food nutrition label maker",
+        "recipe nutrition label calculator",
+        "australia new zealand nutrition label",
+        "nutrition label pdf download"
       ],
-      "zh_title": "PBIX Ready：PBIX版本一键降级",
-      "zh_description": "浏览器内检查.pbix并降级转换，让新版报表能上传旧版Report Server，面向BI开发者，文件不离本地。",
-      "ai_score": 9.4,
-      "ai_summary": "浏览器内检查.pbix并降级转换，让新版报表能上传旧版Report Server，面向BI开发者，文件不离本地。",
-      "ai_angle": "版本报错是企业刚需，本地转换加29美元买断，极窄但付费意愿强。"
+      "zh_title": "Foodlabelpdf：食品营养标签一键生成",
+      "zh_description": "面向小食品品牌的浏览器工具，输入配方按英美澳新标准计算营养成分，免注册预览水印图，付费导出高清无水印标签PDF。",
+      "ai_score": 9.0,
+      "ai_summary": "面向小食品品牌的浏览器工具，输入配方按英美澳新标准计算营养成分，免注册预览水印图，付费导出高清无水印标签PDF。",
+      "ai_angle": "合规标签是小厂刚需老生意，数据库壁垒可控，买断导出比订阅更易成交。"
     },
     {
-      "domain": "lumberyield.com",
-      "product_name": "BoardYield",
-      "url": "https://lumberyield.com/",
-      "pricing_url": "https://lumberyield.com/",
+      "domain": "mutarjim.app",
+      "product_name": "Mutarjim",
+      "url": "https://mutarjim.app/",
+      "pricing_url": "https://mutarjim.app/#pricing",
       "has_pricing": true,
-      "title": "BoardYield — Free 1D Lumber Cut-List & Linear Stock Yield Optimizer",
-      "description": "Optimize 1D lumber, pipe, and linear stock cuts free in your browser. Calculate saw blade kerf, end trim, multi-length shopping lists, and print-ready PDF cut sheets with zero watermarks.",
-      "favicon": "https://lumberyield.com/favicon.svg",
-      "og_image": "https://lumberyield.com/og-image.svg",
-      "list_date": "2026-12-12",
-      "found_at": "2026-12-12T10:32:52Z",
+      "title": "Mutarjim | AI lecture notes for Islamic classes",
+      "description": "Mutarjim transcribes Islamic lectures live and turns them into a summary, key lessons and the Qur'an verses mentioned, checked against Quran Foundation.",
+      "favicon": "https://mutarjim.app/icon.svg?icon.04zc97l99iojv.svg",
+      "og_image": "https://mutarjim.app/opengraph-image.png?opengraph-image.2ke1hrtsw2ui7.png",
+      "list_date": "2026-12-13",
+      "found_at": "2026-12-13T07:22:54Z",
       "lang": "EN",
-      "quality_score": 2.14,
-      "category": "utility_tool",
-      "category_label": "实用工具",
+      "quality_score": 2.42,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
       "audience": "b2c",
       "audience_label": "B2C",
-      "monetization": "free_ad_none",
-      "monetization_label": "免费",
-      "payments": [],
-      "sources": [
-        "Web 实用工具"
-      ],
-      "rule_score": 64.2,
-      "reasons": [
-        "含定价页",
-        "命中词: pdf"
-      ],
-      "matched_keywords": [
-        "pdf"
-      ],
-      "core_need": "木材一维切割优化",
-      "pricing_text": "免费",
-      "grade": "S",
-      "seo_keywords": [
-        "1d cut list optimizer",
-        "lumber cut list calculator",
-        "linear stock cutting optimizer",
-        "saw kerf calculator",
-        "woodworking cut list generator"
-      ],
-      "zh_title": "BoardYield：木材一维切割优化器",
-      "zh_description": "免费在线计算一维木材、管材的切割优化，考虑锯片损耗与边料，生成多长度采购清单和可打印PDF，面向木工与装修用户。",
-      "ai_score": 9.0,
-      "ai_summary": "免费在线计算一维木材、管材的切割优化，考虑锯片损耗与边料，生成多长度采购清单和可打印PDF，面向木工与装修用户。",
-      "ai_angle": "经典下料算法免费引流易获SEO流量，后续做Pro打印与报价即可变现。"
-    },
-    {
-      "domain": "mlsstage.com",
-      "product_name": "MLSStage",
-      "url": "https://mlsstage.com/",
-      "pricing_url": "https://mlsstage.com/pricing",
-      "has_pricing": true,
-      "title": "MLS-Compliant Virtual Staging & AB 723 Tool - MLSStage",
-      "description": "Stage vacant listing photos in 20 seconds with fixture lock, interactive before/after preview, and $0 CA AB 723 watermark & QR export. No subscription required.",
-      "favicon": "https://mlsstage.com/_a/icon-192.c9c2128e6e.png",
-      "og_image": "https://mlsstage.com/_a/share.3f1c73b719.png",
-      "list_date": "2026-12-12",
-      "found_at": "2026-12-12T10:35:29Z",
-      "lang": "EN",
-      "quality_score": 2.54,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "b2b",
-      "audience_label": "B2B",
       "monetization": "subscription_saas",
       "monetization_label": "订阅制",
       "payments": [],
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 77.5,
+      "rule_score": 75.4,
       "reasons": [
-        "高质量 Q2.5",
         "含定价页",
-        "命中词: tool"
+        "命中词: ai"
       ],
       "matched_keywords": [
-        "tool"
+        "ai"
       ],
-      "core_need": "房产照片虚拟布置",
-      "pricing_text": "免费 · $9.90起",
+      "core_need": "伊斯兰讲座转笔记",
+      "pricing_text": "$5/月起",
       "grade": "S",
       "seo_keywords": [
-        "virtual staging for mls listings",
-        "ab 723 virtual staging disclosure",
-        "mls compliant virtual staging",
-        "virtual staging watermark export"
+        "islamic lecture transcription",
+        "khutbah notes summary",
+        "halaqah class notes",
+        "tafsir class notes",
+        "quran verse finder"
       ],
-      "zh_title": "MLSStage：房源照片合规虚拟布置",
-      "zh_description": "给空房照片做虚拟布置并生成前后对比，免费导出AB 723合规水印包，面向房产经纪人按张收费使用。",
+      "zh_title": "Mutarjim：伊斯兰讲座实时转笔记",
+      "zh_description": "为伊斯兰讲座听众实时转写课程音频，自动生成摘要、重点与所引古兰经文，并核对出处，适合主麻日与学习圈记录。",
       "ai_score": 8.9,
-      "ai_summary": "给空房照片做虚拟布置并生成前后对比，免费导出AB 723合规水印包，面向房产经纪人按张收费使用。",
-      "ai_angle": "AB723合规水印是监管切口，免费包引流再卖积分包，避开泛虚拟装修红海。"
+      "ai_summary": "为伊斯兰讲座听众实时转写课程音频，自动生成摘要、重点与所引古兰经文，并核对出处，适合主麻日与学习圈记录。",
+      "ai_angle": "宗教学习场景高频且供给稀缺，实时转写加经文核对形成信任壁垒，轻订阅可跑通。"
     },
     {
-      "domain": "advantaflow.xyz",
-      "product_name": "Advanta Flow",
-      "url": "https://advantaflow.xyz/",
-      "pricing_url": "https://advantaflow.xyz/#pricing",
+      "domain": "imtranscribe.com",
+      "product_name": "IM Transcribe",
+      "url": "https://imtranscribe.com/",
+      "pricing_url": "https://imtranscribe.com/#pricing",
       "has_pricing": true,
-      "title": "Advanta Flow | Pre-Settlement Funding Software",
-      "description": "Pre-settlement funding software for independent funders. Manage client intake, agreements, e-signatures, and payoff letters from your desk or phone.",
-      "favicon": "https://advantaflow.xyz/favicon.svg?v=3",
-      "og_image": "https://advantaflow.xyz/assets/advanta-flow-social-v1.png",
-      "list_date": "2026-12-12",
-      "found_at": "2026-12-12T07:21:55Z",
+      "title": "IM Transcribe: turn WhatsApp voice messages into text",
+      "description": "Forward a WhatsApp or Telegram voice message to IM Transcribe and get it back as text in seconds. No app to install. First 10 minutes free, then 100 minutes for €5.",
+      "favicon": "https://imtranscribe.com/favicon.svg",
+      "og_image": "https://imtranscribe.com/og-imtranscribe.png",
+      "list_date": "2026-12-13",
+      "found_at": "2026-12-13T09:22:43Z",
       "lang": "EN",
       "quality_score": 2.23,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "b2b",
-      "audience_label": "B2B",
+      "category": "ai_tool",
+      "category_label": "AI 工具",
+      "audience": "b2c",
+      "audience_label": "B2C",
       "monetization": "subscription_saas",
       "monetization_label": "订阅制",
       "payments": [],
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 66.0,
+      "rule_score": 71.8,
       "reasons": [
-        "含定价页"
+        "含定价页",
+        "命中词: voice"
       ],
-      "matched_keywords": [],
-      "core_need": "预结算融资业务管理",
-      "pricing_text": "$300/月起",
+      "matched_keywords": [
+        "voice"
+      ],
+      "core_need": "WhatsApp语音转文字",
+      "pricing_text": "€5买断100分钟",
+      "grade": "S",
+      "seo_keywords": [
+        "whatsapp voice message to text",
+        "telegram voice message transcription",
+        "whatsapp audio to text converter",
+        "transcribe whatsapp voice note"
+      ],
+      "zh_title": "IM Transcribe：语音消息转文字",
+      "zh_description": "把WhatsApp或Telegram语音消息转发给机器人，数秒返回文字，无需装App，适合不方便听语音的上班族。",
+      "ai_score": 8.8,
+      "ai_summary": "把WhatsApp或Telegram语音消息转发给机器人，数秒返回文字，无需装App，适合不方便听语音的上班族。",
+      "ai_angle": "转发即用的机器人形态极轻，€5买断100分钟消灭订阅抵触，复刻门槛低但需防平台封号。"
+    },
+    {
+      "domain": "fitmyfloorplan.com",
+      "product_name": "Fitmyfloorplan",
+      "url": "https://fitmyfloorplan.com/",
+      "pricing_url": "https://fitmyfloorplan.com/#pricing",
+      "has_pricing": true,
+      "title": "Furnish your floor plan in 3D with AI | Fit My Floor Plan",
+      "description": "Upload a floor plan from Zillow, Apartments.com or your builder and see in 3D whether your furniture fits, in feet and inches. AI finds the best layout. Free to start.",
+      "favicon": "https://fitmyfloorplan.com/img/icon.svg",
+      "og_image": "https://fitmyfloorplan.com/img/en/og.jpg",
+      "list_date": "2026-12-13",
+      "found_at": "2026-12-13T07:10:13Z",
+      "lang": "EN",
+      "quality_score": 2.62,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 79.1,
+      "reasons": [
+        "高质量 Q2.6",
+        "含定价页",
+        "命中词: ai"
+      ],
+      "matched_keywords": [
+        "ai"
+      ],
+      "core_need": "户型家具适配预览",
+      "pricing_text": "$26.99买断",
       "grade": "A",
       "seo_keywords": [
-        "pre settlement funding software",
-        "legal funding case management software",
-        "pre settlement funding intake",
-        "funding payoff letter software"
+        "furniture fit floor plan checker",
+        "will my sofa fit floor plan",
+        "3d floor plan furniture planner",
+        "check furniture size in room",
+        "upload floor plan furniture layout"
       ],
-      "zh_title": "Advanta Flow：预结算融资全流程管理",
-      "zh_description": "为独立预结算融资机构管理客户准入、协议、电子签章与结清信函，支持手机办公，按月订阅面向小型资金方运营团队。",
+      "zh_title": "Fitmyfloorplan：家具能否放进户型",
+      "zh_description": "上传Zillow等平台户型图，AI在3D中摆放家具并按英尺核对尺寸，给出布局建议，帮租房买房者在下单前确认沙发能否放下。",
       "ai_score": 8.6,
-      "ai_summary": "为独立预结算融资机构管理客户准入、协议、电子签章与结清信函，支持手机办公，按月订阅面向小型资金方运营团队。",
-      "ai_angle": "预结算资金是高客单垂直流程，300美元月费验证付费力，适合做深不做宽。"
+      "ai_summary": "上传Zillow等平台户型图，AI在3D中摆放家具并按英尺核对尺寸，给出布局建议，帮租房买房者在下单前确认沙发能否放下。",
+      "ai_angle": "用买错沙发的损失锚定$26.99买断，搜索意图极强，难点在户型识别准确率而非获客。"
     },
     {
-      "domain": "slidelayers.com",
-      "product_name": "SlideLayers",
-      "url": "https://slidelayers.com/",
-      "pricing_url": "https://slidelayers.com/pricing",
+      "domain": "html2wp.app",
+      "product_name": "Html2wp",
+      "url": "https://html2wp.app/",
+      "pricing_url": "https://html2wp.app/#pricing",
       "has_pricing": true,
-      "title": "SlideLayers: Turn flat slide images into editable PPTX and layered PSD",
-      "description": "Turn a screenshot or PDF into an editable PowerPoint. Change the text and keep the layout.",
-      "favicon": "https://slidelayers.com/favicon.svg",
-      "og_image": "",
-      "list_date": "2026-12-12",
-      "found_at": "2026-12-12T10:47:45Z",
+      "title": "Convert HTML to WordPress, Gutenberg & Kadence Blocks — HTML2WP by BlockForge",
+      "description": "Convert HTML to WordPress Gutenberg Core and Kadence Blocks v3 patterns. Turn Claude, Lovable, v0, or hand-coded HTML into editable WordPress blocks with 2x Retina PNGs.",
+      "favicon": "https://html2wp.app/logo-icon.jpg",
+      "og_image": "https://html2wp.app/logo-icon.jpg",
+      "list_date": "2026-12-13",
+      "found_at": "2026-12-13T09:21:58Z",
       "lang": "EN",
-      "quality_score": 2.23,
-      "category": "saas",
-      "category_label": "SaaS",
+      "quality_score": 2.22,
+      "category": "devtool",
+      "category_label": "开发工具",
       "audience": "creator_prosumer",
       "audience_label": "创作者",
       "monetization": "subscription_saas",
@@ -323,43 +331,40 @@
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 72.0,
+      "rule_score": 68.7,
       "reasons": [
-        "含定价页",
-        "命中词: pdf"
+        "含定价页"
       ],
-      "matched_keywords": [
-        "pdf"
-      ],
-      "core_need": "幻灯片转可编辑PPT",
-      "pricing_text": "$6.90起积分包",
+      "matched_keywords": [],
+      "core_need": "网页转WordPress区块",
+      "pricing_text": "$5起积分包",
       "grade": "A",
       "seo_keywords": [
-        "image to editable powerpoint",
-        "screenshot to pptx converter",
-        "pdf to editable pptx",
-        "slide image to pptx converter"
+        "html to wordpress gutenberg blocks",
+        "convert html to wordpress blocks",
+        "html to kadence blocks converter",
+        "claude html to wordpress"
       ],
-      "zh_title": "SlideLayers：截图转可编辑PPT",
-      "zh_description": "把幻灯片截图或PDF页面转成可编辑的PPTX和分层PSD，保留版式并可改文字，面向需要恢复课件与方案文件的办公用户。",
+      "zh_title": "Html2wp：HTML一键转WordPress区块",
+      "zh_description": "把AI生成的HTML落地页一键转成WordPress原生区块，保留可编辑结构与高清图片，方便设计师快速交付客户网站。",
       "ai_score": 8.3,
-      "ai_summary": "把幻灯片截图或PDF页面转成可编辑的PPTX和分层PSD，保留版式并可改文字，面向需要恢复课件与方案文件的办公用户。",
-      "ai_angle": "截图转PPT是办公刚需，积分永不过期降低决策，技术壁垒在版式还原。"
+      "ai_summary": "把AI生成的HTML落地页一键转成WordPress原生区块，保留可编辑结构与高清图片，方便设计师快速交付客户网站。",
+      "ai_angle": "AI生成HTML到WordPress交付断层真实存在，积分永不过期降低试错成本，切口窄。"
     },
     {
-      "domain": "snaptex.app",
-      "product_name": "SnapTex",
-      "url": "https://snaptex.app/",
-      "pricing_url": "https://snaptex.app/",
+      "domain": "meowboard.app",
+      "product_name": "Meowboard",
+      "url": "https://meowboard.app/",
+      "pricing_url": "https://meowboard.app/#pricing",
       "has_pricing": true,
-      "title": "SnapTex — Screenshot & PDF to Markdown, LaTeX & CSV for Mac",
-      "description": "Turn any screenshot or PDF into LaTeX, Markdown, and CSV, right on your Mac. Unlimited captures, no cloud uploads, no account, no monthly snip caps.",
-      "favicon": "https://snaptex.app/assets/icon-nav.png",
-      "og_image": "https://snaptex.app/assets/light.png",
-      "list_date": "2026-12-12",
-      "found_at": "2026-12-12T07:10:23Z",
+      "title": "Meowboard: the iPhone keyboard you can talk to",
+      "description": "Meowboard is an iPhone keyboard with dictation in every app. Say it messy, get it clean. Translate, fix, voice edit, clipboard history and swipe typing too. Use our cloud or your own API keys.",
+      "favicon": "https://meowboard.app/img/icon.png",
+      "og_image": "https://meowboard.app/img/dictate.webp",
+      "list_date": "2026-12-13",
+      "found_at": "2026-12-13T07:22:03Z",
       "lang": "EN",
-      "quality_score": 2.13,
+      "quality_score": 2.15,
       "category": "utility_tool",
       "category_label": "实用工具",
       "audience": "b2c",
@@ -370,224 +375,216 @@
       "sources": [
         "Web 实用工具"
       ],
-      "rule_score": 67.0,
+      "rule_score": 67.5,
       "reasons": [
         "含定价页",
-        "命中词: pdf, mac"
+        "命中词: api, voice"
       ],
       "matched_keywords": [
-        "pdf",
+        "api",
+        "voice"
+      ],
+      "core_need": "iPhone语音键盘输入",
+      "pricing_text": "$2.49/月",
+      "grade": "A",
+      "seo_keywords": [
+        "iphone keyboard dictation app",
+        "voice typing keyboard for iphone",
+        "talk to text iphone keyboard",
+        "iphone keyboard voice translate"
+      ],
+      "zh_title": "Meowboard：能说话的iPhone键盘",
+      "zh_description": "iPhone全应用语音键盘，说话后自动润色成整洁文字，还支持翻译、纠错、滑动输入与剪贴板，适合高频打字与多语言用户。",
+      "ai_score": 7.9,
+      "ai_summary": "iPhone全应用语音键盘，说话后自动润色成整洁文字，还支持翻译、纠错、滑动输入与剪贴板，适合高频打字与多语言用户。",
+      "ai_angle": "固定$2.49月费加自带API密钥很懂极客，键盘形态难做但语音润色是高频刚需。"
+    },
+    {
+      "domain": "dropsill.com",
+      "product_name": "Dropsill",
+      "url": "https://dropsill.com/",
+      "pricing_url": "https://dropsill.com/#pricing",
+      "has_pricing": true,
+      "title": "Dropsill: the screenshot shelf for Mac",
+      "description": "Dropsill keeps every screenshot in a floating shelf on your Mac. Capture and annotate, search the text inside images, pin references on screen and drag them into any app.",
+      "favicon": "https://dropsill.com/favicon.png",
+      "og_image": "https://dropsill.com/img/og.png",
+      "list_date": "2026-12-13",
+      "found_at": "2026-12-13T09:16:16Z",
+      "lang": "EN",
+      "quality_score": 2.33,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "free_ad_none",
+      "monetization_label": "免费",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 67.8,
+      "reasons": [
+        "含定价页",
+        "命中词: mac"
+      ],
+      "matched_keywords": [
         "mac"
       ],
-      "core_need": "截图转LaTeX文本",
-      "pricing_text": "$7.99买断",
+      "core_need": "Mac截图悬浮架管理",
+      "pricing_text": "免费试用",
       "grade": "A",
       "seo_keywords": [
-        "screenshot to latex converter mac",
-        "pdf to markdown converter mac",
-        "screenshot to csv converter",
-        "image to latex equation converter"
+        "mac screenshot shelf app",
+        "screenshot organizer for mac",
+        "search text in screenshots mac",
+        "floating screenshot shelf macos"
       ],
-      "zh_title": "SnapTex：截图转LaTeX文本",
-      "zh_description": "在Mac上把截图或PDF转成LaTeX、Markdown和CSV，本地处理无云端上传，面向学生与研究者提取公式和表格内容。",
-      "ai_score": 8.1,
-      "ai_summary": "在Mac上把截图或PDF转成LaTeX、Markdown和CSV，本地处理无云端上传，面向学生与研究者提取公式和表格内容。",
-      "ai_angle": "公式转LaTeX切中学生场景，本地买断定价干净，适合做Mac小而美工具。"
+      "zh_title": "Dropsill：Mac截图悬浮收纳架",
+      "zh_description": "Mac截图悬浮架工具，截图后自动收纳并可标注、OCR搜图内文字、钉在屏幕上拖入其他App，适合设计师与开发者整理参考素材。",
+      "ai_score": 7.7,
+      "ai_summary": "Mac截图悬浮架工具，截图后自动收纳并可标注、OCR搜图内文字、钉在屏幕上拖入其他App，适合设计师与开发者整理参考素材。",
+      "ai_angle": "截图收纳是Mac老需求，悬浮架加OCR搜索差异化清晰，适合独立Mac应用小步收费。"
     },
     {
-      "domain": "playmypic.app",
-      "product_name": "PlayMyPic",
-      "url": "https://playmypic.app/",
-      "pricing_url": "https://playmypic.app/#pricing",
+      "domain": "getpicfolio.com",
+      "product_name": "Picfolio",
+      "url": "https://getpicfolio.com/",
+      "pricing_url": "https://getpicfolio.com/#pricing",
       "has_pricing": true,
-      "title": "PlayMyPic: Turn Photos into Printable Video QR Codes",
-      "description": "Add a QR code to any photo that plays your video when scanned. Print it, and anyone can watch from their phone camera with no app. Your first one is free.",
-      "favicon": "https://playmypic.app/favicon.png",
-      "og_image": "https://playmypic-223015367841.asia-east1.run.app/images/og-preview.jpg",
-      "list_date": "2026-12-12",
-      "found_at": "2026-12-12T10:41:47Z",
+      "title": "Picfolio — Get discovered, deliver to clients, run the studio",
+      "description": "Picfolio is where photographers and studios get discovered, deliver to clients and run the studio — one workspace, from first message to final gallery.",
+      "favicon": "https://getpicfolio.com/brand/picfolio-icon-white-on-black.png",
+      "og_image": "https://getpicfolio.com/picfolio-social.jpg?v=1",
+      "list_date": "2026-12-13",
+      "found_at": "2026-12-13T09:19:44Z",
       "lang": "EN",
-      "quality_score": 2.29,
+      "quality_score": 2.56,
       "category": "saas",
       "category_label": "SaaS",
-      "audience": "b2c",
-      "audience_label": "B2C",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [
+        "Shopify"
+      ],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 80.9,
+      "reasons": [
+        "高质量 Q2.6",
+        "已接 Shopify"
+      ],
+      "matched_keywords": [],
+      "core_need": "摄影师作品集与交付",
+      "pricing_text": "£9/月起",
+      "grade": "A",
+      "seo_keywords": [
+        "photographer portfolio client gallery",
+        "photography studio management software",
+        "client gallery delivery for photographers",
+        "photographer gallery proofing delivery"
+      ],
+      "zh_title": "Picfolio：摄影师接单交付工作台",
+      "zh_description": "为摄影师与工作室整合作品集展示、客户画廊交付与经营管理，从首次咨询到成片交付一站完成，适合婚礼与商业摄影团队。",
+      "ai_score": 7.5,
+      "ai_summary": "为摄影师与工作室整合作品集展示、客户画廊交付与经营管理，从首次咨询到成片交付一站完成，适合婚礼与商业摄影团队。",
+      "ai_angle": "摄影师工作台需求真实但获客靠口碑，£9起订阅需证明比Pixieset更省事才留得住人。"
+    },
+    {
+      "domain": "lawsap.online",
+      "product_name": "LawSap",
+      "url": "https://lawsap.online/home",
+      "pricing_url": "https://lawsap.online/home#pricing",
+      "has_pricing": true,
+      "title": "LawSap: Practice Management for UK Law Firms",
+      "description": "One diary of hearings and deadlines for the whole firm, with reminders, matter files, scanning, outsourced work and billing. Opening soon in the UK.",
+      "favicon": "https://lawsap.online/icons/icon.svg",
+      "og_image": "https://lawsap.online/icons/og.png",
+      "list_date": "2026-12-13",
+      "found_at": "2026-12-13T07:15:49Z",
+      "lang": "EN",
+      "quality_score": 2.36,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "",
+      "audience_label": "",
       "monetization": "subscription_saas",
       "monetization_label": "订阅制",
       "payments": [],
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 72.9,
+      "rule_score": 68.3,
       "reasons": [
-        "含定价页",
-        "命中词: video"
+        "含定价页"
       ],
-      "matched_keywords": [
-        "video"
-      ],
-      "core_need": "照片转视频二维码",
-      "pricing_text": "$9.99买断起",
-      "grade": "A",
-      "seo_keywords": [
-        "photo to video qr code",
-        "printable video qr code photo",
-        "qr code on photo plays video",
-        "turn photo into video qr code"
-      ],
-      "zh_title": "PlayMyPic：照片变可播放二维码",
-      "zh_description": "把照片加上二维码，打印后扫码即可播放视频，无需安装App，面向礼品、活动和纪念场景按次买断积分使用。",
-      "ai_score": 8.0,
-      "ai_summary": "把照片加上二维码，打印后扫码即可播放视频，无需安装App，面向礼品、活动和纪念场景按次买断积分使用。",
-      "ai_angle": "打印照片扫码看视频场景具体，买断积分符合礼品消费，复刻门槛低。"
-    },
-    {
-      "domain": "nepalitemplate.com",
-      "product_name": "Nepali Template",
-      "url": "https://nepalitemplate.com/",
-      "pricing_url": "https://nepalitemplate.com/",
-      "has_pricing": true,
-      "title": "Nepali Unicode Converter & Free Nepali Fonts — Nepali Template",
-      "description": "Type in Nepali Unicode, convert Preeti ↔ Unicode, preview and free download Nepali fonts, design posters free in the Nepali Design Editor, and edit poster & invitation templates — free at Nepali Template.",
-      "favicon": "https://nepalitemplate.com/assets/icon-192.png?v=2",
-      "og_image": "https://nepalitemplate.com/assets/og-image.jpg",
-      "list_date": "2026-12-12",
-      "found_at": "2026-12-12T10:37:17Z",
-      "lang": "EN",
-      "quality_score": 1.79,
-      "category": "utility_tool",
-      "category_label": "实用工具",
-      "audience": "creator_prosumer",
-      "audience_label": "创作者",
-      "monetization": "free_ad_none",
-      "monetization_label": "免费",
-      "payments": [
-        "Stripe"
-      ],
-      "sources": [
-        "Web 实用工具"
-      ],
-      "rule_score": 69.9,
-      "reasons": [
-        "已接 Stripe",
-        "命中词: converter, template, design"
-      ],
-      "matched_keywords": [
-        "converter",
-        "template",
-        "design"
-      ],
-      "core_need": "尼泊尔字体转换工具",
-      "pricing_text": "$1.49起",
+      "matched_keywords": [],
+      "core_need": "英国律所日程案件管理",
+      "pricing_text": "未公开",
       "grade": "B",
       "seo_keywords": [
-        "nepali unicode converter",
-        "preeti to unicode converter",
-        "unicode to preeti converter",
-        "download nepali fonts free",
-        "nepali poster template"
+        "uk law firm practice management",
+        "law firm hearing diary software",
+        "uk solicitor matter management",
+        "barrister chambers diary system"
       ],
-      "zh_title": "Nepali Template：尼泊尔字体转换",
-      "zh_description": "提供尼泊尔语Unicode输入、Preeti与Unicode互转、免费字体下载和海报邀请函模板，面向尼泊尔语创作者与设计用户。",
-      "ai_score": 6.9,
-      "ai_summary": "提供尼泊尔语Unicode输入、Preeti与Unicode互转、免费字体下载和海报邀请函模板，面向尼泊尔语创作者与设计用户。",
-      "ai_angle": "语言字体老需求靠SEO长尾吃饭，模板低价变现，适合区域站打法复制。"
+      "zh_title": "LawSap：英国律所庭审日程管理",
+      "zh_description": "为英国律所打造统一日程系统，集中管理庭审期限、案件文件、扫描归档与计费提醒，帮助律师减少繁琐文书事务。",
+      "ai_score": 7.1,
+      "ai_summary": "为英国律所打造统一日程系统，集中管理庭审期限、案件文件、扫描归档与计费提醒，帮助律师减少繁琐文书事务。",
+      "ai_angle": "英国律所日程是典型老垂直，但尚未上线且销售周期长，独立团队需先验证付费意愿。"
     },
     {
-      "domain": "vectorizepng.com",
-      "product_name": "VectorizePNG",
-      "url": "https://vectorizepng.com/",
-      "pricing_url": "https://vectorizepng.com/pricing",
+      "domain": "mesh3dai.com",
+      "product_name": "Mesh3dai",
+      "url": "https://mesh3dai.com/",
+      "pricing_url": "https://mesh3dai.com/#pricing",
       "has_pricing": true,
-      "title": "Image to Vector Converter: PNG and JPG to SVG | VectorizePNG",
-      "description": "Convert PNG and JPG images into clean, sharp vector files. Download SVG, PDF, EPS, DXF or a cut-ready SVG for T-shirts, print on demand, logos and cutting machines.",
-      "favicon": "",
-      "og_image": "",
-      "list_date": "2026-12-12",
-      "found_at": "2026-12-12T10:54:19Z",
+      "title": "AI PBR Texture Generator & 3D Lab | Mesh3DAI",
+      "description": "Use the AI PBR texture generator to turn a photo into six maps, check detail on a lit sphere and export PNGs. Try local tools before using cloud credits.",
+      "favicon": "https://mesh3dai.com/favicon-96x96.png",
+      "og_image": "https://mesh3dai.com/og.png",
+      "list_date": "2026-12-13",
+      "found_at": "2026-12-13T09:31:24Z",
       "lang": "EN",
-      "quality_score": 2.1,
-      "category": "utility_tool",
-      "category_label": "实用工具",
-      "audience": "creator_prosumer",
-      "audience_label": "创作者",
-      "monetization": "free_ad_none",
-      "monetization_label": "免费",
-      "payments": [],
-      "sources": [
-        "Web 实用工具"
-      ],
-      "rule_score": 66.5,
-      "reasons": [
-        "含定价页",
-        "命中词: converter, pdf"
-      ],
-      "matched_keywords": [
-        "converter",
-        "pdf"
-      ],
-      "core_need": "图片转矢量SVG文件",
-      "pricing_text": "$4.99/7天通行证",
-      "grade": "B",
-      "seo_keywords": [
-        "png to svg converter",
-        "image to vector converter",
-        "png to dxf for cricut",
-        "jpg to svg cut ready"
-      ],
-      "zh_title": "VectorizePNG：PNG转SVG矢量工具",
-      "zh_description": "把PNG、JPG图片转成干净的SVG、PDF、EPS和DXF矢量文件，支持批量与切割机格式，面向T恤印花、Logo和POD卖家。",
-      "ai_score": 6.8,
-      "ai_summary": "把PNG、JPG图片转成干净的SVG、PDF、EPS和DXF矢量文件，支持批量与切割机格式，面向T恤印花、Logo和POD卖家。",
-      "ai_angle": "PNG转SVG是老需求红海，靠DXF切割与POD场景差异化，通行证定价聪明。"
-    },
-    {
-      "domain": "splycerai.com",
-      "product_name": "Splycer AI",
-      "url": "https://www.splycerai.com/",
-      "pricing_url": "https://www.splycerai.com/pricing",
-      "has_pricing": true,
-      "title": "AI Video Editor for TikTok, Reels & Shorts | Splycer AI",
-      "description": "An AI video editor for creators and sellers: upload a raw talking video and get a tight cut with captions, zooms and clean audio for TikTok, Reels and Shorts.",
-      "favicon": "https://www.splycerai.com/icon.svg?icon.1u-bhmndbfl95.svg",
-      "og_image": "https://splycerai.com/opengraph-image-12o0cb?ea43d0e3bfba83c9",
-      "list_date": "2026-12-12",
-      "found_at": "2026-12-12T10:48:30Z",
-      "lang": "EN",
-      "quality_score": 2.25,
+      "quality_score": 2.19,
       "category": "ai_tool",
       "category_label": "AI 工具",
       "audience": "creator_prosumer",
       "audience_label": "创作者",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
+      "monetization": "free_ad_none",
+      "monetization_label": "免费",
       "payments": [],
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 75.2,
+      "rule_score": 68.2,
       "reasons": [
         "含定价页",
-        "命中词: ai, video"
+        "命中词: ai, generator"
       ],
       "matched_keywords": [
         "ai",
-        "video"
+        "generator"
       ],
-      "core_need": "口播短视频自动剪辑",
-      "pricing_text": "$14/月起",
+      "core_need": "照片转PBR纹理贴图",
+      "pricing_text": "未公开",
       "grade": "B",
       "seo_keywords": [
-        "ai tiktok video editor",
-        "talking head video editor ai",
-        "ai captions video editor reels",
-        "auto edit talking video"
+        "ai pbr texture generator",
+        "photo to pbr maps converter",
+        "normal roughness map generator",
+        "pbr channel packer online",
+        "tileable texture generator"
       ],
-      "zh_title": "Splycer AI：口播视频自动剪辑",
-      "zh_description": "上传口播原片自动剪出紧凑版并加字幕、缩放和清理音频，适配TikTok与Reels，面向创作者和带货卖家按月订阅。",
-      "ai_score": 6.5,
-      "ai_summary": "上传口播原片自动剪出紧凑版并加字幕、缩放和清理音频，适配TikTok与Reels，面向创作者和带货卖家按月订阅。",
-      "ai_angle": "口播剪辑需求真但竞品如林，靠字幕缩放一条龙提效，获客成本是风险。"
+      "zh_title": "Mesh3dai：照片生成PBR纹理贴图",
+      "zh_description": "上传一张照片即可生成六张PBR贴图并在光照球体上预览细节，支持导出PNG与本地工具试用，适合3D美术与游戏开发者。",
+      "ai_score": 6.9,
+      "ai_summary": "上传一张照片即可生成六张PBR贴图并在光照球体上预览细节，支持导出PNG与本地工具试用，适合3D美术与游戏开发者。",
+      "ai_angle": "PBR贴图是3D创作者的专业老需求，本地试用降门槛，但AI纹理同质化快需靠工作流留人。"
     }
   ]
 }
