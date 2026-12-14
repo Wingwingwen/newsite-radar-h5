@@ -1,0 +1,484 @@
+{
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T23:22:29+08:00",
+  "site_title": "新站雷达日报",
+  "brief": {
+    "title": "这批新网站中，最值得看的机会",
+    "intro": "本批最亮眼的是邮件自动打印、纹身转印与离线办公工具等垂直老需求，买断与轻订阅变现清晰。下方按研究优先级从高到低排列，S级为最值得小团队复刻的方向。",
+    "footnote": "以上收费信息来自各产品公开官网，尚未核实这些新站的实际订单和收入。"
+  },
+  "stats": {
+    "scanned": 90,
+    "selected": 10,
+    "grade_s": 3,
+    "grade_a": 7,
+    "with_payment": 2,
+    "with_pricing": 10,
+    "ai_enabled": true
+  },
+  "rising_niches": [],
+  "items": [
+    {
+      "domain": "attachprint.com",
+      "product_name": "AttachPrint",
+      "url": "https://attachprint.com/",
+      "pricing_url": "https://attachprint.com/pricing.html",
+      "has_pricing": true,
+      "title": "AttachPrint – Auto-print email attachments from Gmail and Outlook",
+      "description": "Automatically print orders, invoices, POs and shipping labels from Gmail, Outlook / Microsoft 365 or IMAP, by rules you set. Runs on your PC. Free 14-day trial.",
+      "favicon": "https://attachprint.com/favicon.svg",
+      "og_image": "",
+      "list_date": "2026-12-14",
+      "found_at": "2026-12-14T09:57:34Z",
+      "lang": "EN",
+      "quality_score": 2.58,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 75.3,
+      "reasons": [
+        "高质量 Q2.6",
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "邮件附件自动打印",
+      "pricing_text": "$15/月/台",
+      "grade": "S",
+      "seo_keywords": [
+        "auto print email attachments gmail",
+        "print outlook attachments automatically",
+        "auto print invoices shipping labels email",
+        "gmail attachment auto printer rules"
+      ],
+      "zh_title": "AttachPrint：邮件自动打印助手",
+      "zh_description": "为小店和办公室自动打印Gmail、Outlook邮件附件，按规则处理订单、发票和运单，本地电脑运行，适合高频单据场景。",
+      "ai_score": 9.3,
+      "ai_summary": "为小店和办公室自动打印Gmail、Outlook邮件附件，按规则处理订单、发票和运单，本地电脑运行，适合高频单据场景。",
+      "ai_angle": "切口极窄但付费理由硬，规则打印可复刻，获客靠搜索长尾。"
+    },
+    {
+      "domain": "needledraft.com",
+      "product_name": "Needledraft",
+      "url": "https://needledraft.com/",
+      "pricing_url": "https://needledraft.com/#pricing",
+      "has_pricing": true,
+      "title": "Needledraft: AI tattoo stencil maker for iPhone",
+      "description": "Turn any photo or idea into a clean, print-ready tattoo stencil. Try it on your skin, set the exact size and print it true to scale. Free to start on iPhone.",
+      "favicon": "https://needledraft.com/assets/favicon.png",
+      "og_image": "https://needledraft.com/assets/og.png",
+      "list_date": "2026-12-14",
+      "found_at": "2026-12-14T10:20:18Z",
+      "lang": "EN",
+      "quality_score": 2.36,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 74.2,
+      "reasons": [
+        "含定价页",
+        "命中词: ai"
+      ],
+      "matched_keywords": [
+        "ai"
+      ],
+      "core_need": "纹身转印图案生成",
+      "pricing_text": "€14.99/月起",
+      "grade": "S",
+      "seo_keywords": [
+        "tattoo stencil maker iphone",
+        "photo to tattoo stencil generator",
+        "tattoo transfer paper stencil maker",
+        "print tattoo stencil true to size"
+      ],
+      "zh_title": "Needledraft：纹身转印图一键生成",
+      "zh_description": "为纹身师把照片或文字描述转成干净的转印模板，可在皮肤上试看、按真实尺寸打印，解决手绘描图慢且不准的问题。",
+      "ai_score": 9.0,
+      "ai_summary": "为纹身师把照片或文字描述转成干净的转印模板，可在皮肤上试看、按真实尺寸打印，解决手绘描图慢且不准的问题。",
+      "ai_angle": "纹身师刚需且愿为尺寸准确付费，移动端流程短、易做MVP验证。"
+    },
+    {
+      "domain": "noskytools.com",
+      "product_name": "NoSkyTools Suite",
+      "url": "https://noskytools.com/",
+      "pricing_url": "https://noskytools.com/#pricing",
+      "has_pricing": true,
+      "title": "NoSkyTools Suite — Offline PowerPoint Fix & Local PDF Tools",
+      "description": "Fix blurry Mac PowerPoint slides on Windows, merge or split PDFs, and convert HEIC, JPG, and PDF files offline in Chrome. Zero uploads, $7.99 one-time.",
+      "favicon": "https://noskytools.com/assets/favicon-32.png",
+      "og_image": "https://noskytools.com/assets/hero-before-after.png",
+      "list_date": "2026-12-14",
+      "found_at": "2026-12-14T10:21:01Z",
+      "lang": "EN",
+      "quality_score": 2.21,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 77.4,
+      "reasons": [
+        "含定价页",
+        "命中词: pdf, chrome, mac"
+      ],
+      "matched_keywords": [
+        "pdf",
+        "chrome",
+        "mac"
+      ],
+      "core_need": "PPT模糊修复与PDF处理",
+      "pricing_text": "$7.99买断",
+      "grade": "S",
+      "seo_keywords": [
+        "fix blurry powerpoint slides windows",
+        "mac powerpoint blurry on windows fix",
+        "offline pdf merge split tool chrome",
+        "convert heic to jpg offline"
+      ],
+      "zh_title": "NoSkyTools Suite：离线PDF工具",
+      "zh_description": "离线Chrome套件修复Mac PPT在Windows发糊，并合并拆分PDF、转换HEIC图片，文件不上传，适合隐私敏感用户。",
+      "ai_score": 8.9,
+      "ai_summary": "离线Chrome套件修复Mac PPT在Windows发糊，并合并拆分PDF、转换HEIC图片，文件不上传，适合隐私敏感用户。",
+      "ai_angle": "PPT发糊是具体痛点，买断价低易转化，但PDF工具红海需靠钩子获客。"
+    },
+    {
+      "domain": "wooshconnect.com",
+      "product_name": "Woosh Connect",
+      "url": "https://wooshconnect.com/",
+      "pricing_url": "https://wooshconnect.com/#pricing",
+      "has_pricing": true,
+      "title": "Woosh Connect: Android file transfer for Mac, over Wi-Fi",
+      "description": "Move photos and files between your Android phone and your Mac, over your own Wi-Fi or a cable. Your whole phone in a Mac window, backup, copy and paste. No cloud.",
+      "favicon": "https://wooshconnect.com/assets/favicon.png",
+      "og_image": "https://wooshconnect.com/assets/og.png",
+      "list_date": "2026-12-14",
+      "found_at": "2026-12-14T10:35:32Z",
+      "lang": "EN",
+      "quality_score": 2.35,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 74.1,
+      "reasons": [
+        "含定价页",
+        "命中词: mac"
+      ],
+      "matched_keywords": [
+        "mac"
+      ],
+      "core_need": "安卓与Mac文件互传",
+      "pricing_text": "$19买断",
+      "grade": "A",
+      "seo_keywords": [
+        "android file transfer to mac wifi",
+        "transfer files android to mac without cloud",
+        "android to mac file manager app",
+        "move photos android to mac wirelessly"
+      ],
+      "zh_title": "Woosh Connect：安卓传文件到Mac",
+      "zh_description": "让安卓手机与Mac通过自有Wi-Fi或数据线互传照片文件，手机界面在Mac窗口打开，可备份复制，无需云端，适合双系统用户。",
+      "ai_score": 8.8,
+      "ai_summary": "让安卓手机与Mac通过自有Wi-Fi或数据线互传照片文件，手机界面在Mac窗口打开，可备份复制，无需云端，适合双系统用户。",
+      "ai_angle": "安卓连Mac是长期老大难，买断模式清晰，难点在本地传输稳定性。"
+    },
+    {
+      "domain": "feedvera.com",
+      "product_name": "Feedvera",
+      "url": "https://feedvera.com/",
+      "pricing_url": "https://feedvera.com/#pricing",
+      "has_pricing": true,
+      "title": "Feedvera — Product data quality assurance for commerce",
+      "description": "Catch Merchant Center disapproval risks before they stop your ads. Free Feed Health Checker for apparel and footwear catalogs: price mismatches, GTIN, variant attributes and image risks.",
+      "favicon": "https://feedvera.com/favicon.svg",
+      "og_image": "https://feedvera.com/og-image.png",
+      "list_date": "2026-12-14",
+      "found_at": "2026-12-14T10:07:27Z",
+      "lang": "EN",
+      "quality_score": 2.43,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 72.6,
+      "reasons": [
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "商品数据合规检测",
+      "pricing_text": "$29/月起",
+      "grade": "A",
+      "seo_keywords": [
+        "google merchant center disapproval checker",
+        "product feed health checker apparel",
+        "merchant center gtin mismatch fix",
+        "google shopping feed disapproval reasons"
+      ],
+      "zh_title": "Feedvera：商品Feed合规体检",
+      "zh_description": "为服装鞋类电商监测商品Feed合规风险，提前发现价格、GTIN与变体属性错误，避免Google广告被拒停投，适合投放团队。",
+      "ai_score": 8.6,
+      "ai_summary": "为服装鞋类电商监测商品Feed合规风险，提前发现价格、GTIN与变体属性错误，避免Google广告被拒停投，适合投放团队。",
+      "ai_angle": "广告停投损失大，垂直服装类目易切入，免费体检可做获客钩子。"
+    },
+    {
+      "domain": "formulaflip.com",
+      "product_name": "Fórmula Flip",
+      "url": "https://formulaflip.com/",
+      "pricing_url": "https://formulaflip.com/",
+      "has_pricing": true,
+      "title": "Fórmula Flip — Analiza tu próximo fix & flip en minutos",
+      "description": "Calculadora web que conecta ARV, MAO, Cash to Close y ROI, con 18 categorías de rehab precargadas. Acceso inmediato por $27, pago único.",
+      "favicon": "https://formulaflip.com/favicon.png",
+      "og_image": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_2tw0ta9c9093jsndjekyc0sn79/6283150495c3545876b0e533d710a47c_1796954337024.png",
+      "list_date": "2026-12-14",
+      "found_at": "2026-12-14T06:47:05Z",
+      "lang": "ES",
+      "quality_score": 2.32,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [
+        "whop"
+      ],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 73.5,
+      "reasons": [
+        "已接 whop"
+      ],
+      "matched_keywords": [],
+      "core_need": "房产翻新投资测算",
+      "pricing_text": "$27买断",
+      "grade": "A",
+      "seo_keywords": [
+        "calculadora flip arv mao roi",
+        "analizar propiedad fix and flip",
+        "calculadora roi flip inmobiliario",
+        "cash to close calculator flip"
+      ],
+      "zh_title": "Fórmula Flip：翻新房投资测算",
+      "zh_description": "为西语房产投资者测算翻新转售项目，串联ARV、MAO、现金投入与ROI，并预置18类翻修成本，几分钟判断是否值得出手。",
+      "ai_score": 8.4,
+      "ai_summary": "为西语房产投资者测算翻新转售项目，串联ARV、MAO、现金投入与ROI，并预置18类翻修成本，几分钟判断是否值得出手。",
+      "ai_angle": "西语细分避开英文红海，计算器易复刻，难点是本地案例与信任背书。"
+    },
+    {
+      "domain": "reviewquip.com",
+      "product_name": "ReviewQuip",
+      "url": "https://reviewquip.com/",
+      "pricing_url": "https://reviewquip.com/#pricing",
+      "has_pricing": true,
+      "title": "ReviewQuip: Get More Google Reviews & Reply in Your Own Voice",
+      "description": "ReviewQuip drafts replies to Google reviews in the owner's voice and helps local businesses ask happy customers for more reviews.",
+      "favicon": "https://reviewquip.com/brand/mark-512.png",
+      "og_image": "https://reviewquip.apps.grok.bot/__cursor/preview.png",
+      "list_date": "2026-12-14",
+      "found_at": "2026-12-14T10:25:57Z",
+      "lang": "EN",
+      "quality_score": 2.58,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 78.3,
+      "reasons": [
+        "高质量 Q2.6",
+        "含定价页",
+        "命中词: voice"
+      ],
+      "matched_keywords": [
+        "voice"
+      ],
+      "core_need": "本地商家评论回复",
+      "pricing_text": "免费试用",
+      "grade": "A",
+      "seo_keywords": [
+        "google review reply generator",
+        "reply to google reviews automatically",
+        "get more google reviews local business",
+        "google review response templates"
+      ],
+      "zh_title": "ReviewQuip：本地评论回复获客",
+      "zh_description": "为本地商家自动起草Google评论回复并保持店主语气，同时引导满意顾客留评，店主审核后发布，适合餐厅与门店。",
+      "ai_score": 8.1,
+      "ai_summary": "为本地商家自动起草Google评论回复并保持店主语气，同时引导满意顾客留评，店主审核后发布，适合餐厅与门店。",
+      "ai_angle": "免费生成器获客路径顺，但评论回复工具同质化，需靠语气与邀评差异。"
+    },
+    {
+      "domain": "kvazar3d.com",
+      "product_name": "Kvazar_3D",
+      "url": "https://kvazar3d.com/",
+      "pricing_url": "https://kvazar3d.com/",
+      "has_pricing": true,
+      "title": "Kvazar_3D — скрипты и плагины для 3ds Max",
+      "description": "Скрипты и плагины для Autodesk 3ds Max: очистка импорта из Revit и SketchUp, свет, материалы, UV, моделирование. Платные инструменты и бесплатные архивы.",
+      "favicon": "",
+      "og_image": "https://kvazar3d.com/assets/og-image.jpg",
+      "list_date": "2026-12-14",
+      "found_at": "2026-12-14T10:15:16Z",
+      "lang": "RU",
+      "quality_score": 1.78,
+      "category": "devtool",
+      "category_label": "开发工具",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "one_time_digital",
+      "monetization_label": "买断制",
+      "payments": [
+        "Gumroad"
+      ],
+      "sources": [
+        "一次性付款"
+      ],
+      "rule_score": 67.6,
+      "reasons": [
+        "一次性买断",
+        "已接 Gumroad"
+      ],
+      "matched_keywords": [],
+      "core_need": "三维建模插件工具集",
+      "pricing_text": "$15起",
+      "grade": "A",
+      "seo_keywords": [
+        "3ds max scripts plugins",
+        "3ds max revit import cleanup script",
+        "smart pbr baker 3ds max",
+        "3ds max quick clouds generator"
+      ],
+      "zh_title": "Kvazar_3D：3ds Max效率插件",
+      "zh_description": "为3ds Max建筑可视化用户提供脚本插件，清理Revit与SketchUp导入、处理灯光材质UV和屋顶建模，减少重复劳动。",
+      "ai_score": 8.0,
+      "ai_summary": "为3ds Max建筑可视化用户提供脚本插件，清理Revit与SketchUp导入、处理灯光材质UV和屋顶建模，减少重复劳动。",
+      "ai_angle": "插件按个买断适合独立开发者，但俄语市场窄，需验证海外付费意愿。"
+    },
+    {
+      "domain": "buypocketpe.com",
+      "product_name": "PocketPe",
+      "url": "https://buypocketpe.com/",
+      "pricing_url": "https://buypocketpe.com/pricing",
+      "has_pricing": true,
+      "title": "PocketPe: Billing, UPI QR, Stock and Accounts for Small Shops",
+      "description": "Free billing software for small shops in India. Type-to-bill, UPI QR with PAID status, stock alerts, khata, GST and daily profit. Works on phone and PC, even…",
+      "favicon": "https://buypocketpe.com/icon-192.png",
+      "og_image": "https://buypocketpe.com/img/og-image.png",
+      "list_date": "2026-12-14",
+      "found_at": "2026-12-14T10:00:00Z",
+      "lang": "EN",
+      "quality_score": 2.42,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 72.3,
+      "reasons": [
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "小店开单库存记账",
+      "pricing_text": "免费试用",
+      "grade": "A",
+      "seo_keywords": [
+        "billing software small shops india",
+        "upi qr billing software gst",
+        "kirana shop stock billing app",
+        "khata ledger small business india"
+      ],
+      "zh_title": "PocketPe：印度小店开单记账",
+      "zh_description": "为印度小店提供手机与电脑开单、UPI收款码、库存预警、赊账本和GST账目，支持每日利润查看，适合本地零售店。",
+      "ai_score": 7.8,
+      "ai_summary": "为印度小店提供手机与电脑开单、UPI收款码、库存预警、赊账本和GST账目，支持每日利润查看，适合本地零售店。",
+      "ai_angle": "印度小店需求真实且本地化深，但免费竞品多，变现需靠增值服务。"
+    },
+    {
+      "domain": "apronbuddy.com",
+      "product_name": "Apron Buddy",
+      "url": "https://apronbuddy.com/",
+      "pricing_url": "https://apronbuddy.com/pricing/",
+      "has_pricing": true,
+      "title": "Apron Buddy | Google review replies you approve in one tap",
+      "description": "Paste a Google review, approve the draft Apron Buddy prepares, copy it back to Google. Direct Google connection in approval. One plan $9.99 a month per location, no contract.",
+      "favicon": "https://apronbuddy.com/assets/favicon-32.png",
+      "og_image": "https://apronbuddy.com/assets/og-1200x630.png",
+      "list_date": "2026-12-14",
+      "found_at": "2026-12-14T06:32:18Z",
+      "lang": "EN",
+      "quality_score": 2.52,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 74.2,
+      "reasons": [
+        "高质量 Q2.5",
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "谷歌评论一键回复",
+      "pricing_text": "$9.99/月/店",
+      "grade": "A",
+      "seo_keywords": [
+        "google review reply assistant",
+        "restaurant google review replies",
+        "approve google review reply draft",
+        "one tap google review reply"
+      ],
+      "zh_title": "Apron Buddy：谷歌评论一键回复",
+      "zh_description": "为本地商家把Google评论粘贴进来，自动生成回复草稿，店主一键批准后复制回Google，单店单价订阅，适合小门店。",
+      "ai_score": 7.7,
+      "ai_summary": "为本地商家把Google评论粘贴进来，自动生成回复草稿，店主一键批准后复制回Google，单店单价订阅，适合小门店。",
+      "ai_angle": "单价透明、流程极简易复刻，但与同类正面竞争，需拼渠道与口碑。"
+    }
+  ]
+}
