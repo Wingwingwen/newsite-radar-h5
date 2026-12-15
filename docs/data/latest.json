@@ -1,189 +1,48 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14T23:22:29+08:00",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T04:06:06+08:00",
   "site_title": "新站雷达日报",
   "brief": {
     "title": "这批新网站中，最值得看的机会",
-    "intro": "本批最亮眼的是邮件自动打印、纹身转印与离线办公工具等垂直老需求，买断与轻订阅变现清晰。下方按研究优先级从高到低排列，S级为最值得小团队复刻的方向。",
+    "intro": "今天最值得留意的是离线表格合并、片场分镜与阿联酋合规文档等极具体老需求，均以买断或轻订阅切入且可被小团队复刻。下方按研究优先级排列，S级优先看工具形态与变现闭环。",
     "footnote": "以上收费信息来自各产品公开官网，尚未核实这些新站的实际订单和收入。"
   },
   "stats": {
     "scanned": 90,
     "selected": 10,
     "grade_s": 3,
-    "grade_a": 7,
-    "with_payment": 2,
+    "grade_a": 6,
+    "with_payment": 1,
     "with_pricing": 10,
     "ai_enabled": true
   },
   "rising_niches": [],
   "items": [
     {
-      "domain": "attachprint.com",
-      "product_name": "AttachPrint",
-      "url": "https://attachprint.com/",
-      "pricing_url": "https://attachprint.com/pricing.html",
+      "domain": "foldermerge.app",
+      "product_name": "FolderMerge",
+      "url": "https://foldermerge.app/",
+      "pricing_url": "https://foldermerge.app/pricing/",
       "has_pricing": true,
-      "title": "AttachPrint – Auto-print email attachments from Gmail and Outlook",
-      "description": "Automatically print orders, invoices, POs and shipping labels from Gmail, Outlook / Microsoft 365 or IMAP, by rules you set. Runs on your PC. Free 14-day trial.",
-      "favicon": "https://attachprint.com/favicon.svg",
-      "og_image": "",
-      "list_date": "2026-12-14",
-      "found_at": "2026-12-14T09:57:34Z",
+      "title": "FolderMerge for Mac - Offline Power Query \"From Folder\" CSV Combiner",
+      "description": "Consolidate folders of messy CSV, TSV, and JSONL files offline on macOS. Auto-alias drifted headers, fix EU semicolons & decimals, inject _source_file, deduplicate, and export .xlsx in 0.60s. $34.99 one-time.",
+      "favicon": "https://foldermerge.app/favicon.ico",
+      "og_image": "https://foldermerge.app/og-image.png",
+      "list_date": "2026-12-15",
+      "found_at": "2026-12-15T07:28:05Z",
       "lang": "EN",
-      "quality_score": 2.58,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "b2c",
-      "audience_label": "B2C",
+      "quality_score": 2.13,
+      "category": "devtool",
+      "category_label": "开发工具",
+      "audience": "developer",
+      "audience_label": "开发者",
       "monetization": "subscription_saas",
       "monetization_label": "订阅制",
       "payments": [],
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 75.3,
-      "reasons": [
-        "高质量 Q2.6",
-        "含定价页"
-      ],
-      "matched_keywords": [],
-      "core_need": "邮件附件自动打印",
-      "pricing_text": "$15/月/台",
-      "grade": "S",
-      "seo_keywords": [
-        "auto print email attachments gmail",
-        "print outlook attachments automatically",
-        "auto print invoices shipping labels email",
-        "gmail attachment auto printer rules"
-      ],
-      "zh_title": "AttachPrint：邮件自动打印助手",
-      "zh_description": "为小店和办公室自动打印Gmail、Outlook邮件附件，按规则处理订单、发票和运单，本地电脑运行，适合高频单据场景。",
-      "ai_score": 9.3,
-      "ai_summary": "为小店和办公室自动打印Gmail、Outlook邮件附件，按规则处理订单、发票和运单，本地电脑运行，适合高频单据场景。",
-      "ai_angle": "切口极窄但付费理由硬，规则打印可复刻，获客靠搜索长尾。"
-    },
-    {
-      "domain": "needledraft.com",
-      "product_name": "Needledraft",
-      "url": "https://needledraft.com/",
-      "pricing_url": "https://needledraft.com/#pricing",
-      "has_pricing": true,
-      "title": "Needledraft: AI tattoo stencil maker for iPhone",
-      "description": "Turn any photo or idea into a clean, print-ready tattoo stencil. Try it on your skin, set the exact size and print it true to scale. Free to start on iPhone.",
-      "favicon": "https://needledraft.com/assets/favicon.png",
-      "og_image": "https://needledraft.com/assets/og.png",
-      "list_date": "2026-12-14",
-      "found_at": "2026-12-14T10:20:18Z",
-      "lang": "EN",
-      "quality_score": 2.36,
-      "category": "ai_tool",
-      "category_label": "AI 工具",
-      "audience": "b2c",
-      "audience_label": "B2C",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "首页高质量"
-      ],
-      "rule_score": 74.2,
-      "reasons": [
-        "含定价页",
-        "命中词: ai"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "core_need": "纹身转印图案生成",
-      "pricing_text": "€14.99/月起",
-      "grade": "S",
-      "seo_keywords": [
-        "tattoo stencil maker iphone",
-        "photo to tattoo stencil generator",
-        "tattoo transfer paper stencil maker",
-        "print tattoo stencil true to size"
-      ],
-      "zh_title": "Needledraft：纹身转印图一键生成",
-      "zh_description": "为纹身师把照片或文字描述转成干净的转印模板，可在皮肤上试看、按真实尺寸打印，解决手绘描图慢且不准的问题。",
-      "ai_score": 9.0,
-      "ai_summary": "为纹身师把照片或文字描述转成干净的转印模板，可在皮肤上试看、按真实尺寸打印，解决手绘描图慢且不准的问题。",
-      "ai_angle": "纹身师刚需且愿为尺寸准确付费，移动端流程短、易做MVP验证。"
-    },
-    {
-      "domain": "noskytools.com",
-      "product_name": "NoSkyTools Suite",
-      "url": "https://noskytools.com/",
-      "pricing_url": "https://noskytools.com/#pricing",
-      "has_pricing": true,
-      "title": "NoSkyTools Suite — Offline PowerPoint Fix & Local PDF Tools",
-      "description": "Fix blurry Mac PowerPoint slides on Windows, merge or split PDFs, and convert HEIC, JPG, and PDF files offline in Chrome. Zero uploads, $7.99 one-time.",
-      "favicon": "https://noskytools.com/assets/favicon-32.png",
-      "og_image": "https://noskytools.com/assets/hero-before-after.png",
-      "list_date": "2026-12-14",
-      "found_at": "2026-12-14T10:21:01Z",
-      "lang": "EN",
-      "quality_score": 2.21,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "creator_prosumer",
-      "audience_label": "创作者",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "首页高质量"
-      ],
-      "rule_score": 77.4,
-      "reasons": [
-        "含定价页",
-        "命中词: pdf, chrome, mac"
-      ],
-      "matched_keywords": [
-        "pdf",
-        "chrome",
-        "mac"
-      ],
-      "core_need": "PPT模糊修复与PDF处理",
-      "pricing_text": "$7.99买断",
-      "grade": "S",
-      "seo_keywords": [
-        "fix blurry powerpoint slides windows",
-        "mac powerpoint blurry on windows fix",
-        "offline pdf merge split tool chrome",
-        "convert heic to jpg offline"
-      ],
-      "zh_title": "NoSkyTools Suite：离线PDF工具",
-      "zh_description": "离线Chrome套件修复Mac PPT在Windows发糊，并合并拆分PDF、转换HEIC图片，文件不上传，适合隐私敏感用户。",
-      "ai_score": 8.9,
-      "ai_summary": "离线Chrome套件修复Mac PPT在Windows发糊，并合并拆分PDF、转换HEIC图片，文件不上传，适合隐私敏感用户。",
-      "ai_angle": "PPT发糊是具体痛点，买断价低易转化，但PDF工具红海需靠钩子获客。"
-    },
-    {
-      "domain": "wooshconnect.com",
-      "product_name": "Woosh Connect",
-      "url": "https://wooshconnect.com/",
-      "pricing_url": "https://wooshconnect.com/#pricing",
-      "has_pricing": true,
-      "title": "Woosh Connect: Android file transfer for Mac, over Wi-Fi",
-      "description": "Move photos and files between your Android phone and your Mac, over your own Wi-Fi or a cable. Your whole phone in a Mac window, backup, copy and paste. No cloud.",
-      "favicon": "https://wooshconnect.com/assets/favicon.png",
-      "og_image": "https://wooshconnect.com/assets/og.png",
-      "list_date": "2026-12-14",
-      "found_at": "2026-12-14T10:35:32Z",
-      "lang": "EN",
-      "quality_score": 2.35,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "b2c",
-      "audience_label": "B2C",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "首页高质量"
-      ],
-      "rule_score": 74.1,
+      "rule_score": 70.0,
       "reasons": [
         "含定价页",
         "命中词: mac"
@@ -191,35 +50,130 @@
       "matched_keywords": [
         "mac"
       ],
-      "core_need": "安卓与Mac文件互传",
-      "pricing_text": "$19买断",
-      "grade": "A",
+      "core_need": "离线合并清洗CSV表格",
+      "pricing_text": "$34.99买断",
+      "grade": "S",
       "seo_keywords": [
-        "android file transfer to mac wifi",
-        "transfer files android to mac without cloud",
-        "android to mac file manager app",
-        "move photos android to mac wirelessly"
+        "merge csv files from folder mac",
+        "combine messy csv tsv jsonl offline",
+        "power query from folder alternative mac",
+        "fix csv headers semicolon decimal excel"
       ],
-      "zh_title": "Woosh Connect：安卓传文件到Mac",
-      "zh_description": "让安卓手机与Mac通过自有Wi-Fi或数据线互传照片文件，手机界面在Mac窗口打开，可备份复制，无需云端，适合双系统用户。",
-      "ai_score": 8.8,
-      "ai_summary": "让安卓手机与Mac通过自有Wi-Fi或数据线互传照片文件，手机界面在Mac窗口打开，可备份复制，无需云端，适合双系统用户。",
-      "ai_angle": "安卓连Mac是长期老大难，买断模式清晰，难点在本地传输稳定性。"
+      "zh_title": "FolderMerge：Mac表格合并清洗",
+      "zh_description": "面向Mac用户的离线工具，批量合并文件夹中混乱的CSV、TSV与JSONL，自动修正表头和欧洲格式并去重导出Excel。",
+      "ai_score": 9.3,
+      "ai_summary": "面向Mac用户的离线工具，批量合并文件夹中混乱的CSV、TSV与JSONL，自动修正表头和欧洲格式并去重导出Excel。",
+      "ai_angle": "离线、买断、专修脏CSV，月结场景付费理由极硬，小团队可直接复刻同类桌面工具。"
     },
     {
-      "domain": "feedvera.com",
-      "product_name": "Feedvera",
-      "url": "https://feedvera.com/",
-      "pricing_url": "https://feedvera.com/#pricing",
+      "domain": "shotlistbuilder.com",
+      "product_name": "Shotlist Builder",
+      "url": "https://shotlistbuilder.com/",
+      "pricing_url": "https://shotlistbuilder.com/#pricing",
       "has_pricing": true,
-      "title": "Feedvera — Product data quality assurance for commerce",
-      "description": "Catch Merchant Center disapproval risks before they stop your ads. Free Feed Health Checker for apparel and footwear catalogs: price mismatches, GTIN, variant attributes and image risks.",
-      "favicon": "https://feedvera.com/favicon.svg",
-      "og_image": "https://feedvera.com/og-image.png",
-      "list_date": "2026-12-14",
-      "found_at": "2026-12-14T10:07:27Z",
+      "title": "Shotlist Builder",
+      "description": "Local-first shotlists and visual storyboards for cinematographers, directors and 1st ADs. Works offline on set and prints crisp A4 / US Letter PDFs.",
+      "favicon": "https://shotlistbuilder.com/icons/icon.svg",
+      "og_image": "https://shotlistbuilder.com/icons/icon-512.png",
+      "list_date": "2026-12-15",
+      "found_at": "2026-12-15T13:38:35Z",
       "lang": "EN",
-      "quality_score": 2.43,
+      "quality_score": 2.15,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "one_time_digital",
+      "monetization_label": "买断制",
+      "payments": [
+        "Gumroad"
+      ],
+      "sources": [
+        "一次性付款"
+      ],
+      "rule_score": 77.5,
+      "reasons": [
+        "一次性买断",
+        "已接 Gumroad"
+      ],
+      "matched_keywords": [],
+      "core_need": "片场分镜表离线制作",
+      "pricing_text": "$10买断",
+      "grade": "S",
+      "seo_keywords": [
+        "shot list builder for cinematographers",
+        "visual storyboard shotlist pdf a4",
+        "offline shot list app for film set",
+        "1st ad shotlist template printable"
+      ],
+      "zh_title": "Shotlist Builder：片场分镜表",
+      "zh_description": "为摄影师、导演和副导演打造的本地优先分镜表工具，可离线在片场使用并打印清晰的A4或美式信纸PDF。",
+      "ai_score": 9.0,
+      "ai_summary": "为摄影师、导演和副导演打造的本地优先分镜表工具，可离线在片场使用并打印清晰的A4或美式信纸PDF。",
+      "ai_angle": "片场离线与A4打印是真痛点，$10买断门槛低，靠专业模板与导出质量建立壁垒。"
+    },
+    {
+      "domain": "docsouq.com",
+      "product_name": "DocSouq",
+      "url": "https://docsouq.com/",
+      "pricing_url": "https://docsouq.com/pricing",
+      "has_pricing": true,
+      "title": "DocSouq — ready-made documents for UAE websites and apps",
+      "description": "Ready policies and contracts for websites and apps in the UAE and the Middle East. Scan your site, see which documents you need under UAE rules (PDPL, consumer protection) and GDPR, then download PDF or DOCX.",
+      "favicon": "https://docsouq.com/favicon.svg",
+      "og_image": "https://docsouq.com/api/og?title=DocSouq%20%E2%80%94%20ready-made%20documents%20for%20UAE%20websites%20and%20apps",
+      "list_date": "2026-12-15",
+      "found_at": "2026-12-15T13:09:54Z",
+      "lang": "EN",
+      "quality_score": 2.15,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "one_time_digital",
+      "monetization_label": "买断制",
+      "payments": [],
+      "sources": [
+        "一次性付款"
+      ],
+      "rule_score": 74.3,
+      "reasons": [
+        "一次性买断",
+        "含定价页",
+        "命中词: pdf"
+      ],
+      "matched_keywords": [
+        "pdf"
+      ],
+      "core_need": "阿联酋网站合规文档",
+      "pricing_text": "未公开",
+      "grade": "S",
+      "seo_keywords": [
+        "uae pdpl privacy policy template",
+        "uae website terms and conditions template",
+        "middle east gdpr policy documents download",
+        "uae consumer protection policy template"
+      ],
+      "zh_title": "DocSouq：阿联酋合规文档包",
+      "zh_description": "扫描网站后按阿联酋PDPL、消费者保护及GDPR规则提示所需文档，一键下载PDF或DOCX现成政策与合同模板。",
+      "ai_score": 8.7,
+      "ai_summary": "扫描网站后按阿联酋PDPL、消费者保护及GDPR规则提示所需文档，一键下载PDF或DOCX现成政策与合同模板。",
+      "ai_angle": "按地区法规打包文档是可迁移的模板生意，关键在法规准确性与搜索长尾覆盖。"
+    },
+    {
+      "domain": "radiopulse.media",
+      "product_name": "RadioPulse.Media",
+      "url": "https://radiopulse.media/",
+      "pricing_url": "https://radiopulse.media/",
+      "has_pricing": true,
+      "title": "RadioPulse.Media — CRM software for radio stations",
+      "description": "Advertisers, pipeline, spot orders, contracts and invoices in one place your whole sales team can use.",
+      "favicon": "https://base44.app/api/apps/6b204af945cce2bf3a46270d/files/mp/public/6b204af945cce2bf3a46270d/edea3b0d0c96af026aefd1fb3030a0f5_RadioPulseMedia-favicon.png",
+      "og_image": "https://base44.app/api/apps/6b204af945cce2bf3a46270d/files/mp/public/6b204af945cce2bf3a46270d/a40ebbc75605fa90cb9f40437f8e6fba_radiopulse-facebook-ad.png",
+      "list_date": "2026-12-15",
+      "found_at": "2026-12-15T10:36:04Z",
+      "lang": "EN",
+      "quality_score": 2.39,
       "category": "saas",
       "category_label": "SaaS",
       "audience": "b2b",
@@ -230,88 +184,282 @@
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 72.6,
+      "rule_score": 71.8,
       "reasons": [
-        "含定价页"
+        "含定价页",
+        "命中词: crm"
       ],
-      "matched_keywords": [],
-      "core_need": "商品数据合规检测",
-      "pricing_text": "$29/月起",
+      "matched_keywords": [
+        "crm"
+      ],
+      "core_need": "电台广告销售管理",
+      "pricing_text": "$299/月起",
       "grade": "A",
       "seo_keywords": [
-        "google merchant center disapproval checker",
-        "product feed health checker apparel",
-        "merchant center gtin mismatch fix",
-        "google shopping feed disapproval reasons"
+        "radio station crm software",
+        "radio advertising sales pipeline software",
+        "radio spot order contract invoice management",
+        "radio station sales management system"
       ],
-      "zh_title": "Feedvera：商品Feed合规体检",
-      "zh_description": "为服装鞋类电商监测商品Feed合规风险，提前发现价格、GTIN与变体属性错误，避免Google广告被拒停投，适合投放团队。",
-      "ai_score": 8.6,
-      "ai_summary": "为服装鞋类电商监测商品Feed合规风险，提前发现价格、GTIN与变体属性错误，避免Google广告被拒停投，适合投放团队。",
-      "ai_angle": "广告停投损失大，垂直服装类目易切入，免费体检可做获客钩子。"
+      "zh_title": "RadioPulse.Media：电台销售CRM",
+      "zh_description": "专为电台打造的销售CRM，集中管理广告商、销售管道、广告订单、合同与发票，帮助团队减少续约流失。",
+      "ai_score": 8.5,
+      "ai_summary": "专为电台打造的销售CRM，集中管理广告商、销售管道、广告订单、合同与发票，帮助团队减少续约流失。",
+      "ai_angle": "电台销售流程极垂直且客单价高，但获客靠关系，独立团队需先验证渠道再做重CRM。"
     },
     {
-      "domain": "formulaflip.com",
-      "product_name": "Fórmula Flip",
-      "url": "https://formulaflip.com/",
-      "pricing_url": "https://formulaflip.com/",
+      "domain": "studioretain.com",
+      "product_name": "StudioRetain",
+      "url": "https://studioretain.com/",
+      "pricing_url": "https://studioretain.com/#pricing",
       "has_pricing": true,
-      "title": "Fórmula Flip — Analiza tu próximo fix & flip en minutos",
-      "description": "Calculadora web que conecta ARV, MAO, Cash to Close y ROI, con 18 categorías de rehab precargadas. Acceso inmediato por $27, pago único.",
-      "favicon": "https://formulaflip.com/favicon.png",
-      "og_image": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_2tw0ta9c9093jsndjekyc0sn79/6283150495c3545876b0e533d710a47c_1796954337024.png",
-      "list_date": "2026-12-14",
-      "found_at": "2026-12-14T06:47:05Z",
-      "lang": "ES",
-      "quality_score": 2.32,
+      "title": "StudioRetain | AI Follow-Up Emails & Texts for Studios",
+      "description": "Flat $49/month AI email and SMS follow-up playbook generator for yoga, Pilates, barre, spin, and martial arts studios. 8 complete playbooks, 14-day free trial, zero per-SMS fees.",
+      "favicon": "",
+      "og_image": "https://studioretain.com/og-studioretain.png",
+      "list_date": "2026-12-15",
+      "found_at": "2026-12-15T07:10:32Z",
+      "lang": "EN",
+      "quality_score": 2.62,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 82.1,
+      "reasons": [
+        "高质量 Q2.6",
+        "含定价页",
+        "命中词: ai, generator"
+      ],
+      "matched_keywords": [
+        "ai",
+        "generator"
+      ],
+      "core_need": "健身工作室续费跟进",
+      "pricing_text": "$49/月起",
+      "grade": "A",
+      "seo_keywords": [
+        "yoga studio email follow up sequences",
+        "pilates studio member win back texts",
+        "boutique fitness studio retention marketing",
+        "martial arts studio intro pass follow up"
+      ],
+      "zh_title": "StudioRetain：健身房跟进文案",
+      "zh_description": "为瑜伽、普拉提、动感单车等精品健身工作室生成跟进邮件、短信和社媒文案，含8套完整话术与14天试用。",
+      "ai_score": 8.3,
+      "ai_summary": "为瑜伽、普拉提、动感单车等精品健身工作室生成跟进邮件、短信和社媒文案，含8套完整话术与14天试用。",
+      "ai_angle": "精品健身房跟进话术足够垂直，AI只做模板生成即可收费，风险是续费文案同质化。"
+    },
+    {
+      "domain": "setinstoneqr.com",
+      "product_name": "SetInStoneQR",
+      "url": "https://setinstoneqr.com/",
+      "pricing_url": "https://setinstoneqr.com/#pricing",
+      "has_pricing": true,
+      "title": "Free Printable QR Code Generator | SetInStoneQR",
+      "description": "Make a print-ready QR code free: vector PDF at exact size with crop marks, SVG and 600 dpi PNG. No sign-up, no expiry, no scan limits. Print it once. It works forever.",
+      "favicon": "https://setinstoneqr.com/favicon.ico",
+      "og_image": "https://setinstoneqr.com/social-card.png",
+      "list_date": "2026-12-15",
+      "found_at": "2026-12-15T10:39:28Z",
+      "lang": "EN",
+      "quality_score": 2.18,
+      "category": "utility_tool",
+      "category_label": "实用工具",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "Web 实用工具"
+      ],
+      "rule_score": 73.9,
+      "reasons": [
+        "含定价页",
+        "命中词: generator, pdf"
+      ],
+      "matched_keywords": [
+        "generator",
+        "pdf"
+      ],
+      "core_need": "印刷级二维码生成",
+      "pricing_text": "$12买断",
+      "grade": "A",
+      "seo_keywords": [
+        "printable qr code pdf crop marks",
+        "qr code generator exact size print",
+        "vector qr code svg 600 dpi print ready",
+        "forever qr code no expiry print"
+      ],
+      "zh_title": "SetInStoneQR：印刷二维码生成",
+      "zh_description": "专为印刷场景生成二维码，提供精确尺寸、带裁切标记的矢量PDF及SVG、600dpi PNG，无注册且永不过期。",
+      "ai_score": 8.1,
+      "ai_summary": "专为印刷场景生成二维码，提供精确尺寸、带裁切标记的矢量PDF及SVG、600dpi PNG，无注册且永不过期。",
+      "ai_angle": "通用二维码已红海，印刷尺寸与裁切标记切口更准，$12永不过期适合线下小商户。"
+    },
+    {
+      "domain": "bgmremover.app",
+      "product_name": "BgmRemover",
+      "url": "https://bgmremover.app/",
+      "pricing_url": "https://bgmremover.app/pricing",
+      "has_pricing": true,
+      "title": "Remove Background Music from Video Online – BGM Remover",
+      "description": "Remove music from video while keeping voices and sound effects. Preview up to 45 seconds for free. Compatible MP4 exports preserve the original picture.",
+      "favicon": "https://bgmremover.app/icon.svg?icon.2684bwdrhyd-j.svg",
+      "og_image": "https://bgmremover.app/share/editor.png",
+      "list_date": "2026-12-15",
+      "found_at": "2026-12-15T07:20:45Z",
+      "lang": "EN",
+      "quality_score": 2.17,
       "category": "saas",
       "category_label": "SaaS",
       "audience": "b2c",
       "audience_label": "B2C",
       "monetization": "subscription_saas",
       "monetization_label": "订阅制",
-      "payments": [
-        "whop"
-      ],
+      "payments": [],
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 73.5,
+      "rule_score": 70.8,
       "reasons": [
-        "已接 whop"
+        "含定价页",
+        "命中词: video"
       ],
-      "matched_keywords": [],
-      "core_need": "房产翻新投资测算",
-      "pricing_text": "$27买断",
+      "matched_keywords": [
+        "video"
+      ],
+      "core_need": "视频背景音乐去除",
+      "pricing_text": "$4.99起买断包",
       "grade": "A",
       "seo_keywords": [
-        "calculadora flip arv mao roi",
-        "analizar propiedad fix and flip",
-        "calculadora roi flip inmobiliario",
-        "cash to close calculator flip"
+        "remove background music from video keep voice",
+        "remove music from video online mp4",
+        "extract voice remove bgm video",
+        "delete background music keep sound effects"
       ],
-      "zh_title": "Fórmula Flip：翻新房投资测算",
-      "zh_description": "为西语房产投资者测算翻新转售项目，串联ARV、MAO、现金投入与ROI，并预置18类翻修成本，几分钟判断是否值得出手。",
-      "ai_score": 8.4,
-      "ai_summary": "为西语房产投资者测算翻新转售项目，串联ARV、MAO、现金投入与ROI，并预置18类翻修成本，几分钟判断是否值得出手。",
-      "ai_angle": "西语细分避开英文红海，计算器易复刻，难点是本地案例与信任背书。"
+      "zh_title": "BgmRemover：视频去背景音乐",
+      "zh_description": "在线去除视频背景音乐同时保留人声与音效，免费预览45秒，导出兼容MP4与MP3，适合创作者按时长买断使用。",
+      "ai_score": 7.9,
+      "ai_summary": "在线去除视频背景音乐同时保留人声与音效，免费预览45秒，导出兼容MP4与MP3，适合创作者按时长买断使用。",
+      "ai_angle": "保留人声去背景乐是创作者刚需，分钟包买断比订阅更友好，但需持续压低处理成本。"
     },
     {
-      "domain": "reviewquip.com",
-      "product_name": "ReviewQuip",
-      "url": "https://reviewquip.com/",
-      "pricing_url": "https://reviewquip.com/#pricing",
+      "domain": "property-hive.software",
+      "product_name": "Property Hive",
+      "url": "https://property-hive.software/",
+      "pricing_url": "https://property-hive.software/pricing/",
       "has_pricing": true,
-      "title": "ReviewQuip: Get More Google Reviews & Reply in Your Own Voice",
-      "description": "ReviewQuip drafts replies to Google reviews in the owner's voice and helps local businesses ask happy customers for more reviews.",
-      "favicon": "https://reviewquip.com/brand/mark-512.png",
-      "og_image": "https://reviewquip.apps.grok.bot/__cursor/preview.png",
-      "list_date": "2026-12-14",
-      "found_at": "2026-12-14T10:25:57Z",
+      "title": "Property Hive | WordPress Property Plugin for Estate Agents",
+      "description": "Build better estate agent websites with Property Hive, the flexible WordPress property plugin for CRM integration, property search & much more.",
+      "favicon": "https://property-hive.software/favicon.ico",
+      "og_image": "",
+      "list_date": "2026-12-15",
+      "found_at": "2026-12-15T07:44:05Z",
       "lang": "EN",
-      "quality_score": 2.58,
+      "quality_score": 2.51,
       "category": "saas",
       "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 74.0,
+      "reasons": [
+        "高质量 Q2.5",
+        "含定价页",
+        "命中词: crm"
+      ],
+      "matched_keywords": [
+        "crm"
+      ],
+      "core_need": "房产中介官网插件",
+      "pricing_text": "£199/年起",
+      "grade": "A",
+      "seo_keywords": [
+        "wordpress property plugin estate agents",
+        "estate agent website property search plugin",
+        "uk estate agent crm website integration",
+        "property listing plugin wordpress"
+      ],
+      "zh_title": "Property Hive：房产中介WP插件",
+      "zh_description": "面向英国房产中介的WordPress插件，支持房源搜索、CRM对接与询盘表单，帮助中介搭建更专业的官网。",
+      "ai_score": 7.7,
+      "ai_summary": "面向英国房产中介的WordPress插件，支持房源搜索、CRM对接与询盘表单，帮助中介搭建更专业的官网。",
+      "ai_angle": "WordPress房产插件是老需求长尾生意，订阅稳定但开发与兼容维护成本不低。"
+    },
+    {
+      "domain": "agencyapp.work",
+      "product_name": "AgencyApp",
+      "url": "https://agencyapp.work/",
+      "pricing_url": "https://agencyapp.work/#pricing",
+      "has_pricing": true,
+      "title": "AgencyApp — less admin, more time for placements",
+      "description": "AgencyApp is a privacy-first productivity suite for Australian employment agencies: smarter drafting, resumes, client packages and branch insights.",
+      "favicon": "https://agencyapp.work/app/app-icon.svg",
+      "og_image": "https://agencyapp.work/og-image.png",
+      "list_date": "2026-12-15",
+      "found_at": "2026-12-15T07:17:54Z",
+      "lang": "EN",
+      "quality_score": 2.51,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 71.1,
+      "reasons": [
+        "高质量 Q2.5",
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "澳洲就业机构提效",
+      "pricing_text": "A$59/月起",
+      "grade": "A",
+      "seo_keywords": [
+        "australian employment agency software",
+        "employment consultant resume drafting tool",
+        "job agency client package generator",
+        "privacy first agency productivity suite"
+      ],
+      "zh_title": "AgencyApp：澳洲就业机构助手",
+      "zh_description": "为澳大利亚就业服务机构打造的隐私优先效率套件，辅助撰写个案记录、简历和客户方案包并提供分支洞察。",
+      "ai_score": 7.4,
+      "ai_summary": "为澳大利亚就业服务机构打造的隐私优先效率套件，辅助撰写个案记录、简历和客户方案包并提供分支洞察。",
+      "ai_angle": "澳洲就业机构流程具体且按人收费清晰，隐私优先是卖点，难点在本地合规与集成。"
+    },
+    {
+      "domain": "mullavea.com",
+      "product_name": "Mullavea",
+      "url": "https://mullavea.com/",
+      "pricing_url": "https://mullavea.com/#pricing",
+      "has_pricing": true,
+      "title": "Mullavea | AI staff for Irish businesses, from €1 an hour",
+      "description": "Hire an AI receptionist, admin, accounts assistant and more for your Irish business from €1 an hour. Read their CVs, pick the jobs, and they start within a fortnight. Run from Dublin.",
+      "favicon": "https://mullavea.com/icon.svg?f83a0664a042fe36",
+      "og_image": "https://mullavea.com/opengraph-image?809ba5a9336703c1",
+      "list_date": "2026-12-15",
+      "found_at": "2026-12-15T07:38:49Z",
+      "lang": "EN",
+      "quality_score": 2.58,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
       "audience": "b2b",
       "audience_label": "B2B",
       "monetization": "subscription_saas",
@@ -324,161 +472,25 @@
       "reasons": [
         "高质量 Q2.6",
         "含定价页",
-        "命中词: voice"
+        "命中词: ai"
       ],
       "matched_keywords": [
-        "voice"
+        "ai"
       ],
-      "core_need": "本地商家评论回复",
-      "pricing_text": "免费试用",
-      "grade": "A",
+      "core_need": "爱尔兰AI员工租赁",
+      "pricing_text": "€1/小时起",
+      "grade": "B",
       "seo_keywords": [
-        "google review reply generator",
-        "reply to google reviews automatically",
-        "get more google reviews local business",
-        "google review response templates"
+        "ai receptionist for irish businesses",
+        "hire ai admin assistant ireland",
+        "ai accounts assistant small business ireland",
+        "ai staff from one euro per hour"
       ],
-      "zh_title": "ReviewQuip：本地评论回复获客",
-      "zh_description": "为本地商家自动起草Google评论回复并保持店主语气，同时引导满意顾客留评，店主审核后发布，适合餐厅与门店。",
-      "ai_score": 8.1,
-      "ai_summary": "为本地商家自动起草Google评论回复并保持店主语气，同时引导满意顾客留评，店主审核后发布，适合餐厅与门店。",
-      "ai_angle": "免费生成器获客路径顺，但评论回复工具同质化，需靠语气与邀评差异。"
-    },
-    {
-      "domain": "kvazar3d.com",
-      "product_name": "Kvazar_3D",
-      "url": "https://kvazar3d.com/",
-      "pricing_url": "https://kvazar3d.com/",
-      "has_pricing": true,
-      "title": "Kvazar_3D — скрипты и плагины для 3ds Max",
-      "description": "Скрипты и плагины для Autodesk 3ds Max: очистка импорта из Revit и SketchUp, свет, материалы, UV, моделирование. Платные инструменты и бесплатные архивы.",
-      "favicon": "",
-      "og_image": "https://kvazar3d.com/assets/og-image.jpg",
-      "list_date": "2026-12-14",
-      "found_at": "2026-12-14T10:15:16Z",
-      "lang": "RU",
-      "quality_score": 1.78,
-      "category": "devtool",
-      "category_label": "开发工具",
-      "audience": "creator_prosumer",
-      "audience_label": "创作者",
-      "monetization": "one_time_digital",
-      "monetization_label": "买断制",
-      "payments": [
-        "Gumroad"
-      ],
-      "sources": [
-        "一次性付款"
-      ],
-      "rule_score": 67.6,
-      "reasons": [
-        "一次性买断",
-        "已接 Gumroad"
-      ],
-      "matched_keywords": [],
-      "core_need": "三维建模插件工具集",
-      "pricing_text": "$15起",
-      "grade": "A",
-      "seo_keywords": [
-        "3ds max scripts plugins",
-        "3ds max revit import cleanup script",
-        "smart pbr baker 3ds max",
-        "3ds max quick clouds generator"
-      ],
-      "zh_title": "Kvazar_3D：3ds Max效率插件",
-      "zh_description": "为3ds Max建筑可视化用户提供脚本插件，清理Revit与SketchUp导入、处理灯光材质UV和屋顶建模，减少重复劳动。",
-      "ai_score": 8.0,
-      "ai_summary": "为3ds Max建筑可视化用户提供脚本插件，清理Revit与SketchUp导入、处理灯光材质UV和屋顶建模，减少重复劳动。",
-      "ai_angle": "插件按个买断适合独立开发者，但俄语市场窄，需验证海外付费意愿。"
-    },
-    {
-      "domain": "buypocketpe.com",
-      "product_name": "PocketPe",
-      "url": "https://buypocketpe.com/",
-      "pricing_url": "https://buypocketpe.com/pricing",
-      "has_pricing": true,
-      "title": "PocketPe: Billing, UPI QR, Stock and Accounts for Small Shops",
-      "description": "Free billing software for small shops in India. Type-to-bill, UPI QR with PAID status, stock alerts, khata, GST and daily profit. Works on phone and PC, even…",
-      "favicon": "https://buypocketpe.com/icon-192.png",
-      "og_image": "https://buypocketpe.com/img/og-image.png",
-      "list_date": "2026-12-14",
-      "found_at": "2026-12-14T10:00:00Z",
-      "lang": "EN",
-      "quality_score": 2.42,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "b2b",
-      "audience_label": "B2B",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "首页高质量"
-      ],
-      "rule_score": 72.3,
-      "reasons": [
-        "含定价页"
-      ],
-      "matched_keywords": [],
-      "core_need": "小店开单库存记账",
-      "pricing_text": "免费试用",
-      "grade": "A",
-      "seo_keywords": [
-        "billing software small shops india",
-        "upi qr billing software gst",
-        "kirana shop stock billing app",
-        "khata ledger small business india"
-      ],
-      "zh_title": "PocketPe：印度小店开单记账",
-      "zh_description": "为印度小店提供手机与电脑开单、UPI收款码、库存预警、赊账本和GST账目，支持每日利润查看，适合本地零售店。",
-      "ai_score": 7.8,
-      "ai_summary": "为印度小店提供手机与电脑开单、UPI收款码、库存预警、赊账本和GST账目，支持每日利润查看，适合本地零售店。",
-      "ai_angle": "印度小店需求真实且本地化深，但免费竞品多，变现需靠增值服务。"
-    },
-    {
-      "domain": "apronbuddy.com",
-      "product_name": "Apron Buddy",
-      "url": "https://apronbuddy.com/",
-      "pricing_url": "https://apronbuddy.com/pricing/",
-      "has_pricing": true,
-      "title": "Apron Buddy | Google review replies you approve in one tap",
-      "description": "Paste a Google review, approve the draft Apron Buddy prepares, copy it back to Google. Direct Google connection in approval. One plan $9.99 a month per location, no contract.",
-      "favicon": "https://apronbuddy.com/assets/favicon-32.png",
-      "og_image": "https://apronbuddy.com/assets/og-1200x630.png",
-      "list_date": "2026-12-14",
-      "found_at": "2026-12-14T06:32:18Z",
-      "lang": "EN",
-      "quality_score": 2.52,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "b2b",
-      "audience_label": "B2B",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "首页高质量"
-      ],
-      "rule_score": 74.2,
-      "reasons": [
-        "高质量 Q2.5",
-        "含定价页"
-      ],
-      "matched_keywords": [],
-      "core_need": "谷歌评论一键回复",
-      "pricing_text": "$9.99/月/店",
-      "grade": "A",
-      "seo_keywords": [
-        "google review reply assistant",
-        "restaurant google review replies",
-        "approve google review reply draft",
-        "one tap google review reply"
-      ],
-      "zh_title": "Apron Buddy：谷歌评论一键回复",
-      "zh_description": "为本地商家把Google评论粘贴进来，自动生成回复草稿，店主一键批准后复制回Google，单店单价订阅，适合小门店。",
-      "ai_score": 7.7,
-      "ai_summary": "为本地商家把Google评论粘贴进来，自动生成回复草稿，店主一键批准后复制回Google，单店单价订阅，适合小门店。",
-      "ai_angle": "单价透明、流程极简易复刻，但与同类正面竞争，需拼渠道与口碑。"
+      "zh_title": "Mullavea：爱尔兰AI员工",
+      "zh_description": "面向爱尔兰企业的AI员工服务，可按小时雇佣前台、行政与记账助手，查看简历选岗后两周内上岗。",
+      "ai_score": 7.0,
+      "ai_summary": "面向爱尔兰企业的AI员工服务，可按小时雇佣前台、行政与记账助手，查看简历选岗后两周内上岗。",
+      "ai_angle": "用€1/小时AI员工包装爱尔兰小企，本地化有趣但前台行政赛道拥挤且信任门槛高。"
     }
   ]
 }
