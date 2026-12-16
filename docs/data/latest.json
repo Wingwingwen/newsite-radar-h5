@@ -1,84 +1,86 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T04:06:06+08:00",
+  "updated_at": "2026-12-16T20:08:26+08:00",
   "site_title": "新站雷达日报",
   "brief": {
     "title": "这批新网站中，最值得看的机会",
-    "intro": "今天最值得留意的是离线表格合并、片场分镜与阿联酋合规文档等极具体老需求，均以买断或轻订阅切入且可被小团队复刻。下方按研究优先级排列，S级优先看工具形态与变现闭环。",
+    "intro": "除首页高质量新站外，本次同步扫描了「一次性付款」和「Web 实用工具」分类，按建议研究优先级排列。等级仅代表研究优先级，不代表可以直接开发。",
     "footnote": "以上收费信息来自各产品公开官网，尚未核实这些新站的实际订单和收入。"
   },
   "stats": {
     "scanned": 90,
     "selected": 10,
-    "grade_s": 3,
-    "grade_a": 6,
-    "with_payment": 1,
+    "grade_s": 1,
+    "grade_a": 9,
+    "with_payment": 2,
     "with_pricing": 10,
-    "ai_enabled": true
+    "ai_enabled": false
   },
   "rising_niches": [],
   "items": [
     {
-      "domain": "foldermerge.app",
-      "product_name": "FolderMerge",
-      "url": "https://foldermerge.app/",
-      "pricing_url": "https://foldermerge.app/pricing/",
+      "domain": "onahr.com",
+      "product_name": "Ona",
+      "url": "https://onahr.com/",
+      "pricing_url": "https://onahr.com/pricing",
       "has_pricing": true,
-      "title": "FolderMerge for Mac - Offline Power Query \"From Folder\" CSV Combiner",
-      "description": "Consolidate folders of messy CSV, TSV, and JSONL files offline on macOS. Auto-alias drifted headers, fix EU semicolons & decimals, inject _source_file, deduplicate, and export .xlsx in 0.60s. $34.99 one-time.",
-      "favicon": "https://foldermerge.app/favicon.ico",
-      "og_image": "https://foldermerge.app/og-image.png",
-      "list_date": "2026-12-15",
-      "found_at": "2026-12-15T07:28:05Z",
+      "title": "Ona — the AI recruiter that interviews every applicant",
+      "description": "Ona by Staffona holds real voice interviews with every candidate, scores them against your role with quoted evidence, and books the next stage. Start a free trial.",
+      "favicon": "https://onahr.com/favicon.svg",
+      "og_image": "https://onahr.com/og-image.png",
+      "list_date": "2026-12-16",
+      "found_at": "2026-12-16T10:59:34Z",
       "lang": "EN",
-      "quality_score": 2.13,
-      "category": "devtool",
-      "category_label": "开发工具",
-      "audience": "developer",
-      "audience_label": "开发者",
+      "quality_score": 2.59,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
+      "audience": "b2b",
+      "audience_label": "B2B",
       "monetization": "subscription_saas",
       "monetization_label": "订阅制",
       "payments": [],
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 70.0,
+      "rule_score": 81.5,
       "reasons": [
+        "高质量 Q2.6",
         "含定价页",
-        "命中词: mac"
+        "命中词: ai, voice"
       ],
       "matched_keywords": [
-        "mac"
+        "ai",
+        "voice"
       ],
-      "core_need": "离线合并清洗CSV表格",
-      "pricing_text": "$34.99买断",
-      "grade": "S",
+      "core_need": "—面试每一位申请人的人工智能招聘人员",
+      "pricing_text": "$199/月起",
+      "grade": "A",
       "seo_keywords": [
-        "merge csv files from folder mac",
-        "combine messy csv tsv jsonl offline",
-        "power query from folder alternative mac",
-        "fix csv headers semicolon decimal excel"
+        "ai",
+        "voice",
+        "ona",
+        "recruiter"
       ],
-      "zh_title": "FolderMerge：Mac表格合并清洗",
-      "zh_description": "面向Mac用户的离线工具，批量合并文件夹中混乱的CSV、TSV与JSONL，自动修正表头和欧洲格式并去重导出Excel。",
-      "ai_score": 9.3,
-      "ai_summary": "面向Mac用户的离线工具，批量合并文件夹中混乱的CSV、TSV与JSONL，自动修正表头和欧洲格式并去重导出Excel。",
-      "ai_angle": "离线、买断、专修脏CSV，月结场景付费理由极硬，小团队可直接复刻同类桌面工具。"
+      "zh_title": "Ona——面试每一位申请人的人工智能招聘人员",
+      "zh_description": "Ona by Staffona 对每位候选人进行真实的语音面试，根据引用的证据对他们的角色进行评分，并预订下一阶段。开始免费试用。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
     },
     {
-      "domain": "shotlistbuilder.com",
-      "product_name": "Shotlist Builder",
-      "url": "https://shotlistbuilder.com/",
-      "pricing_url": "https://shotlistbuilder.com/#pricing",
+      "domain": "getpaidkitco.com",
+      "product_name": "Getpaidkitco",
+      "url": "https://getpaidkitco.com/",
+      "pricing_url": "https://getpaidkitco.com/",
       "has_pricing": true,
-      "title": "Shotlist Builder",
-      "description": "Local-first shotlists and visual storyboards for cinematographers, directors and 1st ADs. Works offline on set and prints crisp A4 / US Letter PDFs.",
-      "favicon": "https://shotlistbuilder.com/icons/icon.svg",
-      "og_image": "https://shotlistbuilder.com/icons/icon-512.png",
-      "list_date": "2026-12-15",
-      "found_at": "2026-12-15T13:38:35Z",
+      "title": "Freelance Invoice & Tax Templates (Excel) | Get Paid Kit",
+      "description": "Excel (.xlsx) and Word (.docx) templates for freelancers: invoices and follow-ups, bookkeeping, tax set-asides, proposals and rates. Free tools and guides.",
+      "favicon": "https://getpaidkitco.com/favicon-32x32.png",
+      "og_image": "https://getpaidkitco.com/assets/img/og-home-get-paid-system.png",
+      "list_date": "2026-12-16",
+      "found_at": "2026-12-16T07:37:17Z",
       "lang": "EN",
-      "quality_score": 2.15,
+      "quality_score": 2.07,
       "category": "saas",
       "category_label": "SaaS",
       "audience": "creator_prosumer",
@@ -91,406 +93,401 @@
       "sources": [
         "一次性付款"
       ],
-      "rule_score": 77.5,
+      "rule_score": 79.0,
       "reasons": [
         "一次性买断",
-        "已接 Gumroad"
-      ],
-      "matched_keywords": [],
-      "core_need": "片场分镜表离线制作",
-      "pricing_text": "$10买断",
-      "grade": "S",
-      "seo_keywords": [
-        "shot list builder for cinematographers",
-        "visual storyboard shotlist pdf a4",
-        "offline shot list app for film set",
-        "1st ad shotlist template printable"
-      ],
-      "zh_title": "Shotlist Builder：片场分镜表",
-      "zh_description": "为摄影师、导演和副导演打造的本地优先分镜表工具，可离线在片场使用并打印清晰的A4或美式信纸PDF。",
-      "ai_score": 9.0,
-      "ai_summary": "为摄影师、导演和副导演打造的本地优先分镜表工具，可离线在片场使用并打印清晰的A4或美式信纸PDF。",
-      "ai_angle": "片场离线与A4打印是真痛点，$10买断门槛低，靠专业模板与导出质量建立壁垒。"
-    },
-    {
-      "domain": "docsouq.com",
-      "product_name": "DocSouq",
-      "url": "https://docsouq.com/",
-      "pricing_url": "https://docsouq.com/pricing",
-      "has_pricing": true,
-      "title": "DocSouq — ready-made documents for UAE websites and apps",
-      "description": "Ready policies and contracts for websites and apps in the UAE and the Middle East. Scan your site, see which documents you need under UAE rules (PDPL, consumer protection) and GDPR, then download PDF or DOCX.",
-      "favicon": "https://docsouq.com/favicon.svg",
-      "og_image": "https://docsouq.com/api/og?title=DocSouq%20%E2%80%94%20ready-made%20documents%20for%20UAE%20websites%20and%20apps",
-      "list_date": "2026-12-15",
-      "found_at": "2026-12-15T13:09:54Z",
-      "lang": "EN",
-      "quality_score": 2.15,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "creator_prosumer",
-      "audience_label": "创作者",
-      "monetization": "one_time_digital",
-      "monetization_label": "买断制",
-      "payments": [],
-      "sources": [
-        "一次性付款"
-      ],
-      "rule_score": 74.3,
-      "reasons": [
-        "一次性买断",
-        "含定价页",
-        "命中词: pdf"
+        "已接 Gumroad",
+        "命中词: invoice"
       ],
       "matched_keywords": [
-        "pdf"
+        "invoice"
       ],
-      "core_need": "阿联酋网站合规文档",
-      "pricing_text": "未公开",
-      "grade": "S",
-      "seo_keywords": [
-        "uae pdpl privacy policy template",
-        "uae website terms and conditions template",
-        "middle east gdpr policy documents download",
-        "uae consumer protection policy template"
-      ],
-      "zh_title": "DocSouq：阿联酋合规文档包",
-      "zh_description": "扫描网站后按阿联酋PDPL、消费者保护及GDPR规则提示所需文档，一键下载PDF或DOCX现成政策与合同模板。",
-      "ai_score": 8.7,
-      "ai_summary": "扫描网站后按阿联酋PDPL、消费者保护及GDPR规则提示所需文档，一键下载PDF或DOCX现成政策与合同模板。",
-      "ai_angle": "按地区法规打包文档是可迁移的模板生意，关键在法规准确性与搜索长尾覆盖。"
-    },
-    {
-      "domain": "radiopulse.media",
-      "product_name": "RadioPulse.Media",
-      "url": "https://radiopulse.media/",
-      "pricing_url": "https://radiopulse.media/",
-      "has_pricing": true,
-      "title": "RadioPulse.Media — CRM software for radio stations",
-      "description": "Advertisers, pipeline, spot orders, contracts and invoices in one place your whole sales team can use.",
-      "favicon": "https://base44.app/api/apps/6b204af945cce2bf3a46270d/files/mp/public/6b204af945cce2bf3a46270d/edea3b0d0c96af026aefd1fb3030a0f5_RadioPulseMedia-favicon.png",
-      "og_image": "https://base44.app/api/apps/6b204af945cce2bf3a46270d/files/mp/public/6b204af945cce2bf3a46270d/a40ebbc75605fa90cb9f40437f8e6fba_radiopulse-facebook-ad.png",
-      "list_date": "2026-12-15",
-      "found_at": "2026-12-15T10:36:04Z",
-      "lang": "EN",
-      "quality_score": 2.39,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "b2b",
-      "audience_label": "B2B",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "首页高质量"
-      ],
-      "rule_score": 71.8,
-      "reasons": [
-        "含定价页",
-        "命中词: crm"
-      ],
-      "matched_keywords": [
-        "crm"
-      ],
-      "core_need": "电台广告销售管理",
-      "pricing_text": "$299/月起",
+      "core_need": "获得付费套件",
+      "pricing_text": "$49起",
       "grade": "A",
       "seo_keywords": [
-        "radio station crm software",
-        "radio advertising sales pipeline software",
-        "radio spot order contract invoice management",
-        "radio station sales management system"
+        "invoice",
+        "freelance",
+        "tax",
+        "templates"
       ],
-      "zh_title": "RadioPulse.Media：电台销售CRM",
-      "zh_description": "专为电台打造的销售CRM，集中管理广告商、销售管道、广告订单、合同与发票，帮助团队减少续约流失。",
-      "ai_score": 8.5,
-      "ai_summary": "专为电台打造的销售CRM，集中管理广告商、销售管道、广告订单、合同与发票，帮助团队减少续约流失。",
-      "ai_angle": "电台销售流程极垂直且客单价高，但获客靠关系，独立团队需先验证渠道再做重CRM。"
+      "zh_title": "自由发票和税务模板 (Excel) |获得付费套件",
+      "zh_description": "适合自由职业者的 Excel (.xlsx) 和 Word (.docx) 模板：发票和后续、簿记、税款预留、提案和费率。免费工具和指南。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
     },
     {
-      "domain": "studioretain.com",
-      "product_name": "StudioRetain",
-      "url": "https://studioretain.com/",
-      "pricing_url": "https://studioretain.com/#pricing",
+      "domain": "clearcallcv.com",
+      "product_name": "ClearCall CV",
+      "url": "https://clearcallcv.com/",
+      "pricing_url": "https://clearcallcv.com/pricing/",
       "has_pricing": true,
-      "title": "StudioRetain | AI Follow-Up Emails & Texts for Studios",
-      "description": "Flat $49/month AI email and SMS follow-up playbook generator for yoga, Pilates, barre, spin, and martial arts studios. 8 complete playbooks, 14-day free trial, zero per-SMS fees.",
+      "title": "ClearCall CV | AI Resume Builder, Ghost-Job Detector & ATS Checker",
+      "description": "Check if a job ad is real, tailor your CV to it, and see why you’d be rejected before you apply. Free ATS check, AI resume builder and cover letters.",
       "favicon": "",
-      "og_image": "https://studioretain.com/og-studioretain.png",
-      "list_date": "2026-12-15",
-      "found_at": "2026-12-15T07:10:32Z",
+      "og_image": "https://clearcallcv.com/og.png",
+      "list_date": "2026-12-16",
+      "found_at": "2026-12-16T10:27:42Z",
       "lang": "EN",
-      "quality_score": 2.62,
-      "category": "ai_tool",
-      "category_label": "AI 工具",
-      "audience": "creator_prosumer",
-      "audience_label": "创作者",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "首页高质量"
-      ],
-      "rule_score": 82.1,
-      "reasons": [
-        "高质量 Q2.6",
-        "含定价页",
-        "命中词: ai, generator"
-      ],
-      "matched_keywords": [
-        "ai",
-        "generator"
-      ],
-      "core_need": "健身工作室续费跟进",
-      "pricing_text": "$49/月起",
-      "grade": "A",
-      "seo_keywords": [
-        "yoga studio email follow up sequences",
-        "pilates studio member win back texts",
-        "boutique fitness studio retention marketing",
-        "martial arts studio intro pass follow up"
-      ],
-      "zh_title": "StudioRetain：健身房跟进文案",
-      "zh_description": "为瑜伽、普拉提、动感单车等精品健身工作室生成跟进邮件、短信和社媒文案，含8套完整话术与14天试用。",
-      "ai_score": 8.3,
-      "ai_summary": "为瑜伽、普拉提、动感单车等精品健身工作室生成跟进邮件、短信和社媒文案，含8套完整话术与14天试用。",
-      "ai_angle": "精品健身房跟进话术足够垂直，AI只做模板生成即可收费，风险是续费文案同质化。"
-    },
-    {
-      "domain": "setinstoneqr.com",
-      "product_name": "SetInStoneQR",
-      "url": "https://setinstoneqr.com/",
-      "pricing_url": "https://setinstoneqr.com/#pricing",
-      "has_pricing": true,
-      "title": "Free Printable QR Code Generator | SetInStoneQR",
-      "description": "Make a print-ready QR code free: vector PDF at exact size with crop marks, SVG and 600 dpi PNG. No sign-up, no expiry, no scan limits. Print it once. It works forever.",
-      "favicon": "https://setinstoneqr.com/favicon.ico",
-      "og_image": "https://setinstoneqr.com/social-card.png",
-      "list_date": "2026-12-15",
-      "found_at": "2026-12-15T10:39:28Z",
-      "lang": "EN",
-      "quality_score": 2.18,
-      "category": "utility_tool",
-      "category_label": "实用工具",
-      "audience": "creator_prosumer",
-      "audience_label": "创作者",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "Web 实用工具"
-      ],
-      "rule_score": 73.9,
-      "reasons": [
-        "含定价页",
-        "命中词: generator, pdf"
-      ],
-      "matched_keywords": [
-        "generator",
-        "pdf"
-      ],
-      "core_need": "印刷级二维码生成",
-      "pricing_text": "$12买断",
-      "grade": "A",
-      "seo_keywords": [
-        "printable qr code pdf crop marks",
-        "qr code generator exact size print",
-        "vector qr code svg 600 dpi print ready",
-        "forever qr code no expiry print"
-      ],
-      "zh_title": "SetInStoneQR：印刷二维码生成",
-      "zh_description": "专为印刷场景生成二维码，提供精确尺寸、带裁切标记的矢量PDF及SVG、600dpi PNG，无注册且永不过期。",
-      "ai_score": 8.1,
-      "ai_summary": "专为印刷场景生成二维码，提供精确尺寸、带裁切标记的矢量PDF及SVG、600dpi PNG，无注册且永不过期。",
-      "ai_angle": "通用二维码已红海，印刷尺寸与裁切标记切口更准，$12永不过期适合线下小商户。"
-    },
-    {
-      "domain": "bgmremover.app",
-      "product_name": "BgmRemover",
-      "url": "https://bgmremover.app/",
-      "pricing_url": "https://bgmremover.app/pricing",
-      "has_pricing": true,
-      "title": "Remove Background Music from Video Online – BGM Remover",
-      "description": "Remove music from video while keeping voices and sound effects. Preview up to 45 seconds for free. Compatible MP4 exports preserve the original picture.",
-      "favicon": "https://bgmremover.app/icon.svg?icon.2684bwdrhyd-j.svg",
-      "og_image": "https://bgmremover.app/share/editor.png",
-      "list_date": "2026-12-15",
-      "found_at": "2026-12-15T07:20:45Z",
-      "lang": "EN",
-      "quality_score": 2.17,
+      "quality_score": 2.53,
       "category": "saas",
       "category_label": "SaaS",
-      "audience": "b2c",
-      "audience_label": "B2C",
+      "audience": "",
+      "audience_label": "",
       "monetization": "subscription_saas",
       "monetization_label": "订阅制",
       "payments": [],
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 70.8,
-      "reasons": [
-        "含定价页",
-        "命中词: video"
-      ],
-      "matched_keywords": [
-        "video"
-      ],
-      "core_need": "视频背景音乐去除",
-      "pricing_text": "$4.99起买断包",
-      "grade": "A",
-      "seo_keywords": [
-        "remove background music from video keep voice",
-        "remove music from video online mp4",
-        "extract voice remove bgm video",
-        "delete background music keep sound effects"
-      ],
-      "zh_title": "BgmRemover：视频去背景音乐",
-      "zh_description": "在线去除视频背景音乐同时保留人声与音效，免费预览45秒，导出兼容MP4与MP3，适合创作者按时长买断使用。",
-      "ai_score": 7.9,
-      "ai_summary": "在线去除视频背景音乐同时保留人声与音效，免费预览45秒，导出兼容MP4与MP3，适合创作者按时长买断使用。",
-      "ai_angle": "保留人声去背景乐是创作者刚需，分钟包买断比订阅更友好，但需持续压低处理成本。"
-    },
-    {
-      "domain": "property-hive.software",
-      "product_name": "Property Hive",
-      "url": "https://property-hive.software/",
-      "pricing_url": "https://property-hive.software/pricing/",
-      "has_pricing": true,
-      "title": "Property Hive | WordPress Property Plugin for Estate Agents",
-      "description": "Build better estate agent websites with Property Hive, the flexible WordPress property plugin for CRM integration, property search & much more.",
-      "favicon": "https://property-hive.software/favicon.ico",
-      "og_image": "",
-      "list_date": "2026-12-15",
-      "found_at": "2026-12-15T07:44:05Z",
-      "lang": "EN",
-      "quality_score": 2.51,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "b2b",
-      "audience_label": "B2B",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "首页高质量"
-      ],
-      "rule_score": 74.0,
+      "rule_score": 77.3,
       "reasons": [
         "高质量 Q2.5",
-        "含定价页",
-        "命中词: crm"
-      ],
-      "matched_keywords": [
-        "crm"
-      ],
-      "core_need": "房产中介官网插件",
-      "pricing_text": "£199/年起",
-      "grade": "A",
-      "seo_keywords": [
-        "wordpress property plugin estate agents",
-        "estate agent website property search plugin",
-        "uk estate agent crm website integration",
-        "property listing plugin wordpress"
-      ],
-      "zh_title": "Property Hive：房产中介WP插件",
-      "zh_description": "面向英国房产中介的WordPress插件，支持房源搜索、CRM对接与询盘表单，帮助中介搭建更专业的官网。",
-      "ai_score": 7.7,
-      "ai_summary": "面向英国房产中介的WordPress插件，支持房源搜索、CRM对接与询盘表单，帮助中介搭建更专业的官网。",
-      "ai_angle": "WordPress房产插件是老需求长尾生意，订阅稳定但开发与兼容维护成本不低。"
-    },
-    {
-      "domain": "agencyapp.work",
-      "product_name": "AgencyApp",
-      "url": "https://agencyapp.work/",
-      "pricing_url": "https://agencyapp.work/#pricing",
-      "has_pricing": true,
-      "title": "AgencyApp — less admin, more time for placements",
-      "description": "AgencyApp is a privacy-first productivity suite for Australian employment agencies: smarter drafting, resumes, client packages and branch insights.",
-      "favicon": "https://agencyapp.work/app/app-icon.svg",
-      "og_image": "https://agencyapp.work/og-image.png",
-      "list_date": "2026-12-15",
-      "found_at": "2026-12-15T07:17:54Z",
-      "lang": "EN",
-      "quality_score": 2.51,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "b2b",
-      "audience_label": "B2B",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "首页高质量"
-      ],
-      "rule_score": 71.1,
-      "reasons": [
-        "高质量 Q2.5",
-        "含定价页"
-      ],
-      "matched_keywords": [],
-      "core_need": "澳洲就业机构提效",
-      "pricing_text": "A$59/月起",
-      "grade": "A",
-      "seo_keywords": [
-        "australian employment agency software",
-        "employment consultant resume drafting tool",
-        "job agency client package generator",
-        "privacy first agency productivity suite"
-      ],
-      "zh_title": "AgencyApp：澳洲就业机构助手",
-      "zh_description": "为澳大利亚就业服务机构打造的隐私优先效率套件，辅助撰写个案记录、简历和客户方案包并提供分支洞察。",
-      "ai_score": 7.4,
-      "ai_summary": "为澳大利亚就业服务机构打造的隐私优先效率套件，辅助撰写个案记录、简历和客户方案包并提供分支洞察。",
-      "ai_angle": "澳洲就业机构流程具体且按人收费清晰，隐私优先是卖点，难点在本地合规与集成。"
-    },
-    {
-      "domain": "mullavea.com",
-      "product_name": "Mullavea",
-      "url": "https://mullavea.com/",
-      "pricing_url": "https://mullavea.com/#pricing",
-      "has_pricing": true,
-      "title": "Mullavea | AI staff for Irish businesses, from €1 an hour",
-      "description": "Hire an AI receptionist, admin, accounts assistant and more for your Irish business from €1 an hour. Read their CVs, pick the jobs, and they start within a fortnight. Run from Dublin.",
-      "favicon": "https://mullavea.com/icon.svg?f83a0664a042fe36",
-      "og_image": "https://mullavea.com/opengraph-image?809ba5a9336703c1",
-      "list_date": "2026-12-15",
-      "found_at": "2026-12-15T07:38:49Z",
-      "lang": "EN",
-      "quality_score": 2.58,
-      "category": "ai_tool",
-      "category_label": "AI 工具",
-      "audience": "b2b",
-      "audience_label": "B2B",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "首页高质量"
-      ],
-      "rule_score": 78.3,
-      "reasons": [
-        "高质量 Q2.6",
         "含定价页",
         "命中词: ai"
       ],
       "matched_keywords": [
         "ai"
       ],
-      "core_need": "爱尔兰AI员工租赁",
-      "pricing_text": "€1/小时起",
-      "grade": "B",
+      "core_need": "AI 简历生成器、幽灵工作检测器和 …",
+      "pricing_text": "$0起",
+      "grade": "A",
       "seo_keywords": [
-        "ai receptionist for irish businesses",
-        "hire ai admin assistant ireland",
-        "ai accounts assistant small business ireland",
-        "ai staff from one euro per hour"
+        "ai",
+        "clearcall",
+        "resume",
+        "builder"
       ],
-      "zh_title": "Mullavea：爱尔兰AI员工",
-      "zh_description": "面向爱尔兰企业的AI员工服务，可按小时雇佣前台、行政与记账助手，查看简历选岗后两周内上岗。",
-      "ai_score": 7.0,
-      "ai_summary": "面向爱尔兰企业的AI员工服务，可按小时雇佣前台、行政与记账助手，查看简历选岗后两周内上岗。",
-      "ai_angle": "用€1/小时AI员工包装爱尔兰小企，本地化有趣但前台行政赛道拥挤且信任门槛高。"
+      "zh_title": "ClearCall 简历 | AI 简历生成器、幽灵工作检测器和 ATS 检查器",
+      "zh_description": "检查招聘广告是否真实，根据其定制简历，并在申请前了解为什么会被拒绝。免费 ATS 检查、人工智能简历生成器和求职信。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "saiyokit.com",
+      "product_name": "Saiyokit",
+      "url": "https://saiyokit.com/",
+      "pricing_url": "https://saiyokit.com/#pricing",
+      "has_pricing": true,
+      "title": "SaiyoKit（サイヨウキット）｜紹介料に頼らない、全7業種対応の直接応募＆見学予約プラットフォーム",
+      "description": "高額な人材紹介料（1名60〜150万円）に頼らず、HP不要でGoogleしごと検索＆AI求人検索に載る自社採用ページと1タップ見学予約を3分で構築。歯科・飲食・動物病院・介護・美容・建設・警備の全7業種が今すぐ無料で使える採用DXツール。",
+      "favicon": "https://saiyokit.com/favicon.svg",
+      "og_image": "https://saiyokit.com/og-image.png",
+      "list_date": "2026-12-16",
+      "found_at": "2026-12-16T11:08:28Z",
+      "lang": "JA",
+      "quality_score": 2.68,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 77.2,
+      "reasons": [
+        "高质量 Q2.7",
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "SaiyoKit（サイヨウキット）｜…",
+      "pricing_text": "订阅制(未抓到价)",
+      "grade": "S",
+      "seo_keywords": [
+        "saiyokit"
+      ],
+      "zh_title": "SaiyoKit（サイヨウキット）｜紹介料に頼らない、全7業種対応の直接応募＆見学予約プラットフォーム",
+      "zh_description": "高額な人材紹介料（1名60〜150万円）に頼らず、HP不要でGoogleしごと検索＆AI求人検索に載る自社採用ページと1タップ見学予約を3分で構築。歯科・飲食・動物病院・介護・美容・建設・警備の全7業種が今すぐ無料で使える採用DXツール。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "morphconverter.com",
+      "product_name": "Morph",
+      "url": "https://morphconverter.com/",
+      "pricing_url": "https://morphconverter.com/#price",
+      "has_pricing": true,
+      "title": "Morph: convert videos, photos, PDFs and 3D files on your own computer",
+      "description": "Morph converts videos, photos, music, PDFs, Word files and 3D models on your own computer, with nothing uploaded. For Windows and Mac. Free to view, 10 free conversions, then $10 once.",
+      "favicon": "https://morphconverter.com/favicon.svg",
+      "og_image": "https://morphconverter.com/og.png",
+      "list_date": "2026-12-16",
+      "found_at": "2026-12-16T07:58:21Z",
+      "lang": "EN",
+      "quality_score": 2.18,
+      "category": "utility_tool",
+      "category_label": "实用工具",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [
+        "Polar"
+      ],
+      "sources": [
+        "Web 实用工具"
+      ],
+      "rule_score": 76.9,
+      "reasons": [
+        "已接 Polar",
+        "命中词: mac"
+      ],
+      "matched_keywords": [
+        "mac"
+      ],
+      "core_need": "在您自己的计算机上转换视频、照片、P…",
+      "pricing_text": "$10起",
+      "grade": "A",
+      "seo_keywords": [
+        "mac",
+        "morph",
+        "convert",
+        "videos"
+      ],
+      "zh_title": "Morph：在您自己的计算机上转换视频、照片、PDF 和 3D 文件",
+      "zh_description": "Morph 可在您自己的计算机上转换视频、照片、音乐、PDF、Word 文件和 3D 模型，无需上传任何内容。适用于 Windows 和 Mac。免费观看，10 次免费转换，然后 10 美元一次。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "cachevm.com",
+      "product_name": "macOS Cloud Servers",
+      "url": "https://cachevm.com/",
+      "pricing_url": "https://cachevm.com/mac-plans.html",
+      "has_pricing": true,
+      "title": "macOS Cloud Servers · Dedicated Mac mini Rentals | CacheVM Cloud Mac",
+      "description": "Dedicated Mac mini cloud servers for iOS and macOS builds. Choose from three M4 and M4 Pro configurations, rented by the day, week, month or quarter from $24.1/day.",
+      "favicon": "https://cachevm.com/resources/images/favicon.ico",
+      "og_image": "https://cachevm.com/static/images/og-share-cachevm.jpg",
+      "list_date": "2026-12-16",
+      "found_at": "2026-12-16T07:38:45Z",
+      "lang": "EN",
+      "quality_score": 2.32,
+      "category": "devtool",
+      "category_label": "开发工具",
+      "audience": "developer",
+      "audience_label": "开发者",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 76.6,
+      "reasons": [
+        "含定价页",
+        "命中词: ios, mac"
+      ],
+      "matched_keywords": [
+        "ios",
+        "mac"
+      ],
+      "core_need": "CacheVM 云 Mac",
+      "pricing_text": "订阅制(未抓到价)",
+      "grade": "A",
+      "seo_keywords": [
+        "ios",
+        "mac",
+        "macos",
+        "cloud"
+      ],
+      "zh_title": "macOS 云服务器·专用 Mac mini 租赁 | CacheVM 云 Mac",
+      "zh_description": "用于 iOS 和 macOS 构建的专用 Mac mini 云服务器。从三种 M4 和 M4 Pro 配置中进行选择，按天、周、月或季度租赁，每天 24.1 美元起。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "answerkoi.com",
+      "product_name": "Answerkoi",
+      "url": "https://answerkoi.com/",
+      "pricing_url": "https://answerkoi.com/pricing/",
+      "has_pricing": true,
+      "title": "AI chatbot for websites, trained on your content | AnswerKoi",
+      "description": "Add an AI chatbot to your website in three minutes. It answers visitors from your own pages, with links. $0.01 per answer, 100 a month free, no subscription.",
+      "favicon": "https://answerkoi.com/favicon.svg",
+      "og_image": "https://answerkoi.com/og/home.png",
+      "list_date": "2026-12-16",
+      "found_at": "2026-12-16T10:20:55Z",
+      "lang": "EN",
+      "quality_score": 2.48,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 76.5,
+      "reasons": [
+        "含定价页",
+        "命中词: ai"
+      ],
+      "matched_keywords": [
+        "ai"
+      ],
+      "core_need": "回答锦鲤",
+      "pricing_text": "$0.01起",
+      "grade": "A",
+      "seo_keywords": [
+        "ai",
+        "chatbot",
+        "websites",
+        "trained"
+      ],
+      "zh_title": "针对您的内容进行培训的网站 AI 聊天机器人 |回答锦鲤",
+      "zh_description": "三分钟内将人工智能聊天机器人添加到您的网站。它通过链接回答来自您自己页面的访问者。每个答案 0.01 美元，每月 100 个免费，无需订阅。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "presentma.com",
+      "product_name": "Presentma",
+      "url": "https://presentma.com/",
+      "pricing_url": "https://presentma.com/",
+      "has_pricing": true,
+      "title": "No more queueing to sign the attendance sheet | Presentma",
+      "description": "Tired of queueing for the sheet, torn pages and friends signing for absent mates? Presentma opens attendance on every phone in class. One tap and you're in.",
+      "favicon": "https://presentma.com/icons/mark.svg",
+      "og_image": "https://presentma.com/api/og/site?v=3",
+      "list_date": "2026-12-16",
+      "found_at": "2026-12-16T11:03:43Z",
+      "lang": "EN",
+      "quality_score": 2.44,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "",
+      "audience_label": "",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 75.6,
+      "reasons": [
+        "含定价页",
+        "命中词: sheet"
+      ],
+      "matched_keywords": [
+        "sheet"
+      ],
+      "core_need": "普莱斯玛",
+      "pricing_text": "订阅制(未抓到价)",
+      "grade": "A",
+      "seo_keywords": [
+        "attendance app",
+        "class attendance",
+        "attendance register",
+        "nigerian university",
+        "polytechnic"
+      ],
+      "zh_title": "不再排队签署考勤表 |普莱斯玛",
+      "zh_description": "厌倦了排队领取表格、撕破的页面和朋友为缺席的伙伴签名吗？ Presentma 在课堂上的每部手机上公开出勤情况。只需轻按一下即可进入。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "findclearhealth.com",
+      "product_name": "FindClear",
+      "url": "https://findclearhealth.com/",
+      "pricing_url": "https://findclearhealth.com/#pricing",
+      "has_pricing": true,
+      "title": "FindClear — Screen. Monitor. Protect.",
+      "description": "Screen. Monitor. Protect. Automated exclusion screening, license monitoring, and audit-ready reporting for California home health, hospice, and staffing agencies.",
+      "favicon": "https://findclearhealth.com/favicon.png",
+      "og_image": "https://findclearhealth.com/og.png",
+      "list_date": "2026-12-16",
+      "found_at": "2026-12-16T10:36:06Z",
+      "lang": "EN",
+      "quality_score": 2.54,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 74.6,
+      "reasons": [
+        "高质量 Q2.5",
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "屏幕。监视器。保护。",
+      "pricing_text": "$25起",
+      "grade": "A",
+      "seo_keywords": [
+        "findclear",
+        "screen",
+        "monitor",
+        "protect"
+      ],
+      "zh_title": "FindClear — 屏幕。监视器。保护。",
+      "zh_description": "屏幕。监视器。保护。为加州家庭健康、临终关怀和人事机构提供自动排除筛查、许可证监控和审计就绪报告。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "abracia.com",
+      "product_name": "Abracia",
+      "url": "https://abracia.com/",
+      "pricing_url": "https://abracia.com/",
+      "has_pricing": true,
+      "title": "Abracia: Everything about where you live.",
+      "description": "Abracia is building the all-in-one platform for condos, HOAs and apartments: one app for residents, one cockpit for managers, California law built in.",
+      "favicon": "https://abracia.com/icon.svg?icon.0ar3otu54umzy.svg",
+      "og_image": "",
+      "list_date": "2026-12-16",
+      "found_at": "2026-12-16T10:18:37Z",
+      "lang": "EN",
+      "quality_score": 2.52,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 74.3,
+      "reasons": [
+        "高质量 Q2.5",
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "关于你居住地的一切。",
+      "pricing_text": "$600/月起",
+      "grade": "A",
+      "seo_keywords": [
+        "abracia",
+        "everything",
+        "about",
+        "where"
+      ],
+      "zh_title": "Abracia：关于你居住地的一切。",
+      "zh_description": "Abracia 正在为公寓、HOA 和普通公寓打造一体化平台：一款供居民使用的应用程序，一款供经理使用的驾驶舱，内置加州法律。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
     }
   ]
 }
