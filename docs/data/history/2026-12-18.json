@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T14:19:36+08:00",
+  "site_title": "新站雷达日报",
+  "brief": {
+    "title": "这批新网站中，最值得看的机会",
+    "intro": "除首页高质量新站外，本次同步扫描了「一次性付款」和「Web 实用工具」分类，按建议研究优先级排列。等级仅代表研究优先级，不代表可以直接开发。",
+    "footnote": "以上收费信息来自各产品公开官网，尚未核实这些新站的实际订单和收入。"
+  },
+  "stats": {
+    "scanned": 90,
+    "selected": 10,
+    "grade_s": 2,
+    "grade_a": 8,
+    "with_payment": 1,
+    "with_pricing": 10,
+    "ai_enabled": false
+  },
+  "rising_niches": [],
+  "items": [
+    {
+      "domain": "zigachat.com",
+      "product_name": "ZigaChat",
+      "url": "https://zigachat.com/",
+      "pricing_url": "https://zigachat.com/pricing",
+      "has_pricing": true,
+      "title": "ZigaChat | Kurumsal Yapay Zeka ve CRM Platformu",
+      "description": "Web Chat, WhatsApp Business ve Telegram kanallarını tek gelen kutusunda toplayın; AI asistan, CRM, PDF teklif ve kasa yönetimini tek panelden yönetin.",
+      "favicon": "https://zigachat.com/brands/zigachat/favicon/favicon-96x96.png",
+      "og_image": "https://zigachat.com/brands/zigachat/og-image.jpeg",
+      "list_date": "2026-12-17",
+      "found_at": "2026-12-17T19:11:13Z",
+      "lang": "EN",
+      "quality_score": 2.51,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 83.0,
+      "reasons": [
+        "高质量 Q2.5",
+        "含定价页",
+        "命中词: ai, pdf, crm"
+      ],
+      "matched_keywords": [
+        "ai",
+        "pdf",
+        "crm"
+      ],
+      "core_need": "企业人工智能和CRM平台",
+      "pricing_text": "$28/月起",
+      "grade": "S",
+      "seo_keywords": [
+        "ai",
+        "pdf",
+        "crm",
+        "zigachat"
+      ],
+      "zh_title": "ZigaChat |企业人工智能和CRM平台",
+      "zh_description": "将网络聊天、WhatsApp Business 和 Telegram 渠道整合到一个收件箱中；从单个面板管理 AI 助手、CRM、PDF 报价和收银机管理。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "tixbuild.com",
+      "product_name": "Tixbuild",
+      "url": "https://tixbuild.com/",
+      "pricing_url": "https://tixbuild.com/pricing",
+      "has_pricing": true,
+      "title": "Tixbuild · Modern theatre ticketing software and CRM",
+      "description": "Modern theatre ticketing software with an AI website builder, audience CRM and browser box office. No ongoing retainer or separate server bill.",
+      "favicon": "https://tixbuild.com/tixbuild.svg",
+      "og_image": "https://tixbuild.com/images/tixbuild-share.jpg",
+      "list_date": "2026-12-17",
+      "found_at": "2026-12-17T11:02:28Z",
+      "lang": "EN",
+      "quality_score": 2.51,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 80.1,
+      "reasons": [
+        "高质量 Q2.5",
+        "含定价页",
+        "命中词: ai, crm"
+      ],
+      "matched_keywords": [
+        "ai",
+        "crm"
+      ],
+      "core_need": "Tixbuild·现代剧院票务软件和…",
+      "pricing_text": "£0起",
+      "grade": "A",
+      "seo_keywords": [
+        "ai",
+        "crm",
+        "tixbuild",
+        "modern"
+      ],
+      "zh_title": "Tixbuild·现代剧院票务软件和CRM",
+      "zh_description": "现代剧院票务软件，配备人工智能网站构建器、观众 CRM 和浏览器票房。没有持续的保留费或单独的服务器账单。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "kavelyntstudio.com",
+      "product_name": "Kavelynt Studio",
+      "url": "https://kavelyntstudio.com/",
+      "pricing_url": "https://kavelyntstudio.com/",
+      "has_pricing": true,
+      "title": "Kavelynt Studio: tools for client work, from enquiry to handover",
+      "description": "Practical digital tools for better client work: enquiries, proposals, onboarding, projects, website audits and handover. One-time purchases; bundles from US$65.",
+      "favicon": "https://kavelyntstudio.com/favicon.svg",
+      "og_image": "https://kavelyntstudio.com/assets/img/og.png",
+      "list_date": "2026-12-17",
+      "found_at": "2026-12-17T10:41:20Z",
+      "lang": "EN",
+      "quality_score": 2.22,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "one_time_digital",
+      "monetization_label": "买断制",
+      "payments": [
+        "Stripe"
+      ],
+      "sources": [
+        "一次性付款"
+      ],
+      "rule_score": 78.7,
+      "reasons": [
+        "一次性买断",
+        "已接 Stripe"
+      ],
+      "matched_keywords": [],
+      "core_need": "客户工作工具，从询问到移交",
+      "pricing_text": "$29起",
+      "grade": "A",
+      "seo_keywords": [
+        "kavelynt",
+        "studio",
+        "tools",
+        "client"
+      ],
+      "zh_title": "Kavelynt Studio：客户工作工具，从询问到移交",
+      "zh_description": "用于更好地客户工作的实用数字工具：查询、建议、入职、项目、网站审核和移交。一次性购买；捆绑包 65 美元起。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "getchairledger.com",
+      "product_name": "ChairLedger",
+      "url": "https://getchairledger.com/",
+      "pricing_url": "https://getchairledger.com/#pricing",
+      "has_pricing": true,
+      "title": "ChairLedger — Salon Commission & Booth Rent Payroll Calculator",
+      "description": "ChairLedger calculates salon commission, booth rent and hybrid payouts in seconds. Tiered splits, product-cost deductions, minimum rent floors, CSV import and printable pay statements. $19/month, no signup to try.",
+      "favicon": "",
+      "og_image": "https://getchairledger.com/og-image.png",
+      "list_date": "2026-12-17",
+      "found_at": "2026-12-17T10:34:55Z",
+      "lang": "EN",
+      "quality_score": 2.6,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 78.6,
+      "reasons": [
+        "高质量 Q2.6",
+        "含定价页",
+        "命中词: calculator"
+      ],
+      "matched_keywords": [
+        "calculator"
+      ],
+      "core_need": "沙龙佣金和展位租金工资计算器",
+      "pricing_text": "$19/月起",
+      "grade": "A",
+      "seo_keywords": [
+        "calculator",
+        "chairledger",
+        "salon",
+        "commission"
+      ],
+      "zh_title": "ChairLedger — 沙龙佣金和展位租金工资计算器",
+      "zh_description": "ChairLedger 可在几秒钟内计算出沙龙佣金、展位租金和混合支出。分层分割、产品成本扣除、最低租金底线、CSV 导入和可打印的工资单。 19 美元/月，无需注册即可尝试。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "lyria4music.com",
+      "product_name": "Lyria 4 Music Generator",
+      "url": "https://lyria4music.com/",
+      "pricing_url": "https://lyria4music.com/pricing",
+      "has_pricing": true,
+      "title": "Lyria 4 Music Generator: AI Songs & Multi-Turn Editing",
+      "description": "Generate 48 kHz songs up to 5 minutes with Google's official Lyria 4 API and edit any section, stem, or lyric turn by turn. Free demo & instant downloads.",
+      "favicon": "https://img.lyria4music.com/s_4x3g5t5z5l106g/icon-192.ecadc97f3c.png",
+      "og_image": "https://img.lyria4music.com/s_4x3g5t5z5l106g/lyria4-splice-desk.3d5c34261c.webp",
+      "list_date": "2026-12-17",
+      "found_at": "2026-12-17T10:44:37Z",
+      "lang": "EN",
+      "quality_score": 2.21,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 77.6,
+      "reasons": [
+        "含定价页",
+        "命中词: ai, generator, api"
+      ],
+      "matched_keywords": [
+        "ai",
+        "generator",
+        "api"
+      ],
+      "core_need": "AI 歌曲和多轮编辑",
+      "pricing_text": "$4.99起",
+      "grade": "A",
+      "seo_keywords": [
+        "ai",
+        "generator",
+        "api",
+        "lyria"
+      ],
+      "zh_title": "Lyria 4 音乐生成器：AI 歌曲和多轮编辑",
+      "zh_description": "使用 Google 官方 Lyria 4 API 生成长达 5 分钟的 48 kHz 歌曲，并依次编辑任何部分、主干或歌词。免费演示和即时下载。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "readtheclip.com",
+      "product_name": "ReadTheClip",
+      "url": "https://readtheclip.com/",
+      "pricing_url": "https://readtheclip.com/pricing/",
+      "has_pricing": true,
+      "title": "ReadTheClip | AI Video Analyzer for Conversations",
+      "description": "Review a short conversation with a timed AI report. Compare the original words, pauses and reactions. Preview your clip before confirming a paid upload.",
+      "favicon": "https://readtheclip.com/icon.svg",
+      "og_image": "https://readtheclip.com/media/still.jpg",
+      "list_date": "2026-12-17",
+      "found_at": "2026-12-17T10:54:45Z",
+      "lang": "EN",
+      "quality_score": 2.34,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 76.9,
+      "reasons": [
+        "含定价页",
+        "命中词: ai, video"
+      ],
+      "matched_keywords": [
+        "ai",
+        "video"
+      ],
+      "core_need": "用于对话的 AI 视频分析器",
+      "pricing_text": "$4.99起",
+      "grade": "A",
+      "seo_keywords": [
+        "ai",
+        "video",
+        "readtheclip",
+        "analyzer"
+      ],
+      "zh_title": "阅读剪辑 |用于对话的 AI 视频分析器",
+      "zh_description": "通过定时人工智能报告回顾一段简短的对话。比较原文、停顿和反应。在确认付费上传之前预览您的剪辑。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "northpolegreet.com",
+      "product_name": "Northpolegreet",
+      "url": "https://northpolegreet.com/",
+      "pricing_url": "https://northpolegreet.com/pricing",
+      "has_pricing": true,
+      "title": "Personalized Santa Video for Kids in UAE | North Pole Greet",
+      "description": "Create a personalized AI video from Santa Claus in Dubai & UAE. Santa calls your child by name, praises their year, and delivers in minutes for $19.99 USD.",
+      "favicon": "https://northpolegreet.com/uz85/icon-192.513387c5dd.png",
+      "og_image": "https://northpolegreet.com/uz85/hero-santa.959cb35862.jpg",
+      "list_date": "2026-12-17",
+      "found_at": "2026-12-17T10:49:16Z",
+      "lang": "EN",
+      "quality_score": 2.29,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 76.1,
+      "reasons": [
+        "含定价页",
+        "命中词: ai, video"
+      ],
+      "matched_keywords": [
+        "ai",
+        "video"
+      ],
+      "core_need": "北极问候",
+      "pricing_text": "$19.99 买断",
+      "grade": "A",
+      "seo_keywords": [
+        "ai",
+        "video",
+        "personalized",
+        "santa"
+      ],
+      "zh_title": "阿联酋儿童个性化圣诞老人视频|北极问候",
+      "zh_description": "创建迪拜和阿联酋圣诞老人的个性化 AI 视频。圣诞老人会叫出您孩子的名字，赞扬他们这一年，并在几分钟内送达，价格为 19.99 美元。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "harpora.com",
+      "product_name": "Harpora Intelligence",
+      "url": "https://harpora.com/",
+      "pricing_url": "https://harpora.com/pricing",
+      "has_pricing": true,
+      "title": "Harpora Intelligence: Proactive Property Protection",
+      "description": "Proactive property protection for your home. A mobile-first natural disaster risk assessment for homeowners in Texas, Colorado and New Mexico. HealthIntel composite across wildfire, storm and roof.",
+      "favicon": "https://harpora.com/icons/icon-512.png",
+      "og_image": "https://harpora.com/harpora-social.png",
+      "list_date": "2026-12-17",
+      "found_at": "2026-12-17T10:36:55Z",
+      "lang": "EN",
+      "quality_score": 2.61,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 75.9,
+      "reasons": [
+        "高质量 Q2.6",
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "主动财产保护",
+      "pricing_text": "$149起",
+      "grade": "S",
+      "seo_keywords": [
+        "harpora",
+        "intelligence",
+        "proactive",
+        "property"
+      ],
+      "zh_title": "Harpora Intelligence：主动财产保护",
+      "zh_description": "为您的家提供积极的财产保护。针对德克萨斯州、科罗拉多州和新墨西哥州房主的移动优先自然灾害风险评估。 HealthIntel 复合材料可应对野火、风暴和屋顶。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "upsets.win",
+      "product_name": "Upsets",
+      "url": "https://upsets.win/",
+      "pricing_url": "https://upsets.win/#pricing",
+      "has_pricing": true,
+      "title": "Brand Naming, Domain Valuation & Live Sales | DomainHQ",
+      "description": "Name brands with AI brainstorming, cross-TLD & username checks, and SEO audits, plus comparable-backed domain valuations, live sales, and portfolios.",
+      "favicon": "https://upsets.win/favicon.ico?v=20261208",
+      "og_image": "https://domainhq.ai/previews/home.png",
+      "list_date": "2026-12-17",
+      "found_at": "2026-12-17T07:51:43Z",
+      "lang": "EN",
+      "quality_score": 2.44,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2b",
+      "audience_label": "B2B",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 75.7,
+      "reasons": [
+        "含定价页",
+        "命中词: ai, seo"
+      ],
+      "matched_keywords": [
+        "ai",
+        "seo"
+      ],
+      "core_need": "域名总部",
+      "pricing_text": "$2.18起",
+      "grade": "A",
+      "seo_keywords": [
+        "domain valuation",
+        "domain appraisal",
+        "startup domain name generator",
+        "saas brand naming",
+        "username availability checker"
+      ],
+      "zh_title": "品牌命名、域名评估和现场销售 |域名总部",
+      "zh_description": "通过 AI 头脑风暴、跨 TLD 和用户名检查、SEO 审核以及可比支持的域名估值、实时销售和产品组合来命名品牌。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "scrapecost.com",
+      "product_name": "Scrapecost",
+      "url": "https://scrapecost.com/",
+      "pricing_url": "https://scrapecost.com/",
+      "has_pricing": true,
+      "title": "AI Web Scraping API Benchmark Leaderboard — ScrapeCost",
+      "description": "Real-world cost per 1,000 successful pages, latency, and Markdown cleanliness benchmarks for Firecrawl, Bright Data, Apify, ScraperAPI, and Scrape.do.",
+      "favicon": "https://scrapecost.com/favicon.svg",
+      "og_image": "",
+      "list_date": "2026-12-17",
+      "found_at": "2026-12-17T10:56:57Z",
+      "lang": "EN",
+      "quality_score": 2.27,
+      "category": "devtool",
+      "category_label": "开发工具",
+      "audience": "developer",
+      "audience_label": "开发者",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 75.6,
+      "reasons": [
+        "含定价页",
+        "命中词: ai, api"
+      ],
+      "matched_keywords": [
+        "ai",
+        "api"
+      ],
+      "core_need": "ScrapeCost",
+      "pricing_text": "$0.31起",
+      "grade": "A",
+      "seo_keywords": [
+        "ai",
+        "api",
+        "web",
+        "scraping"
+      ],
+      "zh_title": "AI 网页抓取 API 基准排行榜 — ScrapeCost",
+      "zh_description": "Firecrawl、Bright Data、Apify、ScraperAPI 和 Scrape.do 的每 1,000 个成功页面的实际成本、延迟和 Markdown 清洁度基准。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    }
+  ]
+}
