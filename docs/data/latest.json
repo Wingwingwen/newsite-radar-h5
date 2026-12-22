@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21T14:59:07+08:00",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T15:22:34+08:00",
   "site_title": "新站雷达日报",
   "brief": {
     "title": "这批新网站中，最值得看的机会",
@@ -12,26 +12,26 @@
     "selected": 10,
     "grade_s": 1,
     "grade_a": 9,
-    "with_payment": 2,
+    "with_payment": 3,
     "with_pricing": 10,
     "ai_enabled": false
   },
   "rising_niches": [],
   "items": [
     {
-      "domain": "warmsetter.com",
-      "product_name": "Warmsetter",
-      "url": "https://warmsetter.com/",
-      "pricing_url": "https://warmsetter.com/features/chat-plans/",
+      "domain": "zaction.app",
+      "product_name": "Zaction",
+      "url": "https://zaction.app/",
+      "pricing_url": "https://zaction.app/en/pricing",
       "has_pricing": true,
-      "title": "Warmsetter — AI DM Appointment Setter (IG, Threads & LI)",
-      "description": "Turn Instagram, Threads & LinkedIn DMs into booked calls 24/7 with flat pricing, AI qualification, Comment-to-DM, and native mobile account safety.",
-      "favicon": "https://warmsetter.com/favicon.ico",
-      "og_image": "https://warmsetter.com/wp-content/themes/warmsetter/assets/images/og-warmsetter.png",
-      "list_date": "2026-12-20",
-      "found_at": "2026-12-20T10:33:41Z",
+      "title": "Create and send quotes online | Zaction",
+      "description": "Build an estimate at your desk or on the job. Share a PDF or send a link so your customer can ask questions and approve the quote without an account.",
+      "favicon": "https://zaction.app/zaction.svg",
+      "og_image": "https://zaction.app/share/en.jpg",
+      "list_date": "2026-12-22",
+      "found_at": "2026-12-22T07:21:16Z",
       "lang": "EN",
-      "quality_score": 2.6,
+      "quality_score": 2.63,
       "category": "saas",
       "category_label": "SaaS",
       "audience": "b2b",
@@ -42,44 +42,189 @@
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 78.7,
+      "rule_score": 79.3,
       "reasons": [
         "高质量 Q2.6",
         "含定价页",
-        "命中词: ai"
+        "命中词: pdf"
       ],
       "matched_keywords": [
-        "ai"
+        "pdf"
       ],
-      "core_need": "AI DM Appointment …",
+      "core_need": "在线创建和发送报价 |扎行动",
       "pricing_text": "订阅制(未抓到价)",
       "grade": "S",
       "seo_keywords": [
-        "ai",
-        "warmsetter",
-        "appointment",
-        "setter"
+        "pdf",
+        "create",
+        "send",
+        "quotes"
       ],
-      "zh_title": "Warmsetter — AI DM Appointment Setter (IG, Threads & LI)",
-      "zh_description": "Turn Instagram, Threads & LinkedIn DMs into booked calls 24/7 with flat pricing, AI qualification, Comment-to-DM, and native mobile account safety.",
+      "zh_title": "在线创建和发送报价 |扎行动",
+      "zh_description": "在办公桌上或工作中进行估算。共享 PDF 或发送链接，以便您的客户无需帐户即可提出问题并批准报价。",
       "ai_score": null,
       "ai_summary": "",
       "ai_angle": ""
     },
     {
-      "domain": "lucybylss.com",
-      "product_name": "LUCY by LSS",
-      "url": "https://lucybylss.com/",
-      "pricing_url": "https://lucybylss.com/",
+      "domain": "fileforgepro.com",
+      "product_name": "FileForge Pro",
+      "url": "https://fileforgepro.com/",
+      "pricing_url": "https://fileforgepro.com/#pricing",
       "has_pricing": true,
-      "title": "LUCY by LSS: your business AI assistant. 7 days free",
-      "description": "Chat with LUCY on your phone. She makes posts, carousels and reels from your own photos and publishes them after you approve. 7 days free, no card. Then from $29.99 a month.",
-      "favicon": "https://lucybylss.com/lbl/lucy/ikona-192.png",
-      "og_image": "https://lucybylss.com/lbl/img/og-lucy.jpg",
-      "list_date": "2026-12-20",
-      "found_at": "2026-12-20T10:33:38Z",
+      "title": "FileForge Pro — Free Image, PDF, QR & Converter Tools, No Uploads",
+      "description": "Resize and convert images, merge and split PDFs, generate QR codes and strong passwords, count words and convert units — free in your browser. No uploads, no sign-up, no watermark.",
+      "favicon": "https://fileforgepro.com/favicon.svg",
+      "og_image": "https://fileforgepro.com/og.png",
+      "list_date": "2026-12-21",
+      "found_at": "2026-12-21T10:25:50Z",
       "lang": "EN",
-      "quality_score": 2.45,
+      "quality_score": 2.04,
+      "category": "utility_tool",
+      "category_label": "实用工具",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [
+        "Gumroad",
+        "Stripe"
+      ],
+      "sources": [
+        "Web 实用工具"
+      ],
+      "rule_score": 77.3,
+      "reasons": [
+        "已接 Gumroad/Stripe",
+        "命中词: converter, pdf"
+      ],
+      "matched_keywords": [
+        "converter",
+        "pdf"
+      ],
+      "core_need": "免费图像、PDF、QR 和转换工具，…",
+      "pricing_text": "$4.99起",
+      "grade": "A",
+      "seo_keywords": [
+        "converter",
+        "pdf",
+        "fileforge",
+        "pro"
+      ],
+      "zh_title": "FileForge Pro — 免费图像、PDF、QR 和转换工具，无需上传",
+      "zh_description": "调整图像大小和转换、合并和分割 PDF、生成 QR 码和强密码、计算字数和转换单位 - 在浏览器中免费。无需上传，无需注册，无水印。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "localcraftui.com",
+      "product_name": "Localcraftui",
+      "url": "https://localcraftui.com/",
+      "pricing_url": "https://localcraftui.com/#pricing",
+      "has_pricing": true,
+      "title": "HTML & Tailwind Local Business Templates | LocalCraft",
+      "description": "Explore plumbing and HVAC, dental, and roofing website templates. Preview all three, inspect the HTML, and compare one-time licenses for client sites from $39.",
+      "favicon": "https://localcraftui.com/assets/images/favicon.svg",
+      "og_image": "https://localcraftui.com/assets/images/localcraft-og.jpg",
+      "list_date": "2026-12-21",
+      "found_at": "2026-12-21T10:43:07Z",
+      "lang": "EN",
+      "quality_score": 2.0,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "one_time_digital",
+      "monetization_label": "买断制",
+      "payments": [
+        "dodo"
+      ],
+      "sources": [
+        "一次性付款"
+      ],
+      "rule_score": 74.6,
+      "reasons": [
+        "一次性买断",
+        "已接 dodo"
+      ],
+      "matched_keywords": [],
+      "core_need": "本地工艺",
+      "pricing_text": "$39起",
+      "grade": "A",
+      "seo_keywords": [
+        "html",
+        "tailwind",
+        "local",
+        "business"
+      ],
+      "zh_title": "HTML 和 Tailwind 本地业务模板 |本地工艺",
+      "zh_description": "探索管道和暖通空调、牙科和屋顶网站模板。预览所有三个、检查 HTML 并比较 39 美元起的客户端站点的一次性许可证。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "redeslisto.app",
+      "product_name": "RedesListo",
+      "url": "https://redeslisto.app/",
+      "pricing_url": "https://redeslisto.app/",
+      "has_pricing": true,
+      "title": "RedesListo: videos y publicaciones para redes con tus fotos",
+      "description": "Convierte las fotos de tu negocio en un video con diseño, textos y música para Instagram, TikTok, WhatsApp, Facebook y YouTube. 3 publicaciones gratis, sin tarjeta.",
+      "favicon": "https://redeslisto.app/icon",
+      "og_image": "https://redeslisto.app/og/portada.jpg",
+      "list_date": "2026-12-22",
+      "found_at": "2026-12-22T07:20:27Z",
+      "lang": "ES",
+      "quality_score": 2.49,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "creator_prosumer",
+      "audience_label": "创作者",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 73.6,
+      "reasons": [
+        "含定价页",
+        "命中词: video"
+      ],
+      "matched_keywords": [
+        "video"
+      ],
+      "core_need": "包含您照片的网络视频和出版物",
+      "pricing_text": "$0起",
+      "grade": "A",
+      "seo_keywords": [
+        "video",
+        "redeslisto",
+        "videos",
+        "publicaciones"
+      ],
+      "zh_title": "RedesListo：包含您照片的网络视频和出版物",
+      "zh_description": "将您的商业照片转换为带有设计、文字和音乐的视频，适用于 Instagram、TikTok、WhatsApp、Facebook 和 YouTube。 3本免费出版物，无需卡片。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "zorviqueai.space",
+      "product_name": "Zorviqueai",
+      "url": "https://www.zorviqueai.space/",
+      "pricing_url": "https://www.zorviqueai.space/#pricing",
+      "has_pricing": true,
+      "title": "AI Customer Support Software | ZORVIQUE AI",
+      "description": "ZORVIQUE AI brings a shared support inbox, AI-assisted replies, website chat and a knowledge base into one customer support workspace.",
+      "favicon": "https://www.zorviqueai.space/favicon.ico",
+      "og_image": "",
+      "list_date": "2026-12-22",
+      "found_at": "2026-12-22T07:20:47Z",
+      "lang": "EN",
+      "quality_score": 2.48,
       "category": "ai_tool",
       "category_label": "AI 工具",
       "audience": "b2b",
@@ -90,7 +235,7 @@
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 75.9,
+      "rule_score": 73.5,
       "reasons": [
         "含定价页",
         "命中词: ai"
@@ -98,133 +243,83 @@
       "matched_keywords": [
         "ai"
       ],
-      "core_need": "your business AI a…",
-      "pricing_text": "$29.99起",
+      "core_need": "佐维克·艾",
+      "pricing_text": "$0/月起",
       "grade": "A",
       "seo_keywords": [
         "ai",
-        "lucy",
-        "lss",
-        "business"
+        "customer",
+        "support",
+        "zorvique"
       ],
-      "zh_title": "LUCY by LSS: your business AI assistant. 7 days free",
-      "zh_description": "Chat with LUCY on your phone. She makes posts, carousels and reels from your own photos and publishes them after you approve. 7 days free, no card. Then from $29.99 a month.",
+      "zh_title": "人工智能客户支持软件 |佐维克·艾",
+      "zh_description": "ZORVIQUE AI 将共享支持收件箱、人工智能辅助回复、网站聊天和知识库引入一个客户支持工作区。",
       "ai_score": null,
       "ai_summary": "",
       "ai_angle": ""
     },
     {
-      "domain": "trappfri.se",
-      "product_name": "Trappfri",
-      "url": "https://trappfri.se/",
-      "pricing_url": "https://trappfri.se/",
+      "domain": "fradvocal.app",
+      "product_name": "Fradvocal",
+      "url": "https://fradvocal.app/",
+      "pricing_url": "https://fradvocal.app/pricing/",
       "has_pricing": true,
-      "title": "Tillgänglighetskoll för webbutiker: testa gratis mot PTS | Trappfri",
-      "description": "Testa din webbutik gratis: startsida, produktsida och sök, samma delar som PTS granskar. Rapport på svenska med åtgärder för Shopify och WooCommerce.",
-      "favicon": "https://trappfri.se/favicon.svg",
-      "og_image": "https://trappfri.se/og.png",
-      "list_date": "2026-12-20",
-      "found_at": "2026-12-20T07:21:57Z",
-      "lang": "SV",
-      "quality_score": 2.31,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "b2b",
-      "audience_label": "B2B",
+      "title": "Fradvocal — Voice Fraud & Synthetic Voice Detection Platform",
+      "description": "Fradvocal is building AI voice fraud detection and synthetic voice analysis for banks, contact centers and security teams. Try free, private, in-browser audio investigation tools.",
+      "favicon": "https://fradvocal.app/assets/icons/favicon-32.png",
+      "og_image": "https://fradvocal.app/assets/images/og-image.jpg",
+      "list_date": "2026-12-22",
+      "found_at": "2026-12-22T07:20:01Z",
+      "lang": "EN",
+      "quality_score": 2.12,
+      "category": "ai_tool",
+      "category_label": "AI 工具",
+      "audience": "",
+      "audience_label": "",
       "monetization": "subscription_saas",
       "monetization_label": "订阅制",
-      "payments": [
-        "Stripe"
-      ],
+      "payments": [],
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 73.3,
+      "rule_score": 72.9,
       "reasons": [
-        "已接 Stripe",
-        "命中词: shopify"
+        "含定价页",
+        "命中词: ai, voice"
       ],
       "matched_keywords": [
-        "shopify"
+        "ai",
+        "voice"
       ],
-      "core_need": "testa gratis mot P…",
+      "core_need": "语音欺诈和合成语音检测平台",
       "pricing_text": "订阅制(未抓到价)",
       "grade": "A",
       "seo_keywords": [
-        "shopify",
-        "tillg",
-        "nglighetskoll",
-        "webbutiker"
+        "ai",
+        "voice",
+        "fradvocal",
+        "fraud"
       ],
-      "zh_title": "Tillgänglighetskoll för webbutiker: testa gratis mot PTS | Trappfri",
-      "zh_description": "Testa din webbutik gratis: startsida, produktsida och sök, samma delar som PTS granskar. Rapport på svenska med åtgärder för Shopify och WooCommerce.",
+      "zh_title": "Fradvocal — 语音欺诈和合成语音检测平台",
+      "zh_description": "Fradvocal 正在为银行、联络中心和安全团队构建人工智能语音欺诈检测和合成语音分析。尝试免费、私密的浏览器内音频调查工具。",
       "ai_score": null,
       "ai_summary": "",
       "ai_angle": ""
     },
     {
-      "domain": "tideloop-global.com",
-      "product_name": "Tideloop-global",
-      "url": "https://tideloop-global.com/",
-      "pricing_url": "https://tideloop-global.com/",
+      "domain": "yastudio.app",
+      "product_name": "PhotoV",
+      "url": "https://yastudio.app/",
+      "pricing_url": "https://yastudio.app/#pricing",
       "has_pricing": true,
-      "title": "Welcome to Tideloop Global",
-      "description": "Tideloop Global publishes instant-download commercial software modules, configuration templates, and operational systems for project operations, document workflow automation, and back-office ERP. Each package includes commercial seat licensing, deployment documentation, and instant electronic delivery.",
-      "favicon": "https://tideloop-global.com/files/media/icon-ico",
-      "og_image": "https://tideloop-global.com/files/media/header-visual",
-      "list_date": "2026-12-20",
-      "found_at": "2026-12-20T10:50:07Z",
+      "title": "PhotoV – Photo Organizer for iOS and Android",
+      "description": "Organize photos into albums with PhotoV, a photo organizer for Android, iPhone and iPad. Swipe to select, tap an album tag, done. No uploads, no account.",
+      "favicon": "https://yastudio.app/favicon.png",
+      "og_image": "https://photov.hwang-studio.com/og-image.jpg",
+      "list_date": "2026-12-22",
+      "found_at": "2026-12-22T07:21:40Z",
       "lang": "EN",
-      "quality_score": 1.91,
-      "category": "saas",
-      "category_label": "SaaS",
-      "audience": "b2b",
-      "audience_label": "B2B",
-      "monetization": "one_time_digital",
-      "monetization_label": "买断制",
-      "payments": [],
-      "sources": [
-        "一次性付款"
-      ],
-      "rule_score": 73.1,
-      "reasons": [
-        "一次性买断",
-        "含定价页",
-        "命中词: workflow, automation"
-      ],
-      "matched_keywords": [
-        "workflow",
-        "automation"
-      ],
-      "core_need": "Welcome to Tideloo…",
-      "pricing_text": "$29.00起",
-      "grade": "A",
-      "seo_keywords": [
-        "workflow",
-        "automation",
-        "welcome",
-        "tideloop"
-      ],
-      "zh_title": "Welcome to Tideloop Global",
-      "zh_description": "Tideloop Global publishes instant-download commercial software modules, configuration templates, and operational systems for project operations, document workflow automation, and back-office ERP. Each package includes commercial seat licensing, deployment documentation, and instant electronic delivery.",
-      "ai_score": null,
-      "ai_summary": "",
-      "ai_angle": ""
-    },
-    {
-      "domain": "selfietoid.com",
-      "product_name": "Selfietoid",
-      "url": "https://selfietoid.com/",
-      "pricing_url": "https://selfietoid.com/#pricing",
-      "has_pricing": true,
-      "title": "Passport Photo Maker, Private and On-Device | SelfieToID",
-      "description": "Turn a phone photo into a passport or visa photo: cropped to the official size, head and eyes measured, printed on 4×6. Never uploaded.",
-      "favicon": "https://selfietoid.com/favicon.svg",
-      "og_image": "https://selfietoid.com/img/share.jpg",
-      "list_date": "2026-12-20",
-      "found_at": "2026-12-20T10:34:22Z",
-      "lang": "EN",
-      "quality_score": 2.45,
+      "quality_score": 2.28,
       "category": "saas",
       "category_label": "SaaS",
       "audience": "b2c",
@@ -235,258 +330,164 @@
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 73.0,
-      "reasons": [
-        "含定价页"
-      ],
-      "matched_keywords": [],
-      "core_need": "Device | SelfieToI…",
-      "pricing_text": "$2.99起",
-      "grade": "A",
-      "seo_keywords": [
-        "passport",
-        "photo",
-        "maker",
-        "private"
-      ],
-      "zh_title": "Passport Photo Maker, Private and On-Device | SelfieToID",
-      "zh_description": "Turn a phone photo into a passport or visa photo: cropped to the official size, head and eyes measured, printed on 4×6. Never uploaded.",
-      "ai_score": null,
-      "ai_summary": "",
-      "ai_angle": ""
-    },
-    {
-      "domain": "aismartautomate.com",
-      "product_name": "AI Smart Hub",
-      "url": "https://aismartautomate.com/",
-      "pricing_url": "https://aismartautomate.com/",
-      "has_pricing": true,
-      "title": "AI Smart Hub — Antidetect Browser, No-Code & Phone Farm",
-      "description": "AI Smart Hub ecosystem: C++ Antidetect Browser (102/102 PASS), no-code Web & Android Phone Farm automation (172+54 cmds), plus 0-VRAM AI cinema & 3D TVC.",
-      "favicon": "https://aismartautomate.com/img/icon-192.png",
-      "og_image": "https://aismartautomate.com/img/og.jpg",
-      "list_date": "2026-12-20",
-      "found_at": "2026-12-20T10:28:24Z",
-      "lang": "EN",
-      "quality_score": 1.89,
-      "category": "ai_tool",
-      "category_label": "AI 工具",
-      "audience": "creator_prosumer",
-      "audience_label": "创作者",
-      "monetization": "one_time_digital",
-      "monetization_label": "买断制",
-      "payments": [],
-      "sources": [
-        "一次性付款"
-      ],
       "rule_score": 72.7,
       "reasons": [
-        "一次性买断",
         "含定价页",
-        "命中词: ai, automation"
+        "命中词: ios"
       ],
       "matched_keywords": [
-        "ai",
-        "automation"
+        "ios"
       ],
-      "core_need": "Antidetect Browser…",
-      "pricing_text": "$0起",
+      "core_need": "PhotoV – 适用于 iOS 和…",
+      "pricing_text": "订阅制(未抓到价)",
       "grade": "A",
       "seo_keywords": [
-        "ai",
-        "automation",
-        "smart",
-        "hub"
+        "ios",
+        "photov",
+        "photo",
+        "organizer"
       ],
-      "zh_title": "AI Smart Hub — Antidetect Browser, No-Code & Phone Farm",
-      "zh_description": "AI Smart Hub ecosystem: C++ Antidetect Browser (102/102 PASS), no-code Web & Android Phone Farm automation (172+54 cmds), plus 0-VRAM AI cinema & 3D TVC.",
+      "zh_title": "PhotoV – 适用于 iOS 和 Android 的照片管理器",
+      "zh_description": "使用适用于 Android、iPhone 和 iPad 的照片管理器 PhotoV 将照片整理到相册中。滑动选择，点击专辑标签，完成。没有上传，没有帐户。",
       "ai_score": null,
       "ai_summary": "",
       "ai_angle": ""
     },
     {
-      "domain": "kansoship.com",
-      "product_name": "KansoShip Scanner",
-      "url": "https://kansoship.com/",
-      "pricing_url": "https://kansoship.com/?lang=en#pricing",
+      "domain": "joistl.ink",
+      "product_name": "JoistLink",
+      "url": "https://www.joistl.ink/",
+      "pricing_url": "https://www.joistl.ink/pricing",
       "has_pricing": true,
-      "title": "KansoShip Scanner — launch readiness for founders",
-      "description": "Paste a public URL or GitHub repo. Get a real 15-point launch-readiness scan for security, billing, SEO, and Japan legal readiness.",
-      "favicon": "https://kansoship.com/favicon.ico?favicon.38folom4sz_yx.ico",
-      "og_image": "https://kansoship.com/opengraph-image?7afeba226b3234ea",
-      "list_date": "2026-12-20",
-      "found_at": "2026-12-20T10:29:38Z",
+      "title": "JoistLink: your website, your enquiries, in one place",
+      "description": "Update your website, check how it looks on a phone and see who’s been in touch. JoistLink hosts your site and emails you each new enquiry.",
+      "favicon": "https://l4gpkaywqciat5tc.public.blob.vercel-storage.com/sites/046eeca3-34f2-4882-99da-d43c64b803f8/brand/icon-512.png",
+      "og_image": "https://l4gpkaywqciat5tc.public.blob.vercel-storage.com/sites/046eeca3-34f2-4882-99da-d43c64b803f8/brand/closing.webp",
+      "list_date": "2026-12-22",
+      "found_at": "2026-12-22T07:20:17Z",
       "lang": "EN",
-      "quality_score": 2.25,
-      "category": "devtool",
-      "category_label": "开发工具",
-      "audience": "developer",
-      "audience_label": "开发者",
-      "monetization": "subscription_saas",
-      "monetization_label": "订阅制",
-      "payments": [],
-      "sources": [
-        "首页高质量"
-      ],
-      "rule_score": 72.2,
-      "reasons": [
-        "含定价页",
-        "命中词: seo"
-      ],
-      "matched_keywords": [
-        "seo"
-      ],
-      "core_need": "launch readiness f…",
-      "pricing_text": "$0起",
-      "grade": "A",
-      "seo_keywords": [
-        "seo",
-        "kansoship",
-        "scanner",
-        "launch"
-      ],
-      "zh_title": "KansoShip Scanner — launch readiness for founders",
-      "zh_description": "Paste a public URL or GitHub repo. Get a real 15-point launch-readiness scan for security, billing, SEO, and Japan legal readiness.",
-      "ai_score": null,
-      "ai_summary": "",
-      "ai_angle": ""
-    },
-    {
-      "domain": "bizreadysheets.com",
-      "product_name": "BizReadySheets",
-      "url": "https://bizreadysheets.com/",
-      "pricing_url": "https://bizreadysheets.com/pressure-washing-pricing-calculator",
-      "has_pricing": true,
-      "title": "BizReadySheets | Excel & Google Sheets Templates for Small Business",
-      "description": "Try 100 small business spreadsheet templates at BizReadySheets. Preview invoice templates, job pricing calculators and cash flow trackers for Excel and Google Sheets.",
-      "favicon": "https://bizreadysheets.com/favicon.png",
-      "og_image": "https://bizreadysheets.com/assets/businessready.png",
-      "list_date": "2026-12-20",
-      "found_at": "2026-12-20T10:41:09Z",
-      "lang": "EN",
-      "quality_score": 2.0,
+      "quality_score": 2.57,
       "category": "saas",
       "category_label": "SaaS",
       "audience": "b2b",
       "audience_label": "B2B",
-      "monetization": "one_time_digital",
-      "monetization_label": "买断制",
-      "payments": [],
-      "sources": [
-        "一次性付款"
-      ],
-      "rule_score": 71.7,
-      "reasons": [
-        "一次性买断",
-        "含定价页",
-        "命中词: invoice"
-      ],
-      "matched_keywords": [
-        "invoice"
-      ],
-      "core_need": "Excel & Google She…",
-      "pricing_text": "$7.99起",
-      "grade": "A",
-      "seo_keywords": [
-        "invoice",
-        "bizreadysheets",
-        "excel",
-        "google"
-      ],
-      "zh_title": "BizReadySheets | Excel & Google Sheets Templates for Small Business",
-      "zh_description": "Try 100 small business spreadsheet templates at BizReadySheets. Preview invoice templates, job pricing calculators and cash flow trackers for Excel and Google Sheets.",
-      "ai_score": null,
-      "ai_summary": "",
-      "ai_angle": ""
-    },
-    {
-      "domain": "golf-api.org",
-      "product_name": "Golf API",
-      "url": "https://golf-api.org/",
-      "pricing_url": "https://golf-api.org/#pricing",
-      "has_pricing": true,
-      "title": "Golf API | Live Leaderboards, Player Stats & Tour Data",
-      "description": "Build golf apps with Cito’s REST and WebSocket APIs. Explore real PGA Tour scores, player IDs, rankings and live leaderboard JSON across six major tours.",
-      "favicon": "https://golf-api.org/flag.svg",
-      "og_image": "https://golf-api.org/og.png",
-      "list_date": "2026-12-20",
-      "found_at": "2026-12-20T07:35:42Z",
-      "lang": "EN",
-      "quality_score": 2.26,
-      "category": "devtool",
-      "category_label": "开发工具",
-      "audience": "developer",
-      "audience_label": "开发者",
       "monetization": "subscription_saas",
       "monetization_label": "订阅制",
       "payments": [],
       "sources": [
         "首页高质量"
       ],
-      "rule_score": 69.5,
+      "rule_score": 72.1,
       "reasons": [
-        "含定价页",
-        "命中词: api"
+        "高质量 Q2.6",
+        "含定价页"
       ],
-      "matched_keywords": [
-        "api"
-      ],
-      "core_need": "Live Leaderboards,…",
-      "pricing_text": "$0起",
+      "matched_keywords": [],
+      "core_need": "您的网站、您的询问，尽在一个地方",
+      "pricing_text": "$97/月起",
       "grade": "A",
       "seo_keywords": [
-        "golf api",
-        "cito golf api"
+        "joistlink",
+        "enquiries",
+        "one",
+        "place"
       ],
-      "zh_title": "Golf API | Live Leaderboards, Player Stats & Tour Data",
-      "zh_description": "Build golf apps with Cito’s REST and WebSocket APIs. Explore real PGA Tour scores, player IDs, rankings and live leaderboard JSON across six major tours.",
+      "zh_title": "JoistLink：您的网站、您的询问，尽在一个地方",
+      "zh_description": "更新您的网站，检查它在手机上的显示效果并查看谁曾联系过。 JoistLink 托管您的网站并通过电子邮件向您发送每个新的询问。",
       "ai_score": null,
       "ai_summary": "",
       "ai_angle": ""
     },
     {
-      "domain": "amlrecordskit.com",
-      "product_name": "Amlrecordskit",
-      "url": "https://amlrecordskit.com/",
-      "pricing_url": "https://amlrecordskit.com/",
+      "domain": "joinmagpie.app",
+      "product_name": "Magpie",
+      "url": "https://joinmagpie.app/",
+      "pricing_url": "https://joinmagpie.app/pricing",
       "has_pricing": true,
-      "title": "AML Records Kit Australia · 7-Year Record-Keeping Kit",
-      "description": "Practical Tranche 2 record-keeping spreadsheets, registers and checklists for small Australian firms. One-off AUD $59, no monthly fees. Not compliance advice.",
-      "favicon": "https://amlrecordskit.com/favicon.ico",
-      "og_image": "https://amlrecordskit.com/og-image.png",
-      "list_date": "2026-12-20",
-      "found_at": "2026-12-20T10:37:48Z",
+      "title": "Magpie: Visual Reference Library & Moodboard App for Mac",
+      "description": "Save images, video, fonts and links from anywhere. Find them by color, tag or the words inside them. Native Mac app, $12.99 once.",
+      "favicon": "https://joinmagpie.app/assets/favicon-192.png",
+      "og_image": "https://joinmagpie.app/assets/shots/v2/og.jpg",
+      "list_date": "2026-12-21",
+      "found_at": "2026-12-21T10:44:48Z",
       "lang": "EN",
-      "quality_score": 2.25,
-      "category": "",
-      "category_label": "未分类",
-      "audience": "b2b",
-      "audience_label": "B2B",
-      "monetization": "one_time_digital",
-      "monetization_label": "买断制",
+      "quality_score": 2.02,
+      "category": "utility_tool",
+      "category_label": "实用工具",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "free_ad_none",
+      "monetization_label": "免费",
       "payments": [
-        "Stripe"
+        "Polar"
       ],
       "sources": [
-        "一次性付款"
+        "Web 实用工具"
       ],
-      "rule_score": 67.2,
+      "rule_score": 71.0,
       "reasons": [
-        "一次性买断",
-        "已接 Stripe"
+        "已接 Polar",
+        "命中词: video, mac"
       ],
-      "matched_keywords": [],
-      "core_need": "Year Record-Keepin…",
-      "pricing_text": "$59起",
+      "matched_keywords": [
+        "video",
+        "mac"
+      ],
+      "core_need": "适用于 Mac 的视觉参考库和 Mo…",
+      "pricing_text": "$12.99起",
       "grade": "A",
       "seo_keywords": [
-        "aml",
-        "records",
-        "kit",
-        "australia"
+        "video",
+        "mac",
+        "magpie",
+        "visual"
       ],
-      "zh_title": "AML Records Kit Australia · 7-Year Record-Keeping Kit",
-      "zh_description": "Practical Tranche 2 record-keeping spreadsheets, registers and checklists for small Australian firms. One-off AUD $59, no monthly fees. Not compliance advice.",
+      "zh_title": "Magpie：适用于 Mac 的视觉参考库和 Moodboard 应用程序",
+      "zh_description": "从任何地方保存图像、视频、字体和链接。通过颜色、标签或其中的文字找到它们。原生 Mac 应用程序，一次 12.99 美元。",
+      "ai_score": null,
+      "ai_summary": "",
+      "ai_angle": ""
+    },
+    {
+      "domain": "shiftradar.app",
+      "product_name": "ShiftRadar UK",
+      "url": "https://shiftradar.app/",
+      "pricing_url": "https://shiftradar.app/pricing/",
+      "has_pricing": true,
+      "title": "ShiftRadar UK – Amazon Shift Alerts, Drop Times & Telegram Bot",
+      "description": "ShiftRadar UK for Amazon Shift Alerts: instant 24/7 Telegram shift notifications, custom UK city & postcode filters, peak drop-time reports & free bot trial.",
+      "favicon": "https://shiftradar.app/assets/icon-192.png?v=c29efdec",
+      "og_image": "https://shiftradar.app/assets/og.png?v=c29efdec",
+      "list_date": "2026-12-22",
+      "found_at": "2026-12-22T07:20:34Z",
+      "lang": "EN",
+      "quality_score": 2.31,
+      "category": "saas",
+      "category_label": "SaaS",
+      "audience": "b2c",
+      "audience_label": "B2C",
+      "monetization": "subscription_saas",
+      "monetization_label": "订阅制",
+      "payments": [],
+      "sources": [
+        "首页高质量"
+      ],
+      "rule_score": 70.3,
+      "reasons": [
+        "含定价页"
+      ],
+      "matched_keywords": [],
+      "core_need": "ShiftRadar UK – Am…",
+      "pricing_text": "£0起",
+      "grade": "A",
+      "seo_keywords": [
+        "shiftradar",
+        "amazon",
+        "shift",
+        "alerts"
+      ],
+      "zh_title": "ShiftRadar UK – Amazon Shift Alerts、Drop Times 和 Telegram Bot",
+      "zh_description": "ShiftRadar UK 用于亚马逊轮班警报：即时 24/7 Telegram 轮班通知、自定义英国城市和邮政编码过滤器、高峰下降时间报告和免费机器人试用。",
       "ai_score": null,
       "ai_summary": "",
       "ai_angle": ""
